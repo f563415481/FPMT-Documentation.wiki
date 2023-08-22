@@ -2,7 +2,7 @@
 
 ### 入门  
   - [Quick Start](https://github.com/Psycho115/fpm.github.io/wiki/Introduction) 
-  - [规范与建议]
+  - [规范与建议](https://github.com/Psycho115/fpm.github.io/wiki/%E7%BC%96%E5%86%99%E8%A7%84%E8%8C%83)
 ### 几何建模
   - [质点 `/PARTICLE/`](/PARTICLE/PARTICLE.md)
   - [单元 `/ELEM/`](/ELEMENT/ELEMENT.md)
