@@ -1,5 +1,3 @@
-# [入门](https://github.com/Psycho115/fpm.github.io/wiki/FPMT-Modelling-Language)
-
 ### 入门  
   - [Quick Start](https://github.com/Psycho115/fpm.github.io/wiki/Introduction) 
   - [规范与建议](https://github.com/Psycho115/fpm.github.io/wiki/Coding-Standard)
