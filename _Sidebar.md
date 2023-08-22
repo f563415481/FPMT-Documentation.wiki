@@ -1,6 +1,6 @@
 ### 入门  
   - [Quick Start](https://github.com/Psycho115/fpm.github.io/wiki) 
-  - [规范与建议](https://github.com/Psycho115/fpm.github.io/wiki/Coding-Standard)
+  - [编写规范与建议](https://github.com/Psycho115/fpm.github.io/wiki/Coding-Standard)
 ### 几何建模
   - [质点 `/PARTICLE/`](/PARTICLE/PARTICLE.md)
   - [单元 `/ELEM/`](/ELEMENT/ELEMENT.md)
