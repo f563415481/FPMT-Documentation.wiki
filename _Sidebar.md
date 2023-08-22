@@ -1,6 +1,7 @@
-### 入门  
+## 入门  
   - [Quick Start](https://github.com/Psycho115/fpm.github.io/wiki) 
   - [编写规范与建议](https://github.com/Psycho115/fpm.github.io/wiki/Coding-Standard)
+## 命令说明
 ### 几何建模
   - [质点 `/PARTICLE/`](/PARTICLE/PARTICLE.md)
   - [单元 `/ELEM/`](/ELEMENT/ELEMENT.md)
@@ -19,4 +20,4 @@
 ### 求解设定
   - [求解步 `/STEP/`](/STEP/STEP.md)
   - 求解设置
-### DEMOS
+## DEMOS
