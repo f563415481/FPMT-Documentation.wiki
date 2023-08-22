@@ -1,5 +1,5 @@
 ### 入门  
-  - [总说明](/INTRODUCTION.md) 
+  - [总说明](https://github.com/Psycho115/fpm.github.io/wiki/Introduction) 
 ### 几何建模
   - [质点 `/PARTICLE/`](/PARTICLE/PARTICLE.md)
   - [单元 `/ELEM/`](/ELEMENT/ELEMENT.md)
