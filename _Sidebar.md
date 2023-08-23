@@ -5,6 +5,7 @@
 ### 几何建模
   - [质点 `/PARTICLE/`](https://github.com/Psycho115/fpm.github.io/wiki/PARTICLE)
   - [单元 `/ELEM/`](https://github.com/Psycho115/fpm.github.io/wiki/ELEMENT)
+  - [单元属性 `/ELEM_PROP/`](https://github.com/Psycho115/fpm.github.io/wiki/ELEMENT)
 ### 单元属性
   - [材料 `/MATERIAL/`](/MATERIAL/MATERIAL.md)
   - [截面 `/SECTION/`](/SECTION/SECTION.md)
