@@ -6,33 +6,43 @@
 
 ### 单元定义
 
-- 前置条件
+**前置条件**
   - 质点`/PARTICLE/`已定义
   - 实常数`/REALCONSTANT/`已定义
   - 截面`/SECTION/`已定义
   - 材料`/MATERIAL/`已定义
 
-> /ELEM/
-> $N_{elem}$, `TYPE`, [ ${nd_i}$ ], $N_{real}$, [ $N_{sect}^i, N_{mat}^i$ ]
-> \#\#
+**输入格式**
+```
+/ELEM/
+element_id, `TYPE`, [ particle_id ], real_id, [ sect_id, mat_id ]
+##
+```
 
-| 参数                           | 值                                                                                                     |
-| ------------------------------ | ------------------------------------------------------------------------------------------------------ |
-| $N_{elem}$                     | 单元序号, 从 1 开始编号                                                                                |
-| `TYPE`                         | 单元类别                                                                                               |
-| ${nd_i}$                       | 单元质点`/PARTICLE/`序号, 个数为单元节点数                                                                         |
-| $N_{real}$                     | 实常数`/REALCONSTANT/`编号，不需要的编号可置 0 或空格                                          |
-| $N_{sect}^i, N_{mat}^i$        | 每一组分所对应的截面`/SECTION/`编号和材料`/MATERIAL/`编号，不需要的置 0，个数为组分数 |
+**参数说明**
+| 参数             | 值                                                                                                     |
+| -----------------| ------------------------------------------------------------------------------------------------------ |
+| element_id       | 单元序号, 从 1 开始编号                                                                                |
+| `TYPE`           | 单元类别                                                                                               |
+| particle_id      | 单元质点`/PARTICLE/`序号, 个数为单元节点数|
+| real_id          | 实常数`/REALCONSTANT/`编号，不需要的编号可置 0 或空格                                          |
+| sect_id, mat_id  | 每一组分所对应的截面`/SECTION/`编号和材料`/MATERIAL/`编号，不需要的置 0，个数为组分数 |
+
+---
 
 ### 单元属性设置
 
-- 前置条件
-  - [单元集 `/ELEM_SET/`](/SET/ELEMENTSET.md) 已定义
+**前置条件**
+  - 单元集`/ELEM_SET/` 已定义
 
-> /ELEM_PROP/
-> elem_set_name, `PROP_TYPE`, `FLAG`
-> \#\#
+**输入格式**
+```
+/ELEM_PROP/
+elem_set_name, `PROP_TYPE`, `FLAG`
+##
+```
 
+**参数说明**
 | 参数        | 值                              |
 | ----------- | ------------------------------- |
 | elem_set_name| 属性作用的单元集/ELEM_SET/名称 |
@@ -47,15 +57,21 @@
 
 #### 杆单元 `TRUSS`
 
-> $N_{elem}$, `TRUSS`, $nd_1$, $nd_2$, *, $N_{sect}$, $N_{mat}$
+```
+element_id, `TRUSS`, particle_1_id, particle_2_id, *, sect_id, mat_id
+```
 
 #### 索单元 `CABLE`
 
-> $N_{elem}$, `CABLE`, $nd_1$, $nd_2$, $N_{real}$, $N_{sect}$, $N_{mat}$
+```
+element_id, **CABLE**, particle_1_id, particle_2_id, real_id, sect_id, mat_id
+```
 
 #### 梁单元 `BEAM`
 
-> $N_{elem}$, `BEAM`, $nd_1$, $nd_2$, *, $N_{sect}$, $N_{mat}$
+```
+element_id, `BEAM`, particle_1_id, particle_2_id, *, sect_id, mat_id
+```
 
 - `PROP_TYPE` = `SHAPE_FUNC` 梁形函数设置
   - `FLAG` = `EB` 采用Euler-Bernoulli梁的形函数 `DEFAULT`
