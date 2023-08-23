@@ -7,22 +7,22 @@
 ### 单元定义
 
 - 前置条件
-  - 质点 `/PARTICLE/` 已定义
-  - 实常数 `/REALCONSTANT/` 已定义
-  - 截面 `/SECTION/` 已定义
-  - 材料 `/MATERIAL/` 已定义
+  - 质点`/PARTICLE/`已定义
+  - 实常数`/REALCONSTANT/`已定义
+  - 截面`/SECTION/`已定义
+  - 材料`/MATERIAL/`已定义
 
-> /ELEM/
-> $N_{elem}$, `TYPE`, [ ${nd_i}$ ], $N_{real}$, [ $N_{sect}^i, N_{mat}^i$ ]
-> \#\#
+> /ELEM/<br>
+> $N_{elem}$, `TYPE`, [ ${nd_i}$ ], $N_{real}$, [ $N_{sect}^i, N_{mat}^i$ ]<br>
+> \#\#<br>
 
 | 参数                           | 值                                                                                                     |
 | ------------------------------ | ------------------------------------------------------------------------------------------------------ |
 | $N_{elem}$                     | 单元序号, 从 1 开始编号                                                                                |
 | `TYPE`                         | 单元类别                                                                                               |
-| $\{nd_i\}_{n}$                 | 单元质点序号, 个数为单元节点数                                                                         |
-| $N_{real}$                     | [实常数 /REALCONSTANT/][REAL] 编号，不需要的编号可置 0 或空格                                          |
-| $\{N_{sect}^i,N_{mat}^i\}_{m}$ | 每一组分所对应的 [截面 /SECTION/][SECT] 编号和 [材料 /MATERIAL/][MAT] 编号，不需要的置 0，个数为组分数 |
+| ${nd_i}$                       | 单元质点`/PARTICLE/`序号, 个数为单元节点数                                                                         |
+| $N_{real}$                     | 实常数`/REALCONSTANT/`编号，不需要的编号可置 0 或空格                                          |
+| $N_{sect}^i, N_{mat}^i$        | 每一组分所对应的截面`/SECTION/`编号和材料`/MATERIAL/`编号，不需要的置 0，个数为组分数 |
 
 ### 单元属性设置
 
@@ -30,12 +30,12 @@
   - [单元集 `/ELEM_SET/`](/SET/ELEMENTSET.md) 已定义
 
 > /ELEM_PROP/<br>
-elemSetName, `PROP_TYPE`,  `FLAG`<br>
+elem_set_name, `PROP_TYPE`, `FLAG`<br>
 \#\#
 
 | 参数        | 值                              |
 | ----------- | ------------------------------- |
-| elemSetName | 属性作用的单元集 /ELEM_SET/名称 |
+| elem_set_name| 属性作用的单元集/ELEM_SET/名称 |
 | `PROP_TYPE` | 单元属性种类                    |
 | `FLAG`      | 对应的属性标识符                |
 
