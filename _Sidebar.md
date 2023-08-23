@@ -1,10 +1,10 @@
 ## 入门  
-  - [Quick Start](/wiki) 
+  - [Quick Start](https://github.com/Psycho115/fpm.github.io/wiki)
   - [编写规范与建议](https://github.com/Psycho115/fpm.github.io/wiki/Coding-Standard)
 ## 命令说明
 ### 几何建模
-  - [质点 `/PARTICLE/`](/PARTICLE/PARTICLE.md)
-  - [单元 `/ELEM/`](/ELEMENT/ELEMENT.md)
+  - [质点 `/PARTICLE/`](https://github.com/Psycho115/fpm.github.io/wiki/PARTICLE)
+  - [单元 `/ELEM/`](https://github.com/Psycho115/fpm.github.io/wiki/ELEMENT)
 ### 单元属性
   - [材料 `/MATERIAL/`](/MATERIAL/MATERIAL.md)
   - [截面 `/SECTION/`](/SECTION/SECTION.md)
