@@ -15,7 +15,7 @@
 **输入格式**
 ```
 /ELEM/
-element_id, `TYPE`, [ particle_id ], real_id, [ sect_id, mat_id ]
+element_id, TYPE, [particle_id], real_id, [sect_id, mat_id]
 ##
 ```
 
@@ -38,7 +38,7 @@ element_id, `TYPE`, [ particle_id ], real_id, [ sect_id, mat_id ]
 **输入格式**
 ```
 /ELEM_PROP/
-elem_set_name, `PROP_TYPE`, `FLAG`
+elem_set_name, PROP_TYPE, FLAG
 ##
 ```
 
@@ -58,28 +58,30 @@ elem_set_name, `PROP_TYPE`, `FLAG`
 #### 杆单元 `TRUSS`
 
 ```
-element_id, `TRUSS`, particle_1_id, particle_2_id, *, sect_id, mat_id
+element_id, TRUSS, particle_1_id, particle_2_id, *, sect_id, mat_id
 ```
 
 #### 索单元 `CABLE`
 
 ```
-element_id, **CABLE**, particle_1_id, particle_2_id, real_id, sect_id, mat_id
+element_id, CABLE, particle_1_id, particle_2_id, real_id, sect_id, mat_id
 ```
 
 #### 梁单元 `BEAM`
 
 ```
-element_id, `BEAM`, particle_1_id, particle_2_id, *, sect_id, mat_id
+element_id, BEAM, particle_1_id, particle_2_id, *, sect_id, mat_id
 ```
 
 - `PROP_TYPE` = `SHAPE_FUNC` 梁形函数设置
   - `FLAG` = `EB` 采用Euler-Bernoulli梁的形函数 `DEFAULT`
   - `FLAG` = `TIMO` 采用Timoshenko梁的形函数
 
-#### [纤维梁单元 `FIBER_BEAM`](https://www.wolai.com/m5V9vvS1z3XqXkisoknPjw)
+#### 纤维梁单元 `FIBER_BEAM`
 
-> $N_{elem}$, `FIBER_BEAM`, $nd_1$, $nd_2$, *, $N_{sect}$, $N_{mat}$
+```
+element_id, FIBER_BEAM, particle_1_id, particle_2_id, *, sect_id, mat_id
+```
 
 - `PROP_TYPE` = `SHAPE_FUNC` 梁形函数设置
   - `FLAG` = `EB` 采用Euler-Bernoulli梁的形函数 `DEFAULT`
@@ -89,7 +91,9 @@ element_id, `BEAM`, particle_1_id, particle_2_id, *, sect_id, mat_id
 
 #### 三角形平面单元 `PLANE_TRI`
 
-> $N_{elem}$, `PLANE_TRI`, $nd_1$, $nd_2$, $nd_3$, *, $N_{sect}$, $N_{mat}$
+```
+element_id, PLANE_TRI, particle_1_id, particle_2_id, particle_3_id, *, sect_id, mat_id
+```
 
 - `PROP_TYPE` = `PLANE_TYPE` 平面单元状态设置
   - `FLAG` = `PLANE_STRAIN` 设置为平面应变单元 `DEFAULT`
@@ -97,7 +101,9 @@ element_id, `BEAM`, particle_1_id, particle_2_id, *, sect_id, mat_id
 
 #### 四边形平面单元 `PLANE_QUAD`
 
-> $N_{elem}$, `PLANE_TRI`, $nd_1$, $nd_2$, $nd_3$, $nd_4$, *, $N_{sect}$, $N_{mat}$
+```
+element_id, PLANE_QUAD, particle_1_id, particle_2_id, particle_3_id, particle_4_id, *, sect_id, mat_id
+```
 
 - `PROP_TYPE` = `PLANE_TYPE` 平面单元状态设置
   - `FLAG` = `PLANE_STRAIN` 设置为平面应变单元 `DEFAULT`
@@ -107,29 +113,41 @@ element_id, `BEAM`, particle_1_id, particle_2_id, *, sect_id, mat_id
 
 #### 三角形膜单元 `MEMBRANE_TRI`
 
-> $N_{elem}$, `PLANE_TRI`, $nd_1$, $nd_2$, $nd_3$, $N_{real}$, $N_{sect}$, $N_{mat}$
+```
+element_id, MEMBRANE_TRI, particle_1_id, particle_2_id, particle_3_id, real_id, sect_id, mat_id
+```
 
 #### 四边形膜单元 `MEMBRANE_QUAD`
 
-> $N_{elem}$, `PLANE_TRI`, $nd_1$, $nd_2$, $nd_3$, $nd_4$, $N_{real}$, $N_{sect}$, $N_{mat}$
+```
+element_id, MEMBRANE_QUAD, particle_1_id, particle_2_id, particle_3_id, particle_4_id, real_id, sect_id, mat_id
+```
 
 #### 三角形壳单元 `SHELL_TRI`
 
-> $N_{elem}$, `PLANE_TRI`, $nd_1$, $nd_2$, $nd_3$, $nd_4$, *, $N_{sect}$, $N_{mat}$
+```
+element_id, SHELL_TRI, particle_1_id, particle_2_id, particle_3_id, *, sect_id, mat_id
+```
 
-#### 四边形板单元 `PLATE`
+#### 四边形板单元 `SHELL_QUAD`
 
-> $N_{elem}$, `PLATE`, $nd_1$, $nd_2$, $nd_3$, $nd_4$, *, $N_{sect}$, $N_{mat}$
+```
+element_id, SHELL_QUAD, particle_1_id, particle_2_id, particle_3_id, particle_4_id, *, sect_id, mat_id
+```
 
 ### 实体单元
 
 #### 四面体实体单元 `SOLID_TETRA`
 
-> $N_{elem}$, `SOLID_TETRA`, $nd_1$, $nd_2$, $nd_3$, $nd_4$, *, *, $N_{mat}$
+```
+element_id, SOLID_TETRA, particle_1_id, particle_2_id, particle_3_id, particle_4_id, *, sect_id, mat_id
+```
 
 #### 六面体实体单元 `SOLID_HEX`
 
-> $N_{elem}$, `SOLID_TETRA`, $nd_1$, ..., $nd_8$, *, *, $N_{mat}$
+```
+element_id, SOLID_HEX, particle_1_id, particle_2_id, ..., particle_8_id, *, sect_id, mat_id
+```
 
 - `PROP_TYPE` = `INTEGRAL_ORDER` 单元积分阶数设置
   - `FLAG` = `FULL` 完全积分单元  `DEFAULT`
@@ -144,7 +162,9 @@ element_id, `BEAM`, particle_1_id, particle_2_id, *, sect_id, mat_id
 
 #### 双组纤维梁单元 `FIBER_BEAM_2C`
 
-> $N_{elem}$, `FIBER_BEAM_2C`, $nd_1$, $nd_2$, *, $N_{sect}^1$, $N_{mat}^1$, $N_{sect}^2$, $N_{mat}^2$
+```
+element_id, FIBER_BEAM_2C, particle_1_id, particle_2_id, *, sect_1_id, mat_1_id, sect_2_id, mat_2_id
+```
 
 - `PROP_TYPE` = `SHAPE_FUNC` 梁形函数设置
   - `FLAG` = `EB` 采用 Euler-Bernoulli 梁的形函数 `DEFAULT`
@@ -152,7 +172,9 @@ element_id, `BEAM`, particle_1_id, particle_2_id, *, sect_id, mat_id
 
 #### 三组纤维梁单元 `FIBER_BEAM_3C`
 
-> $N_{elem}$, `FIBER_BEAM_3C`, $nd_1$, $nd_2$, *, $N_{sect}^1$, $N_{mat}^1$, $N_{sect}^2$, $N_{mat}^2$, $N_{sect}^3$, $N_{mat}^3$
+```
+element_id, FIBER_BEAM_3C, particle_1_id, particle_2_id, *, sect_1_id, mat_1_id, sect_2_id, mat_2_id, sect_3_id, mat_3_id
+```
 
 - `PROP_TYPE` = `SHAPE_FUNC` 梁形函数设置
   - `FLAG` = `EB` 采用Euler-Bernoulli梁的形函数 `DEFAULT`
@@ -162,15 +184,21 @@ element_id, `BEAM`, particle_1_id, particle_2_id, *, sect_id, mat_id
 
 #### 质量惯性矩单元 `MASS`
 
-> $N_{elem}$, `MASS`, $nd_1$, $N_{real}$, *, *
+```
+element_id, MASS, particle_id, real_id, *, * 
+```
 
 #### 弹簧阻尼单元 `SPRING`
 
-> $N_{elem}$, `SPRING`, $nd_1$, $N_{real}$, *, *
+```
+element_id, SPRING, particle_1_id, particle_2_id, real_id, *, * 
+```
 
 #### 三角形界面单元 `INTERFACE`
 
-> $N_{elem}$, `INTERFACE`, $nd_1$, $nd_2$, $nd_3$, $N_{real}$, $N_{sect}$, $N_{mat}$
+```
+element_id, INTERFACE, particle_1_id, particle_2_id, particle_3_id, real_id, sect_id, mat_id
+```
 
 - 按照 3 个质点右手螺旋决定外法线方向
 - `PROP_TYPE` = `TARGET_SLAVE` 界面单元主从设置
