@@ -29,9 +29,9 @@
 - 前置条件
   - [单元集 `/ELEM_SET/`](/SET/ELEMENTSET.md) 已定义
 
-> /ELEM_PROP/<br>
-elem_set_name, `PROP_TYPE`, `FLAG`<br>
-\#\#
+> /ELEM_PROP/
+> elem_set_name, `PROP_TYPE`, `FLAG`
+> \#\#
 
 | 参数        | 值                              |
 | ----------- | ------------------------------- |
