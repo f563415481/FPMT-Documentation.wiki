@@ -1,1 +1,271 @@
 # 材料 `/MATERIAL/`
+
+## 材料定义
+
+材料定义由多行命令完成，首行定义材料编号、名称和类型，后续行定义材料各种行为参数。
+
+**输入格式**
+
+```c
+/MATERIAL/
+mat_id, mat_name, TYPE, [mat_type]
+mat_id, mat_name, KEYWORD, ...
+mat_id, mat_name, KEYWORD, ...
+##
+```
+
+**参数说明**
+参数 | 说明
+--- | ---
+mat_id    | 材料编号, 从1开始, 必须连续编号 
+mat_name  | 材料名称, 自定义, 不能重名 
+mat_type  | 材料类型关键词 
+`KEYWORD` | 参数关键词 
+
+## 材料通用参数定义
+
+材料通用参数定义密度、弹性模量、泊松比等与材料本构类型无关的通用参数。
+
+### 密度 `DENS`
+
+```c
+mat_id, mat_name, DENS, [rho]
+```
+
+参数 | 说明
+--- | ---
+`DENS`  | `KEYWORD`
+rho     | 材料质量密度
+
+```c
+1, mat_LE, DENS, 7850.00
+```
+
+### 弹性模量 `EM`
+
+```c
+mat_id, mat_name, EM, [E]
+```
+
+参数 | 说明
+--- | ---
+`EM`    | `KEYWORD`
+E       | 材料弹性模量
+
+```c
+1, mat_LE, EM, 2.06e+11
+```
+
+### 泊松比 `NU`
+
+```c
+mat_id, mat_name, NU, [nu]
+```
+
+参数 | 说明
+--- | ---
+`NU`    | `KEYWORD`
+nu      | 材料泊松比
+
+```c
+1, mat_LE, NU, 0.30
+```
+
+### 材料阻尼 `RDMP` (Optional)
+
+```c
+mat_id, mat_name, RDMP, [alpha], [beta]
+```
+
+参数 | 说明
+--- | ---
+`RDMP`  | `KEYWORD`
+alpha   | 材料质量阻尼系数
+beta    | 材料刚度阻尼系数
+
+```c
+1, mat_LE, RDMP, 5, 0.01
+```
+
+### 材料断裂参数 `FRAC` (Optional)
+
+```c
+mat_id, mat_name, FRAC, [S_cr], [E_frac]
+```
+
+参数 | 说明
+--- | ---
+`FRAC`  | `KEYWORD`
+S_cr    | 材料临界应力
+E_frac  | 材料断裂释放能
+
+```c
+1, mat1, FRAC, 7.0e8, 12.25e3
+```
+
+## 材料类型参数
+
+下表列出了平台目前支持的材料类型：
+
+`TYPE`  | 说明
+------- | -
+`LE`    | 线弹性本构  
+`BILH`  | 双线性塑性本构 
+`DP`    | DruckerPrager 本构 
+`CONC2` | 单轴约束混凝土本构 Concrete02 
+
+### 线弹性材料 `LE`
+
+线弹性材料，使用通用参数输入即可，例如：
+```c
+1, mat_LE, TYPE, LE
+1, mat_LE, DENS, 7850.00
+1, mat_LE, EM, 2.06e+11
+1, mat_LE, NU, 0.30
+```
+
+### 双线性混合强化材料 `BILH`
+
+基于 J2 塑性理论，融合双线性等向强化、双线性随动强化的双线性混合强化材料。通过关键词 `NONH`、`ISOH`、`KINH`或`COMH`设置塑性强化的类型，例如：
+```c
+1, mat_NONH, TYPE, BILH
+1, mat_NONH, NONH, 235E9
+2, mat_ISOH, TYPE, BILH
+2, mat_ISOH, ISOH, 235E9, 2E9
+3, mat_KINH, TYPE, BILH
+3, mat_KINH, KINH, 235E9, 2E9
+4, mat_COMH, TYPE, BILH
+4, mat_COMH, COMH, 235E9, 1E9, 1E9
+```
+
+#### 无强化 `NONH`
+
+```c
+mat_id, mat_name, NONH, [S_cr]
+```
+
+参数 | 说明
+--- | ---
+`NONH`  | `KEYWORD`
+S_cr    | 屈服强度
+
+#### 等向强化 `ISOH`
+
+```c
+mat_id, mat_name, ISOH, [S_cr], [H_iso]
+```
+
+参数 | 说明
+--- | ---
+`ISOH`  | `KEYWORD`
+S_cr    | 屈服强度          
+H_iso   | 等向强化模量
+
+#### 随动强化 `KINH`
+
+```c
+mat_id, mat_name, KINH, [S_cr], [H_kin]
+```
+
+参数 | 说明
+--- | ---
+`KINH`  | `KEYWORD` 
+S_cr    | 屈服强度           
+H_kin   | 随动强化模量 
+
+#### 混合强化 `COMH`
+
+```c
+mat_id, mat_name, COMH, [S_cr], [H_iso], [H_kin]
+```
+
+参数 | 说明
+--- | ---
+`KINH` | `KEYWORD` 
+S_cr   | 屈服强度           
+H_iso  |  等向强化模量 
+H_kin  |  随动强化模量 
+
+### Drucker-Prager 材料 `DP`
+
+采用非关联流动法则的线性 Drucker-Prager 材料。通过关键词 `LDP` 设置塑性参数。
+
+```c
+mat_id, mat_name, LDP, [cohesion], [phi], [phi_f]
+```
+
+参数 | 说明
+--- | ---
+`LDP`     | `KEYWORD`
+cohesion  | 材料粘聚力
+phi       | 摩擦角，角度制
+phi_f     | 剪胀角，角度制
+
+```c
+1, mat_DP, TYPE, DP
+1, mat_DP, LDP, 3e6, 12.0, 0.0 
+```
+
+### Concrete02材料 `CONC2`
+
+基于修正Kent-Park受压区骨架曲线、Yassin滞回规则，并考虑线性软化的受拉性能的一维混凝土本构，需要同时设置受压区 `COMP` 和受拉区 `TENS` 本构曲线参数。
+
+```c
+1, mat_CONC2, TYPE, CONC2
+1, mat_CONC2, COMP, -36.05E6, -0.00173, -18.03E6, -0.00365, 0.5
+1, mat_CONC2, TENS, 3.22E6, 3250E6
+```
+
+#### 受压区参数 `COMP`
+
+```
+mat_id, mat_name, COMP, [fc0], [ec0], [fcu], [ecu], [lambda]
+```
+
+参数 | 说明
+--- | ---
+`COMP` | `KEYWORD`                         
+fc0    | 混凝土受压强度（取负值）                 
+ec0    | 混凝土受压强度对应受压应变（取负值）     
+fcu    | 混凝土受压极限强度（取负值）             
+ecu    | 混凝土受压极限强度对应受压应变（取负值） 
+lambda | 
+
+#### 受拉区参数 `TENS`
+
+```
+mat_id, mat_name, TENS, [ft], [Ets]
+```
+
+参数 | 说明
+--- | ---
+`TENS`  | `KEYWORD`   
+ft      | 混凝土受拉强度     
+Ets     | 混凝土受压软化模量 
+
+## 示例
+
+```c
+/MATERIAL/
+// elestic
+1, mat_LE, TYPE, LE
+1, mat_LE, DENS, 7850.00
+1, mat_LE, EM, 2.06e+11
+1, mat_LE, NU, 0.30
+1, mat_LE, RDMP, 0, 0
+// concrete
+2, mat_CONC2, TYPE, CONC2
+2, mat_CONC2, DENS, 7850.00
+2, mat_CONC2, EM, 2.06e+11
+2, mat_CONC2, NU, 0.30
+2, mat_CONC2, RDMP, 0.2, 0
+2, mat_CONC2, COMP, -36.05E6, -0.00173, -18.03E6, -0.00365, 0.5
+2, mat_CONC2, TENS, 3.22E6, 3250E6
+// metal
+3, mat_KINH, TYPE, BILH
+3, mat_KINH, DENS, 7850.00
+3, mat_KINH, EM, 2.06e+11
+3, mat_KINH, NU, 0.30
+3, mat_KINH, KINH, 235E9, 3E9
+## 
+```
