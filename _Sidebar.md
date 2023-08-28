@@ -3,12 +3,12 @@
   - [编写规范与建议](https://github.com/Psycho115/fpm.github.io/wiki/Coding-Standard)
 ## 命令说明
 ### 几何建模
-  - [质点 `/PARTICLE/`](https://github.com/Psycho115/fpm.github.io/wiki/PARTICLE)
-  - [单元 `/ELEM/`](https://github.com/Psycho115/fpm.github.io/wiki/ELEMENT)
-  - [单元属性 `/ELEM_PROP/`](https://github.com/Psycho115/fpm.github.io/wiki/ELEMENT)
+  - [质点 `/PARTICLE/`](https://github.com/Psycho115/fpm.github.io/wiki/particle)
+  - [单元 `/ELEM/`](https://github.com/Psycho115/fpm.github.io/wiki/element)
+  - [单元属性 `/ELEM_PROP/`](https://github.com/Psycho115/fpm.github.io/wiki/element)
 ### 单元属性
-  - [材料 `/MATERIAL/`](https://github.com/Psycho115/fpm.github.io/wiki/MATERIAL)
-  - [截面 `/SECTION/`](https://github.com/Psycho115/fpm.github.io/wiki/SECTION)
+  - [材料 `/MATERIAL/`](https://github.com/Psycho115/fpm.github.io/wiki/material)
+  - [截面 `/SECTION/`](https://github.com/Psycho115/fpm.github.io/wiki/section)
   - [实常数 `/REALCONSTANT/`](/REALCONSTANT/REALCONSTANT.md)
 ### 分析建模
   - [荷载 `/LOAD/`](/LOAD/LOAD.md)
@@ -17,7 +17,7 @@
 ### 建模辅助
   - [质点集 `/PARTICLE_SET/`](/SET/PARTICLESET.md)
   - [单元集 `/ELEM_SET/`](/set/ELEMENTSET.md)
-  - [时程序列 `/SEQUENCE/`](/SEQUENCE/SEQUENCE.md)
+  - [时程序列 `/SEQUENCE/`](https://github.com/Psycho115/fpm.github.io/wiki/sequence)
 ### 求解设定
   - [求解步 `/STEP/`](/STEP/STEP.md)
   - 求解设置
