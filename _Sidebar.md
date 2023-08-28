@@ -9,16 +9,16 @@
 ### 单元属性
   - [材料 `/MATERIAL/`](https://github.com/Psycho115/fpm.github.io/wiki/material)
   - [截面 `/SECTION/`](https://github.com/Psycho115/fpm.github.io/wiki/section)
-  - [实常数 `/REALCONSTANT/`](/REALCONSTANT/REALCONSTANT.md)
+  - [实常数 `/REALCONSTANT/`]
 ### 分析建模
-  - [荷载 `/LOAD/`](/LOAD/LOAD.md)
-  - [边界 `/CONSTRAINT/`](/CONSTRAINT/CONSTRAINT.md)
-  - [多质点约束 `/MPC/`](/MPC/MPC.md)
+  - [荷载 `/LOAD/`]
+  - [边界 `/CONSTRAINT/`]
+  - [多质点约束 `/MPC/`]
 ### 建模辅助
   - [质点集 `/PARTICLE_SET/`](https://github.com/Psycho115/fpm.github.io/wiki/set)
   - [单元集 `/ELEM_SET/`](https://github.com/Psycho115/fpm.github.io/wiki/set)
   - [时程序列 `/SEQUENCE/`](https://github.com/Psycho115/fpm.github.io/wiki/sequence)
 ### 求解设定
-  - [求解步 `/STEP/`](/STEP/STEP.md)
+  - [求解步 `/STEP/`]
   - 求解设置
 ## DEMOS
