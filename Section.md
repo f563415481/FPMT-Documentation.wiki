@@ -35,7 +35,7 @@ sect_type	    | 截面类型关键词
 
 不同截面类型的几何参数通过 `SHAPE` 关键词进行设置。
 
-#### 矩形截面 `RECT`
+### 矩形截面 `RECT`
 
 矩形截面适用于索、杆、梁等线单元。
 
@@ -54,7 +54,7 @@ sect_id, sect_name, SHAPE, [w], [h]
 1, sect_rect, SHAPE, 0.1, 0.1
 ```
 
-#### 圆管截面 `TUBE`
+### 圆管截面 `TUBE`
 
 圆管截面适用于索、杆、梁等线单元。
 
@@ -73,7 +73,7 @@ sect_id, sect_name, SHAPE, [d], [t]
 1, sect_tube, SHAPE, 0.1, 0.03
 ```
 
-#### 圆形截面 `ROUND`
+### 圆形截面 `ROUND`
 
 圆形截面适用于索、杆、梁等线单元。
 
@@ -91,7 +91,7 @@ sect_id, sect_name, SHAPE, [d]
 1, sect_round, SHAPE, 0.2
 ```
 
-#### 箱型截面 `BOX`
+### 箱型截面 `BOX`
 
 箱型截面适用于索、杆、梁等线单元。
 
@@ -112,7 +112,7 @@ sect_id, sect_name, SHAPE, [w], [h], [t_w], [t_h]
 1, sect_box, SHAPE, 0.2, 0.025, 0.25, 0.025 
 ```
 
-#### 自定义截面 `CUSTOM`
+### 自定义截面 `CUSTOM`
 
 自定义截面忽略截面的几何形状，直接定义截面面积、惯性矩等信息，适用于索、杆等线单元，以及除纤维梁之外的梁单元。
 
@@ -133,7 +133,7 @@ sect_id, sect_name, SHAPE, [A], [I_y], [I_z], [I_yz]
 1, sect_custom, SHAPE, 0.5, 0.1, 0.1, 0.2
 ```
 
-#### 纤维截面 `FIBER`
+### 纤维截面 `FIBER`
 
 纤维截面通过 `ADDFIBER` 命令直接定义截面中的每一根纤维的位置和面积，每根纤维视为权重为纤维面积的截面积分点，主要用于纤维梁中截面塑性开展的精细模拟，也适用于索、杆、梁等线单元的常规分析。
 
@@ -158,7 +158,7 @@ sect_id, sect_name, ADDFIBER, [y], [z], [A]
 1, sect_rebar, ADDFIBER, -0.105, 0.105, 0.000381 
 ```
 
-#### 厚度截面 `THICK`
+### 厚度截面 `THICK`
 
 厚度截面适用于膜、壳单元法向的厚度。
 
@@ -176,7 +176,7 @@ sect_id, sect_name, SHAPE, [t]
 1, sect_shell, SHAPE, 0.01
 ```
 
-### 截面转角 `ANGLE`
+## 截面转角 `ANGLE`
 
 对于非中心对称的截面形状，如 `RECT`、`BOX` 等，可以通过 `ANGLE` 关键词设置截面在梁局部坐标系下的欧拉角。
 
