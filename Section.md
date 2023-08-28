@@ -178,15 +178,15 @@ sect_id, sect_name, SHAPE, [t]
 
 ### 截面转角 `ANGLE`
 
-- 前置条件
-  - 截面种类 `TYPE` 已定义
+对于非中心对称的截面形状，如 `RECT`、`BOX` 等，可以通过 `ANGLE` 关键词设置截面在梁局部坐标系下的欧拉角。
 
-> $N_{sect}$, sectName, `ANGLE`, $\phi$
+```
+sect_id, sect_name, ANGLE, [phi]
+```
 
 参数 | 说明
 -- | --
-| `KEYWORD` = `ANGLE` |                    |
-| $\phi$              | 截面欧拉角，角度制 |
+| phi	| 截面欧拉角（角度制） |
 
 ```c
 1, sect_RECT, TYPE, RECT
