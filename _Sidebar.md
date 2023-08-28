@@ -7,8 +7,8 @@
   - [单元 `/ELEM/`](https://github.com/Psycho115/fpm.github.io/wiki/ELEMENT)
   - [单元属性 `/ELEM_PROP/`](https://github.com/Psycho115/fpm.github.io/wiki/ELEMENT)
 ### 单元属性
-  - [材料 `/MATERIAL/`](/MATERIAL/MATERIAL.md)
-  - [截面 `/SECTION/`](/SECTION/SECTION.md)
+  - [材料 `/MATERIAL/`](https://github.com/Psycho115/fpm.github.io/wiki/MATERIAL)
+  - [截面 `/SECTION/`](https://github.com/Psycho115/fpm.github.io/wiki/SECTION)
   - [实常数 `/REALCONSTANT/`](/REALCONSTANT/REALCONSTANT.md)
 ### 分析建模
   - [荷载 `/LOAD/`](/LOAD/LOAD.md)
