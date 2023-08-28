@@ -15,8 +15,8 @@
   - [边界 `/CONSTRAINT/`](/CONSTRAINT/CONSTRAINT.md)
   - [多质点约束 `/MPC/`](/MPC/MPC.md)
 ### 建模辅助
-  - [质点集 `/PARTICLE_SET/`](/SET/PARTICLESET.md)
-  - [单元集 `/ELEM_SET/`](/set/ELEMENTSET.md)
+  - [质点集 `/PARTICLE_SET/`](https://github.com/Psycho115/fpm.github.io/wiki/set)
+  - [单元集 `/ELEM_SET/`](https://github.com/Psycho115/fpm.github.io/wiki/set)
   - [时程序列 `/SEQUENCE/`](https://github.com/Psycho115/fpm.github.io/wiki/sequence)
 ### 求解设定
   - [求解步 `/STEP/`](/STEP/STEP.md)
