@@ -101,9 +101,12 @@ mixted_set_1, ENUMERATE, 25, 30
 ##
 
 /PARTICLE_SET/
+// set 1, 2, 3, 4, 5
 pset1, ENUMERATE, 1, 3, 5
 pset1, ENUMERATE, 2, 4
+// set 1, 3, 5
 pset2, GENERATE, 1, 5, 2
+// set 2, 3, 4
 pset3, LOC, Z, -1.0, 1.0
 ##
 
@@ -115,7 +118,9 @@ pset3, LOC, Z, -1.0, 1.0
 ##
 
 /ELEMENT_SET/
+// set 2, 4
 eset1, ENUMERATE, 2, 4
+// set, 1, 2, 3, 4
 eset2, GENERATE, 1, 4, 1
 ##
 ```
