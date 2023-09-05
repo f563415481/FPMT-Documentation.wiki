@@ -26,7 +26,7 @@ mat_type  | 材料类型关键词
 
 材料通用参数定义密度、弹性模量、泊松比等与材料本构类型无关的通用参数。 [`DENS`] (#dens)
 
-### 密度 ### `DENS`
+### `DENS` 密度 
 ```c
 mat_id, mat_name, DENS, [rho]
 ```
