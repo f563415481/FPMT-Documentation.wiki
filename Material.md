@@ -24,7 +24,7 @@ mat_type  | 材料类型关键词
 
 ## 材料通用参数定义
 
-材料通用参数定义密度、弹性模量、泊松比等与材料本构类型无关的通用参数。[密度 `DENS`](#密度-dens), [弹性模量 `EM`](#弹性模量-em), [泊松比 `NU`](#泊松比-nu), [材料阻尼 `RDMP`](#材料阻尼-rdmp-optional), [材料断裂参数 `FRAC`](#材料断裂参数-frac-optional)
+材料通用参数定义密度、弹性模量、泊松比等与材料本构类型无关的通用参数。[密度 `DENS`](#密度-dens), [弹性模量 `EM`](#弹性模量-em), [泊松比 `NU`](#泊松比-nu), [材料阻尼 `RDMP`](#材料阻尼-rdmp-optional), [材料断裂参数 `FRAC`](#材料断裂参数-frac-optional), [子类别 `SUB`](#子类别-sub-optional), [颜色 `COLOR`](#颜色-clolr-optional)。
 
 ### 密度 `DENS` 
 ```c
@@ -102,7 +102,7 @@ E_frac  | 材料断裂释放能
 1, mat1, FRAC, 7.0e8, 12.25e3
 ```
 
-### 子类别 `SUB`
+### 子类别 `SUB` (Optional)
 
 ```c
 mat_id, mat_name, SUB, [sub]
@@ -116,6 +116,22 @@ sub      | 材料子类别
 ```c
 1, mat_LE, SUB, 5
 ```
+
+### 颜色 `COLOR` (Optional)
+
+```c
+mat_id, mat_name, COLOR, [r], [g], [b]
+```
+
+参数 | 说明
+--- | ---
+`COLOR`  | `KEYWORD`
+r,g,b    | 颜色RGB值
+
+```c
+1, mat_LE, COLOR, 0, 63, 136
+```
+
 ## 材料类型参数
 
 下表列出了平台目前支持的材料类型：
