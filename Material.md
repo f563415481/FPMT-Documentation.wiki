@@ -448,7 +448,7 @@ mat_id, mat_name, MONO, [k1], [k2], [k3]    	    //`MONO`-单调加载曲线控�
 mat_id, mat_name, SKELET, [a], [b0], [b1], [b2]     //`SKELET`-骨架曲线控制参数
 ```
 
-### 钢材滞回本构(考虑局部屈曲) `SHCM03`
+### 钢材滞回本构(考虑局部屈曲)材料 `SHCM03`
 
 包含参数`BUCK`, `SIG`, `MONO`, `SKELET`, `FATIGUE`。
 
@@ -458,6 +458,15 @@ mat_id, mat_name, MONO, [k1], [k2], [k3]   		//`MONO`-单调加载曲线控制�
 mat_id, mat_name, SKELET, [a], [b0], [b1], [b2] 	//`SKELET`-骨架曲线控制参数
 mat_id, mat_name, BUCK, [epscr]    			//`BUCK`-局部屈曲临界应变
 mat_id, mat_name, FATIGUE, [fatibeta]    		//`FATIGUE`-疲劳参数
+```
+
+### 粘弹性本构材料 `VE`
+
+包含参数`K1`, `G1`。
+
+```c
+mat_id, mat_name, K1, [k], [beta]         //`K1`-粘性体积模量参数 { k-短期体积模量增量, beta-体积变形粘性系数 }
+mat_id, mat_name, G1, [g], [alpha]        //`G1`-粘性剪切模量参数 { g-短期剪切模量增量, alpha-剪切变形粘性系数 }
 ```
 
 ## 示例
