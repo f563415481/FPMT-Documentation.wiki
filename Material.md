@@ -448,6 +448,18 @@ mat_id, mat_name, MONO, [k1], [k2], [k3]    	    //`MONO`-单调加载曲线控�
 mat_id, mat_name, SKELET, [a], [b0], [b1], [b2]     //`SKELET`-骨架曲线控制参数
 ```
 
+### 钢材滞回本构(考虑局部屈曲) `SHCM03`
+
+包含参数`BUCK`, `SIG`, `MONO`, `SKELET`, `FATIGUE`。
+
+```c
+mat_id, mat_name, SIG, [sigy], [sigu]			//`SIG`-力学参数 { sigy-屈服应力，sigu-极限应力 }
+mat_id, mat_name, MONO, [k1], [k2], [k3]   		//`MONO`-单调加载曲线控制参数
+mat_id, mat_name, SKELET, [a], [b0], [b1], [b2] 	//`SKELET`-骨架曲线控制参数
+mat_id, mat_name, BUCK, [epscr]    			//`BUCK`-局部屈曲临界应变
+mat_id, mat_name, FATIGUE, [fatibeta]    		//`FATIGUE`-疲劳参数
+```
+
 ## 示例
 
 ```c
