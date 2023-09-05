@@ -17,7 +17,7 @@ sect_id, sect_name, KEYWORD, ...
 sect_id					| 截面编号, 从1开始, 必须连续编号
 sect_name		| 截面名称, 自定义, 不能重名     
 sect_type	    | 截面类型关键词
-`KEYWORD`	| 参数关键词[`SHAPE`](#截面类型参数), [`ANGLE`](#截面转角-angle]                         
+`KEYWORD`	| 参数关键词[`SHAPE`](#截面类型参数), [`ANGLE`](#截面转角-angle)                         
 
 ## 截面类型参数
 
