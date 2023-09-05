@@ -145,7 +145,7 @@ r,g,b    | 颜色RGB值
 | [`CONC2`/ `Concrete02 本构`](#concrete02材料-conc2)    | `COMP`/ `TENS`                             | Compr_Envlp, Tens_Envlp, Stress1D_CONS2 |
 | [`DP`/ `Drucker-Prager 本构`](#drucker-prager-材料-dp) | `DP`                                       | 2D/ 3D                                  |
 | [`SGMP`/ `钢材GMP本构`](#钢材gmp本构材料-sgmp)           | `BHI`/ `R`/ `COMP`/ `TENS`                 | 1D                                      |
-| [`BoucWen`/ `Bouc‑Wen滞回本构`](#bouc‑wen滞回本构材料-boucwen)     | `RATIO`/ `PARAM`                  | 1D                                      |
+| [`BoucWen`/ `Bouc‑Wen滞回本构`](#boucwen滞回本构材料-boucwen)     | `RATIO`/ `PARAM`                  | 1D                                      |
 | [`CDP`/ `混凝土损伤塑性本构`](#混凝土损伤塑性本构材料-cdp)     | `CDP_GEN`/ `CDP_TENS`/ `CDP_COMP`          | 2D/ 3D                                  |
 | [`HE`/ `超弹性本构`](#超弹性本构材料-he)           | `NUM`/ `C01`/ `C10`/ `D1`/ `VAN`           | 1D/ 2D/ 3D                              |
 | [`MISO`/ `多线性等向强化本构`](#多线性等向强化本构材料-miso)     | `SKCU`/ `PLCU`                             | 1D                                      |
@@ -334,7 +334,7 @@ mat_id, mat_name, TENS, [v1], [v2]
 v1      | coefficient for isotropic hardening
 v2      | 
 
-### Bouc‑Wen滞回本构材料 `BoucWen`
+### BoucWen滞回本构材料 `BoucWen`
 
 包含参数`RATIO`, `PARAM`。
 #### `RATIO`
@@ -448,9 +448,9 @@ mat_id, mat_name, MONO, [k1], [k2], [k3]    	    //`MONO`-单调加载曲线控�
 mat_id, mat_name, SKELET, [a], [b0], [b1], [b2]     //`SKELET`-骨架曲线控制参数
 ```
 
-### 钢材滞回本构(考虑局部屈曲)材料 `SHCM03`
+### 钢材滞回本构材料 `SHCM03`
 
-包含参数`BUCK`, `SIG`, `MONO`, `SKELET`, `FATIGUE`。
+考虑局部屈曲，包含参数`BUCK`, `SIG`, `MONO`, `SKELET`, `FATIGUE`。
 
 ```c
 mat_id, mat_name, SIG, [sigy], [sigu]			//`SIG`-力学参数 { sigy-屈服应力，sigu-极限应力 }
