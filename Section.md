@@ -17,7 +17,7 @@ sect_id, sect_name, KEYWORD, ...
 sect_id					| 截面编号, 从1开始, 必须连续编号
 sect_name		| 截面名称, 自定义, 不能重名     
 sect_type	    | 截面类型关键词
-`KEYWORD`	| 参数关键词[`SHAPE`](#截面类型参数), [`ANGLE`](#截面转角-angle)                         
+`KEYWORD`	| 参数关键词[`SHAPE`](#截面类型参数), [`ANGLE`](#截面转角-angle), `ADDFIBER`                         
 
 ## 截面类型参数
 
@@ -34,8 +34,8 @@ sect_type	    | 截面类型关键词
 | [`CUSTOM`/`自定义截面`](#自定义截面-custom)    |       |
 | [`THICK`/`厚度截面`](#厚度截面-thick)          | 2D    |
 | [`SOLID`/`实体截面`（未启用）] | 3D    |
-| [`LAYER`/`层截面`]             | 2D    |
-| [`COLAYER`/`组合层截面`]       | 2D/3D |
+| [`LAYER`/`层截面`](#层截面-layer)             | 2D    |
+| [`COLAYER`/`组合层截面`](#组合层截面-colayer)  | 2D/3D |
 
 不同截面类型的几何参数通过 `SHAPE` 关键词进行设置。
 
@@ -178,6 +178,33 @@ sect_id, sect_name, SHAPE, [t]
 ```c
 1, sect_shell, TYPE, THICK
 1, sect_shell, SHAPE, 0.01
+```
+
+### 层截面 `LAYER`
+
+仅应用于`COLAYER`的子层设置。
+
+```
+sect_id, sect_name, TYPE, LAYER
+sect_id, sect_name, SHAPE, [w]
+设置eularAngle后为钢筋网截面，eularAngle为钢筋与等参坐标轴1的夹角，此时`SHAPE`的写法改为：
+sect_id, sect_name, SHAPE, [ratio], [height]
+```
+
+参数 | 说明
+-- | --
+| w | 宽度 |
+| ratio | 截面配筋率 |
+| height| 距离组合层截面的高度`height>0` |
+
+### 组合层截面 `COLAYER`
+
+`COMP`和`DOF`。
+
+```
+sect_id, sect_name, TYPE, COLAYER
+sect_id, sect_name, COMP, [matNo], [sectNo]  //`COMP`-截面子层 {matNo-子层材料序号， sectNo-子层截面序号`只允许LAYER`}
+sect_id, sect_name, DOF, [m_dof]             //`DOF`-类别设置`默认m_dof=3`
 ```
 
 ## 截面转角 `ANGLE`
