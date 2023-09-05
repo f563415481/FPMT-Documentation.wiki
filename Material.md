@@ -411,13 +411,13 @@ Ctorren       |
 包含参数`SUB`, `NUM`, `C01`, `C10`, `D1`, `VAN`。
 
 ```c
-mat_id, mat_name, SUB, subType              //`SUB`-子类别 { Neo-Hookean, Mooney-Rivlin, Arruda-Boyce, Ogden,
+mat_id, mat_name, SUB, [subType]             //`SUB`-子类别 { Neo-Hookean, Mooney-Rivlin, Arruda-Boyce, Ogden,
                                              多项式, 简化多项式, Van der Waals, Yeoh, Marlow`序号从1开始`}
-mat_id, mat_name, NUM, n           	    //`NUM`-超弹性材料的组件数量 `n<=4`
-mat_id, mat_name, C01, C01[4]               //`C01`[4] = {C01, C02, C03, C12};
-mat_id, mat_name, C10, C10[4]               //`C10`[4] = { C10, C20, C30, C21};
-mat_id, mat_name, D1, D1[4]                 //`D1`[4] = { D1, D2, D3, C11};
-mat_id, mat_name, VAN, μ, λm, α, β          //`VAN`-Van der Waals模型相关参数
+mat_id, mat_name, NUM, [n ]          	    //`NUM`-超弹性材料的组件数量 `n<=4`
+mat_id, mat_name, C01, [C01[4]]             //`C01`[4] = {C01, C02, C03, C12};
+mat_id, mat_name, C10, [C10[4]]             //`C10`[4] = { C10, C20, C30, C21};
+mat_id, mat_name, D1, [D1[4]]               //`D1`[4] = { D1, D2, D3, C11};
+mat_id, mat_name, VAN, [μ], [λm], [α], [β]          //`VAN`-Van der Waals模型相关参数
 ```
 
 ### 多线性等向强化本构材料 `MISO`
@@ -425,10 +425,28 @@ mat_id, mat_name, VAN, μ, λm, α, β          //`VAN`-Van der Waals模型相�
 包含参数`SKCU`, `PLCU`。
 
 ```c
-mat_id, mat_name, SKCU, seq_name	    //`SKCU`-应力应变曲线对应的序列名`与PLCU选其一`
-mat_id, mat_name, PLCU, seq_name	    //`PLCU`-应力塑性应变曲线对应的序列名`与SKCU选其一`
+mat_id, mat_name, SKCU, [seq_name]	    //`SKCU`-应力应变曲线对应的序列名`与PLCU选其一`
+mat_id, mat_name, PLCU, [seq_name]	    //`PLCU`-应力塑性应变曲线对应的序列名`与SKCU选其一`
 ```
 
+### 多线性随动强化本构材料 `MKIN`
+
+包含参数`SKCU`, `PLCU`。
+
+```c
+mat_id, mat_name, SKCU, [seq_name]	    //`SKCU`-应力应变曲线对应的序列名`与PLCU选其一`
+mat_id, mat_name, PLCU, [seq_name]	    //`PLCU`-应力塑性应变曲线对应的序列名`与SKCU选其一`
+```
+
+### 多钢材滞回本构材料 `SHCM02`
+
+包含参数`SIG`, `MONO`, `SKELET`。
+
+```c
+mat_id, mat_name, SIG, [sigy], [sigu]   	    //`SIG`-力学参数 { sigy-屈服应力，sigu-极限应力 }
+mat_id, mat_name, MONO, [k1], [k2], [k3]    	    //`MONO`-单调加载曲线控制参数
+mat_id, mat_name, SKELET, [a], [b0], [b1], [b2]     //`SKELET`-骨架曲线控制参数
+```
 
 ## 示例
 
