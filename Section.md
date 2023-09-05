@@ -101,14 +101,14 @@ sect_id, sect_name, SHAPE, [d]
 
 ```
 sect_id, sect_name, TYPE, BOX
-sect_id, sect_name, SHAPE, [w], [h], [t_w], [t_h]
+sect_id, sect_name, SHAPE, [w], [t_w], [h], [t_h]
 ```
 
 参数 | 说明
 -- | --
 | w   | 矩形宽度     |
-| h   | 矩形高度     |
 | t_w | 宽度方向厚度 |
+| h   | 矩形高度     |
 | t_h | 高度方向厚度 |
 
 ```c
