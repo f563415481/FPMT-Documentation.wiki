@@ -9,7 +9,7 @@
 ### 单元属性
   - [材料 `/MATERIAL/`](https://github.com/Psycho115/fpm.github.io/wiki/material)
   - [截面 `/SECTION/`](https://github.com/Psycho115/fpm.github.io/wiki/section)
-  - [实常数 `/REALCONSTANT/`]
+  - [实常数 `/REALCONSTANT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/CONSTANT)
 ### 分析建模
   - [荷载 `/LOAD/`](https://github.com/Psycho115/FPMT-Documentation/wiki/LOAD)
   - [边界 `/CONSTRAINT/`]
