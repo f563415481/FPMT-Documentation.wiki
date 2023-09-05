@@ -150,7 +150,7 @@ r,g,b    | 颜色RGB值
 | [`HE`/ `超弹性本构`](#超弹性本构材料-he)           | `NUM`/ `C01`/ `C10`/ `D1`/ `VAN`           | 1D/ 2D/ 3D                              |
 | [`MISO`/ `多线性等向强化本构`](#多线性等向强化本构材料-miso)     | `SKCU`/ `PLCU`                             | 1D                                      |
 | [`MKIN`/ `多线性随动强化本构`](#多线性随动强化本构材料-mkin)     | `SKCU`/ `PLCU`                             | 1D                                      |
-| [`SHCM02`/ `钢材滞回本构`](#多钢材滞回本构材料-shcm02)        | `SIG`/ `MONO`/ `SKELET`                    | 1D                                      |
+| [`SHCM02`/ `钢材滞回本构`](#钢材滞回本构材料-shcm02)        | `SIG`/ `MONO`/ `SKELET`                    | 1D                                      |
 | [`SHCM03`/ `钢材滞回本构(考虑局部屈曲)`](#钢材滞回本构(考虑局部屈曲)材料-shcm03) | `BUCK`/ `SIG`/ `MONO`/ `SKELET`/ `FATIGUE` | 1D                        |
 | [`VE`/ `粘弹性本构`](#粘弹性本构材料-ve)         | `K1`/ `G1`                                 | 1D/ 2D/ 3D                              |
 
@@ -438,7 +438,7 @@ mat_id, mat_name, SKCU, [seq_name]	    //`SKCU`-应力应变曲线对应的序�
 mat_id, mat_name, PLCU, [seq_name]	    //`PLCU`-应力塑性应变曲线对应的序列名`与SKCU选其一`
 ```
 
-### 多钢材滞回本构材料 `SHCM02`
+### 钢材滞回本构材料 `SHCM02`
 
 包含参数`SIG`, `MONO`, `SKELET`。
 
