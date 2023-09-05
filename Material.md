@@ -136,12 +136,23 @@ r,g,b    | 颜色RGB值
 
 下表列出了平台目前支持的材料类型：
 
-`TYPE`  | 说明
-------- | -
-`LE`    | 线弹性本构  
-`BILH`  | 双线性塑性本构 
-`DP`    | DruckerPrager 本构 
-`CONC2` | 单轴约束混凝土本构 Concrete02 
+** `TYPE`对应的材料类型关键词**
+
+| `TYPE`                             | 包含参数（除通用）                         | 维度                                    |
+| -------------------------------------- | ------------------------------------------ | --------------------------------------- |
+| `LE`/ `线弹性本构`                     |                                            | 1D/ 2D/ 3D                              |
+| `BILH`/ `双线性强化本构`               | `NONH`/ `ISOH`/ `KINH`/ `COMH`             | 1D/ 2D/ 3D                              |
+| `CONC2`/ `Concrete02 本构`             | `COMP`/ `TENS`                             | Compr_Envlp, Tens_Envlp, Stress1D_CONS2 |
+| `DP`/ `Drucker-Prager 本构`            | `DP`                                       | 2D/ 3D                                  |
+| `SGMP`/ `钢材GMP本构`                  | `BHI`/ `R`/ `COMP`/ `TENS`                 | 1D                                      |
+| `BoucWen`/ `Bouc‑Wen滞回本构`          | `RATIO`/ `PARAM`                           | 1D                                      |
+| `CDP`/ `混凝土损伤塑性本构`            | `CDP_GEN`/ `CDP_TENS`/ `CDP_COMP`          | 2D/ 3D                                  |
+| `HE`/ `超弹性本构`                     | `NUM`/ `C01`/ `C10`/ `D1`/ `VAN`           | 1D/ 2D/ 3D                              |
+| `MISO`/ `多线性等向强化本构`           | `SKCU`/ `PLCU`                             | 1D                                      |
+| `MKIN`/ `多线性随动强化本构`           | `SKCU`/ `PLCU`                             | 1D                                      |
+| `SHCM02`/ `钢材滞回本构`               | `SIG`/ `MONO`/ `SKELET`                    | 1D                                      |
+| `SHCM03`/ `钢材滞回本构(考虑局部屈曲)` | `BUCK`/ `SIG`/ `MONO`/ `SKELET`/ `FATIGUE` | 1D                                      |
+| `VE`/ `粘弹性本构`                     | `K1`/ `G1`                                 | 1D/ 2D/ 3D                              |
 
 ### 线弹性材料 `LE`
 
