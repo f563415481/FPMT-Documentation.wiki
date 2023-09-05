@@ -285,7 +285,7 @@ Ets     | 混凝土受压软化模量
 
 ### 钢材GMP本构材料 `SGMP`
 
-包含参数`BHI`, `R`, `COMP`, TENS。具体参数可参考[网页](https://opensees.berkeley.edu/wiki/index.php/Steel02_Material_--_Giuffr%C3%A9-Menegotto-Pinto_Model_with_Isotropic_Strain_Hardening)。
+包含参数`BHI`, `R`, `COMP`, `TENS`。具体参数可参考[网页](https://opensees.berkeley.edu/wiki/index.php/Steel02_Material_--_Giuffr%C3%A9-Menegotto-Pinto_Model_with_Isotropic_Strain_Hardening)。
 #### `BHI`
 ```c
 mat_id, mat_name, BHI, [sigCr], [HardenRatio] 
@@ -301,6 +301,7 @@ HardenRatio  | 硬化率 (Esh/E0)
 ```c
 mat_id, mat_name, R, [R0], [ChangeR1], [ChangeR2]
 ```
+
 
 参数 | 说明
 --- | ---
@@ -331,6 +332,33 @@ mat_id, mat_name, TENS, [v1], [v2]
 `TENS`     | `KEYWORD`
 v1      | coefficient for isotropic hardening
 v2      | 
+
+### Bouc‑Wen滞回本构材料 `BoucWen`
+
+包含参数`RATIO`, `PARAM`。
+#### `RATIO`
+```c
+mat_id, mat_name, RATIO, [ratio]
+```
+
+参数 | 说明
+--- | ---
+`RATIO`     | `KEYWORD`
+ratio       | 屈服后刚度与弹性刚度比值
+
+#### `PARAM`
+```c
+mat_id, mat_name, PARAM, [Fy], [beta], [gama], [exp]		
+```
+
+参数 | 说明
+--- | ---
+`PARAM`     | `KEYWORD`
+Fy          | 屈服强度
+beta        | 曲线形状参数
+gama        | 曲线形状参数
+exp         | 曲线拐点锐化指数
+`beta`和`gama``可限制和为1`
 
 ## 示例
 
