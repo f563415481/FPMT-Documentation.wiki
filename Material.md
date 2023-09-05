@@ -19,7 +19,7 @@ mat_id, mat_name, KEYWORD, ...
 --- | ---
 mat_id    | 材料编号, 从1开始, 必须连续编号 
 mat_name  | 材料名称, 自定义, 不能重名 
-mat_type  | 材料类型关键词 
+[mat_type](#材料类型参数)  | 材料类型关键词 
 `KEYWORD` | 参数关键词 
 
 ## 材料通用参数定义
