@@ -309,6 +309,7 @@ mat_id, mat_name, R, [R0], [ChangeR1], [ChangeR2]
 R0      | 控制从弹性进入塑性时过度曲线曲率的经验参数
 ChangeR1  | 
 ChangeR2  | 
+
 推荐值：R0取10-20，CR1=0.925；CR2=0.15；
 
 #### `COMP` 受压参数
@@ -358,6 +359,7 @@ Fy          | 屈服强度
 beta        | 曲线形状参数
 gama        | 曲线形状参数
 exp         | 曲线拐点锐化指数
+
 `beta`和`gama``可限制和为1`
 
 ## 示例
