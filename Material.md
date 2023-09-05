@@ -362,6 +362,50 @@ exp         | 曲线拐点锐化指数
 
 `beta`和`gama``可限制和为1`
 
+### 混凝土损伤塑性本构材料 `CDP`
+
+包含参数`CDP_GEN`, `CDP_TENS`, `CDP_COMP`。
+#### `CDP_GEN`
+```c
+mat_id, mat_name, `CDP_GEN`, [ap], [Maxite]
+```
+
+参数 | 说明
+--- | ---
+`CDP_GEN`     | `KEYWORD`
+ap            | 
+Maxite        |   
+
+#### `CDP_TENS`
+```c
+mat_id, mat_name, `CDP_TENS`, [ft], [at], [Dt], [gt], [wt], [Ttorren]
+```
+
+参数 | 说明
+--- | ---
+`CDP_TENS`     | `KEYWORD`
+ft            | 
+at            | 
+Dt            | 
+gt            | 
+wt            | 
+Ttorren       | 
+  
+#### `CDP_COMP`
+```c
+mat_id, mat_name, `CDP_COMP`, fc, ratio, Dc, gc, wc,  Ctorren
+```
+
+参数 | 说明
+--- | ---
+`CDP_COMP`     | `KEYWORD`
+fc            | 
+ratio         | 
+Dc            | 
+gc            | 
+wc            | 
+Ctorren       | 
+
 ## 示例
 
 ```c
