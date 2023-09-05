@@ -420,6 +420,14 @@ mat_id, mat_name, D1, D1[4]                 //`D1`[4] = { D1, D2, D3, C11};
 mat_id, mat_name, VAN, μ, λm, α, β          //`VAN`-Van der Waals模型相关参数
 ```
 
+### 多线性等向强化本构材料 `MISO`
+
+包含参数`SKCU`, `PLCU`。
+
+```c
+mat_id, mat_name, SKCU, seq_name	    //`SKCU`-应力应变曲线对应的序列名`与PLCU选其一`
+mat_id, mat_name, PLCU, seq_name	    //`PLCU`-应力塑性应变曲线对应的序列名`与SKCU选其一`
+```
 
 
 ## 示例
