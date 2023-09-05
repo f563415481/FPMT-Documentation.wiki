@@ -151,7 +151,7 @@ r,g,b    | 颜色RGB值
 | [`MISO`/ `多线性等向强化本构`](#多线性等向强化本构材料-miso)     | `SKCU`/ `PLCU`                             | 1D                                      |
 | [`MKIN`/ `多线性随动强化本构`](#多线性随动强化本构材料-mkin)     | `SKCU`/ `PLCU`                             | 1D                                      |
 | [`SHCM02`/ `钢材滞回本构`](#钢材滞回本构材料-shcm02)        | `SIG`/ `MONO`/ `SKELET`                    | 1D                                      |
-| [`SHCM03`/ `钢材滞回本构(考虑局部屈曲)`](#钢材滞回本构(考虑局部屈曲)材料-shcm03) | `BUCK`/ `SIG`/ `MONO`/ `SKELET`/ `FATIGUE` | 1D                        |
+| [`SHCM03`/ `钢材滞回本构(考虑局部屈曲)`](#钢材滞回本构材料-shcm03) | `BUCK`/ `SIG`/ `MONO`/ `SKELET`/ `FATIGUE` | 1D                        |
 | [`VE`/ `粘弹性本构`](#粘弹性本构材料-ve)         | `K1`/ `G1`                                 | 1D/ 2D/ 3D                              |
 
 ### 线弹性材料 `LE`
