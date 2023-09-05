@@ -142,7 +142,7 @@ r,g,b    | 颜色RGB值
 | -------------------------------------- | ------------------------------------------ | --------------------------------------- |
 | [`LE`/ `线弹性本构`](#线弹性材料-le)    |                                            | 1D/ 2D/ 3D                              |
 | [`BILH`/ `双线性强化本构`](#双线性混合强化材料-bilh)   | `NONH`/ `ISOH`/ `KINH`/ `COMH`             | 1D/ 2D/ 3D                              |
-| `CONC2`/ `Concrete02 本构`(#concrete02材料-conc2)    | `COMP`/ `TENS`                             | Compr_Envlp, Tens_Envlp, Stress1D_CONS2 |
+| [`CONC2`/ `Concrete02 本构`](#concrete02材料-conc2)    | `COMP`/ `TENS`                             | Compr_Envlp, Tens_Envlp, Stress1D_CONS2 |
 | [`DP`/ `Drucker-Prager 本构`](#drucker-prager-材料-dp) | `DP`                                       | 2D/ 3D                                  |
 | `SGMP`/ `钢材GMP本构`                  | `BHI`/ `R`/ `COMP`/ `TENS`                 | 1D                                      |
 | `BoucWen`/ `Bouc‑Wen滞回本构`          | `RATIO`/ `PARAM`                           | 1D                                      |
@@ -282,6 +282,55 @@ mat_id, mat_name, TENS, [ft], [Ets]
 `TENS`  | `KEYWORD`   
 ft      | 混凝土受拉强度     
 Ets     | 混凝土受压软化模量 
+
+### 钢材GMP本构材料 `SGMP`
+
+包含参数`BHI`, `R`, `COMP`, TENS。具体参数可参考[网页](https://opensees.berkeley.edu/wiki/index.php/Steel02_Material_--_Giuffr%C3%A9-Menegotto-Pinto_Model_with_Isotropic_Strain_Hardening)。
+#### `BHI`
+```c
+mat_id, mat_name, BHI, [sigCr], [HardenRatio] 
+```
+
+参数 | 说明
+--- | ---
+`BHI`     | `KEYWORD`
+sigCr     | 屈服应力
+HardenRatio  | 硬化率 (Esh/E0)
+
+#### `R`
+```c
+mat_id, mat_name, R, [R0], [ChangeR1], [ChangeR2]
+```
+
+参数 | 说明
+--- | ---
+`R`     | `KEYWORD`
+R0      | 控制从弹性进入塑性时过度曲线曲率的经验参数
+ChangeR1  | 
+ChangeR2  | 
+推荐值：R0取10-20，CR1=0.925；CR2=0.15；
+
+#### `COMP` 受压参数
+```c
+mat_id, mat_name, COMP, [v1], [v2] 
+```
+
+参数 | 说明
+--- | ---
+`COMP`     | `KEYWORD`
+v1      | coefficient for isotropic hardening
+v2      | 
+
+#### `TENS` 受拉参数
+```c
+mat_id, mat_name, TENS, [v1], [v2] 
+```
+
+参数 | 说明
+--- | ---
+`TENS`     | `KEYWORD`
+v1      | coefficient for isotropic hardening
+v2      | 
 
 ## 示例
 
