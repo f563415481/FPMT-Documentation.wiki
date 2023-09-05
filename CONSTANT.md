@@ -34,50 +34,50 @@ rNo, rName, `{ParamName}`, param
 `PRES`（索）: 
 ```c++
 rNo, rName, `STRESS`, m_sig                                  	//`STRESS`- 预应力
-rNo, rName, `FORCE`, m_fn										 //`FORCE`- 预轴力
-rNo, rName, `LENGTH`, m_L0									  //`LENGTH`- 原长 
+rNo, rName, `FORCE`, m_fn				        //`FORCE`- 预轴力
+rNo, rName, `LENGTH`, m_L0					//`LENGTH`- 原长 
 ```
 
 `PRES`（膜）: 
 ```c++
-rNo, rName, `STRESS`, m_sigx, m_sigy					//`STRESS`- 预应力{m_sigx, m_sigy主应力}
-rNo, rName, `AXIS`, e1x,e1y,e1z,e2x,e2y,e2z        //`AXIS`- 主应力方向
+rNo, rName, `STRESS`, m_sigx, m_sigy				//`STRESS`- 预应力{m_sigx, m_sigy主应力}
+rNo, rName, `AXIS`, e1x,e1y,e1z,e2x,e2y,e2z                     //`AXIS`- 主应力方向
 ```
 
 `SPRG`（线弹簧）: 
 ```c++
-rNo, rName, `K`, kx, ky, kz										//`K`- 刚度系数
-rNo, rName, `C`, cx, cy, cz										 //`C`- 阻尼系数
-rNo, rName, `ALPHA`, αx, αy, αz							  //`ALPHA`- 粘性系数
-rNo, rName, `MASS`, m_Mass								  //`MASS`- 单元质量
-rNo, rName, `COR`, lcNo											//`COR`- 局部坐标系
+rNo, rName, `K`, kx, ky, kz					//`K`- 刚度系数
+rNo, rName, `C`, cx, cy, cz					//`C`- 阻尼系数
+rNo, rName, `ALPHA`, αx, αy, αz					//`ALPHA`- 粘性系数
+rNo, rName, `MASS`, m_Mass					//`MASS`- 单元质量
+rNo, rName, `COR`, lcNo						//`COR`- 局部坐标系
 ```
 
 `SPRG`（转角弹簧）: 
 ```c++
 rNo, rName, `SUB`,  `SPDP`/`EULER`/`CARDEN`/`TORSION`		//`SUB`- 确定转角弹簧模型
-rNo, rName, `K`, kx, ky, kz													 //`K`- 转角刚度系数
-rNo, rName, `C`, cx, cy, cz													 //`C`- 转角阻尼系数
-rNo, rName, `ALPHA`, αx, αy, αz											 //`ALPHA`- 转角粘性系数
-rNo, rName, `MASS`, m_Mass												//`MASS`- 单元质量
-rNo, rName, `COR`, lcNo														//`COR`- 局部坐标系
+rNo, rName, `K`, kx, ky, kz					//`K`- 转角刚度系数
+rNo, rName, `C`, cx, cy, cz					//`C`- 转角阻尼系数
+rNo, rName, `ALPHA`, αx, αy, αz					//`ALPHA`- 转角粘性系数
+rNo, rName, `MASS`, m_Mass					//`MASS`- 单元质量
+rNo, rName, `COR`, lcNo						//`COR`- 局部坐标系
 ```
 
 `MASS`:
 ```c++
-sNo, sName, `MASS`, mass_x, mass_y, mass_z				//`MASS`- 附加的集中质量
+sNo, sName, `MASS`, mass_x, mass_y, mass_z			//`MASS`- 附加的集中质量
 sNo, sName, `IM`, imxx, imyy, imzz, imxy, imyz, imxz		//`MASS`- 附加的集中转动惯量
-rNo, rName, `COR`, lcNo														//`COR`- 局部坐标系
+rNo, rName, `COR`, lcNo						//`COR`- 局部坐标系
 ```
 
 `FPS`: 
 ```c++
-rNo, rName, `K`, kh, kv														//`K`- 刚度系数 { kh初始水平刚度，kv竖向刚度`默认为0定义为无穷大`}
-rNo, rName, `NU`, ud, us, v												 //`NU`-摩擦力系数 { ud动摩擦系数，us静摩擦系数， v指数随速度变化率 }
-rNo, rName, `R`, R1, R2, H												  //`R`-曲率半径 { R1上滑块曲率半径， R2下滑块曲率半径，H轴承高度 }
-rNo, rName, `L`, L1, L2, LT, LB											//`L`-活动宽度 { L1上滑块活动宽度， R2下滑块活动宽度，LT轴承上缘宽度，LB轴承下缘宽度 }
-rNo, rName, `MASS`, m_Mass											 //`MASS`- 单元质量
-rNo, rName, `COR`, lcNo													 //`COR`- 局部坐标系
+rNo, rName, `K`, kh, kv						//`K`- 刚度系数 { kh初始水平刚度，kv竖向刚度`默认为0定义为无穷大`}
+rNo, rName, `NU`, ud, us, v					//`NU`-摩擦力系数 { ud动摩擦系数，us静摩擦系数， v指数随速度变化率 }
+rNo, rName, `R`, R1, R2, H					//`R`-曲率半径 { R1上滑块曲率半径， R2下滑块曲率半径，H轴承高度 }
+rNo, rName, `L`, L1, L2, LT, LB					//`L`-活动宽度 { L1上滑块活动宽度， R2下滑块活动宽度，LT轴承上缘宽度，LB轴承下缘宽度 }
+rNo, rName, `MASS`, m_Mass					//`MASS`- 单元质量
+rNo, rName, `COR`, lcNo						//`COR`- 局部坐标系
 ```
 
 **示例**
