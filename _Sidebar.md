@@ -11,7 +11,7 @@
   - [截面 `/SECTION/`](https://github.com/Psycho115/fpm.github.io/wiki/section)
   - [实常数 `/REALCONSTANT/`]
 ### 分析建模
-  - [荷载 `/LOAD/`]
+  - [荷载 `/LOAD/`](https://github.com/Psycho115/FPMT-Documentation/wiki/LOAD)
   - [边界 `/CONSTRAINT/`]
   - [多质点约束 `/MPC/`]
 ### 建模辅助
