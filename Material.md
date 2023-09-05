@@ -412,7 +412,7 @@ Ctorren       |
 
 ```c
 mat_id, mat_name, SUB, subType              //`SUB`-子类别 { Neo-Hookean, Mooney-Rivlin, Arruda-Boyce, Ogden,
-                                            // 多项式, 简化多项式, Van der Waals, Yeoh, Marlow`序号从1开始`}
+                                             多项式, 简化多项式, Van der Waals, Yeoh, Marlow`序号从1开始`}
 mat_id, mat_name, NUM, n           	    //`NUM`-超弹性材料的组件数量 `n<=4`
 mat_id, mat_name, C01, C01[4]               //`C01`[4] = {C01, C02, C03, C12};
 mat_id, mat_name, C10, C10[4]               //`C10`[4] = { C10, C20, C30, C21};
