@@ -95,7 +95,7 @@ sect_id, sect_name, SHAPE, [d]
 1, sect_round, SHAPE, 0.2
 ```
 
-### 箱型截面 `BOX`
+### 箱型截面 `BOX`
 
 箱型截面适用于索、杆、梁等线单元。
 
