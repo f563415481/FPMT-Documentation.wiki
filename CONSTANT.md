@@ -1,17 +1,20 @@
 # 实常数定义
+```c
+/REAL_CONSTANT/ 
+rNo, rName, `TYPE` , typeName
+rNo, rName, `SUB` , subtypeName
+rNo, rName, `{ParamName}`, param
+...
+##
+```
 
-> /REAL_CONSTANT/ 
-> rNo, rName, `TYPE` , typeName
-> rNo, rName, `SUB` , subtypeName
-> rNo, rName, `{ParamName}`, param
-> \#\#
 
 **参数说明**
 
 1. rNo: 实常数编号, 从1开始
 2. rName: 实常数命名, 不能重名
 3. typeName: 实常数类别。`PRES`, `SPRG`, `MASS`, `CTCT3`, `FPS`
-4. subtypeName: 实常数子类别。具体见**表 4.1**
+4. subtypeName: 实常数子类别。具体见下表
 
 **实常数类别及子类别**
 
