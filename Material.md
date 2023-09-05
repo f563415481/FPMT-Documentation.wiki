@@ -411,12 +411,13 @@ Ctorren       |
 包含参数`SUB`, `NUM`, `C01`, `C10`, `D1`, `VAN`。
 
 ```c
-mat_id, mat_name, SUB, subType                 //`SUB`-子类别 { Neo-Hookean, Mooney-Rivlin, Arruda-Boyce, Ogden, 多项式, 简化多项式, Van der Waals, Yeoh, Marlow`序号从1开始`}
-mat_id, mat_name, NUM, n           	       //`NUM`-超弹性材料的组件数量 `n<=4`
-mat_id, mat_name, C01, C01[4]                  //`C01`[4] = {C01, C02, C03, C12};
-mat_id, mat_name, C10, C10[4]                  //`C10`[4] = { C10, C20, C30, C21};
-mat_id, mat_name, D1, D1[4]                    //`D1`[4] = { D1, D2, D3, C11};
-mat_id, mat_name, VAN, μ, λm, α, β             //`VAN`-Van der Waals模型相关参数
+mat_id, mat_name, SUB, subType                //`SUB`-子类别 { Neo-Hookean, Mooney-Rivlin, Arruda-Boyce, Ogden,
+                                              // 多项式, 简化多项式, Van der Waals, Yeoh, Marlow`序号从1开始`}
+mat_id, mat_name, NUM, n           	      //`NUM`-超弹性材料的组件数量 `n<=4`
+mat_id, mat_name, C01, C01[4]                 //`C01`[4] = {C01, C02, C03, C12};
+mat_id, mat_name, C10, C10[4]                 //`C10`[4] = { C10, C20, C30, C21};
+mat_id, mat_name, D1, D1[4]                   //`D1`[4] = { D1, D2, D3, C11};
+mat_id, mat_name, VAN, μ, λm, α, β            //`VAN`-Van der Waals模型相关参数
 ```
 
 
