@@ -1,14 +1,15 @@
 ## 多点耦合
 
->/MPC/
->mpcNo, `TYPE`,  mpcName,  typeName
->mpcNo, `MN`,  nd0      
->mpcNo, `SN` , nsetName                  
->mpcNo, `DOF` , dof1,dof2,dof3...          
->mpcNo, `COR` , lcNo  
->mpcNo,  `{ParamName}`,  param1,  param2, ...
->\#\#
-
+```c
+/MPC/
+mpcNo, TYPE, [mpcName], [typeName]
+mpcNo, MN, [nd0]      
+mpcNo, SN, [nsetName]                  
+mpcNo, DOF, [dof1], [dof2], [dof3], ...          
+mpcNo, COR, [lcNo]  
+mpcNo, {ParamName}, [param1], [param2], ...
+##
+```
 **参数说明**
 
 1. mpcNo : 多质点约束编号, 从1开始
@@ -25,7 +26,6 @@
 - /NODE/ 已定义
 
 **表. 多点耦合类别及通用参数**
-
 |           Type            |  MN  |  SN  | 平动DOF | 转动DOF | COR  |
 | :-----------------------: | :--: | :--: | :-----: | :-----: | :--: |
 |     `PIN`\ `平动耦合`     | Yes  | Yes  |   Yes   |   No    | Yes  |
@@ -56,37 +56,43 @@ mpcNo, B3Q, [distrNo0],  [distrNo1]                      // `B3Q`- 方向3上剪
 ```
 
 `SLSO`：
-
-> mpcNo `CN`,  nd1                                               		 //`CN` - 壳耦合边的除主质点外的另一质点
-> mpcNo, `ELEM`, esetName                                         //`ELEM`- 耦合的实体单元集`必须要有`
-> mpcNo, `SUB`,  1or2                                      			  //`SUB`- 子类别 { 1-采用线性形函数，2-采用三次形函数}`默认为1`
-> mpcNo, `CONSF`, val1							 					 //`CONSF`- 界面额外约束刚度`默认为0` 
+```c
+mpcNo, CN, [nd1]                                          //`CN` - 壳耦合边的除主质点外的另一质点
+mpcNo, ELEM, [esetName]                                   //`ELEM`- 耦合的实体单元集`必须要有`
+mpcNo, SUB, [1]or[2]                                      //`SUB`- 子类别 { 1-采用线性形函数，2-采用三次形函数}`默认为1`
+mpcNo, CONSF, [val 1]					  //`CONSF`- 界面额外约束刚度`默认为0` 
+```
 
 `RIGID`：
-
-> mpcNo, `FAR`,  1or0											        //`FAR`- 主质点是否转换至质心{ 1-转换，0-不转换}`默认为0`
+```c
+mpcNo, FAR, [1]or[0]					  //`FAR`- 主质点是否转换至质心{ 1-转换，0-不转换}`默认为0`
+```
 
 `ATOR`：
-
-> mpcNo, `SEQ`,  seqName                                           //`SEQ` - 执行器施加的位移时程序列名称
+```c
+mpcNo, SEQ, [seqName]                                     //`SEQ` - 执行器施加的位移时程序列名称
+```
 
 `SPAL`：
-
-> mpcNo, `SEQ`,  seqName                                           //`SEQ` - 执行器施加的位移时程序列名称
+```c
+mpcNo, SEQ, [seqName]                                     //`SEQ` - 执行器施加的位移时程序列名称
+```
 
 `SLID`：
-
-> mpcNo, `CN`,  nsetName1, nsetName2, nsetName3...   //`CN` - 滑移过程轨迹上相邻两个点组成的集合
+```c
+mpcNo, CN, [nsetName1], [nsetName2], [nsetName3],...      //`CN` - 滑移过程轨迹上相邻两个点组成的集合
+```
 
 `EMD`：
-
-> mpcNo, `CN`,  esetName1                                             //`CN` - 被嵌入单元的单元集（杆、梁、壳）
-> mpcNo, `ELEM`, esetName2                                         //`ELEM`- 嵌入单元的单元集（壳、实体）
-> mpcNo, `FAR`, val1														//`FAR`- 搜索嵌入关系时的包围盒尺寸`默认为1`
+```c
+mpcNo, CN, [esetName1]                                    //`CN` - 被嵌入单元的单元集（杆、梁、壳）
+mpcNo, ELEM, [esetName2]                                  //`ELEM`- 嵌入单元的单元集（壳、实体）
+mpcNo, FAR, [val1]					  //`FAR`- 搜索嵌入关系时的包围盒尺寸`默认为1`
+```
 
 **示例**
 
-```c++
+```c
 /MPC/
 1, TYPE, mpc1, distr
 1, MN, 2300
