@@ -57,10 +57,10 @@ mpcNo, B3Q, [distrNo0],  [distrNo1]                      // `B3Q`- 方向3上剪
 
 `SLSO`：
 ```c
-mpcNo, CN, [nd1]                                          //`CN` - 壳耦合边的除主质点外的另一质点
-mpcNo, ELEM, [esetName]                                   //`ELEM`- 耦合的实体单元集`必须要有`
-mpcNo, SUB, [1]or[2]                                      //`SUB`- 子类别 { 1-采用线性形函数，2-采用三次形函数}`默认为1`
-mpcNo, CONSF, [val 1]					  //`CONSF`- 界面额外约束刚度`默认为0` 
+mpcNo, CN, [nd1]                                         //`CN` - 壳耦合边的除主质点外的另一质点
+mpcNo, ELEM, [esetName]                                  //`ELEM`- 耦合的实体单元集`必须要有`
+mpcNo, SUB, [1]or[2]                                     //`SUB`- 子类别 { 1-采用线性形函数，2-采用三次形函数}`默认为1`
+mpcNo, CONSF, [val 1]					 //`CONSF`- 界面额外约束刚度`默认为0` 
 ```
 
 `RIGID`：
@@ -98,8 +98,8 @@ mpcNo, FAR, [val1]					  //`FAR`- 搜索嵌入关系时的包围盒尺寸`默认
 1, MN, 2300
 1, SN, node_set_2
 1, COR, 1
-1, far,,,2.3,2.3,,0.03,0.03
-1, elem, elem_set_1
+1, FAR,,,2.3,2.3,,0.03,0.03
+1, ELEM, elem_set_1
 ##
 ```
 
