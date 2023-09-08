@@ -13,7 +13,7 @@
 ### 分析建模
   - [荷载 `/LOAD/`](https://github.com/Psycho115/FPMT-Documentation/wiki/LOAD)
   - [边界 `/CONSTRAINT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/CONSTRAINT)
-  - [多点耦合 `/MPC/`]
+  - [多点耦合 `/MPC/`](https://github.com/Psycho115/FPMT-Documentation/wiki/MPC)
 ### 建模辅助
   - [质点集 `/PARTICLE_SET/`](https://github.com/Psycho115/fpm.github.io/wiki/set)
   - [单元集 `/ELEM_SET/`](https://github.com/Psycho115/fpm.github.io/wiki/set)
