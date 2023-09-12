@@ -15,7 +15,7 @@ set_name, KEYWORD, ...
 参数 | 说明
 -- | --
 set_name		| 对象集名称, 自定义, 不能重名     
-`KEYWORD`	| 对象集的定义方式，可选枚举方式 [`ENUMERATE`](#枚举方式-enumerate)、生成方式 [`GENERATE`](#生成方式-generate)、坐标范围 `LOC`(#坐标范围-loc)、<br/>三坐标范围 `DIST`、节点集范围 `GENERATE`
+`KEYWORD`	| 对象集的定义方式，可选枚举方式 [`ENUMERATE`](#枚举方式-enumerate)、生成方式 [`GENERATE`](#生成方式-generate)、坐标范围 `LOC`(#坐标范围方法-loc)、<br/>[三坐标范围 `DIST`](#三坐标范围-dist)、[节点集范围 `SUB_LOC`](#节点集范围-sub_loc)
 
 ## 对象集定义
 
@@ -86,6 +86,18 @@ set_name, DIST, [x_min], [x_max], [y_min], [y_max], [z_min], [z_max]
 
 ```c
 nset_slaveNds, DIST, 0, 0, sphere_center_z, sphere_radius - tol, sphere_radius + tol
+```
+
+### 节点集范围 `SUB_LOC`
+根据三个坐标范围选择节点
+```c
+set_name, SUB_LOC, nsetName0, comp, vmin, vmax
+```
+
+```c
+nset_tube_XOY, SUB_LOC, nset_tube_all, Z, -tol, tol // sub set
+nset_tube_XOZ, SUB_LOC, nset_tube_all, Y, -tol, tol // sub set
+nset_tube_YOZ, SUB_LOC, nset_tube_all, X, -tol, tol // sub set
 ```
 
 ### 集合中对象的叠加
