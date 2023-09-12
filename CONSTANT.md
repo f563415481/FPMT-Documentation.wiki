@@ -32,7 +32,7 @@ rNo, rName, `{ParamName}`, param
 #### 注释
 
 `PRES`（索）: 
-```c++
+```c
 rNo, rName, `STRESS`, m_sig                                  	//`STRESS`- 预应力
 rNo, rName, `FORCE`, m_fn				        //`FORCE`- 预轴力
 rNo, rName, `LENGTH`, m_L0					//`LENGTH`- 原长 
@@ -45,7 +45,7 @@ rNo, rName, `AXIS`, e1x,e1y,e1z,e2x,e2y,e2z                     //`AXIS`- 主应
 ```
 
 `SPRG`（线弹簧）: 
-```c++
+```c
 rNo, rName, `K`, kx, ky, kz					//`K`- 刚度系数
 rNo, rName, `C`, cx, cy, cz					//`C`- 阻尼系数
 rNo, rName, `ALPHA`, αx, αy, αz					//`ALPHA`- 粘性系数
@@ -54,7 +54,7 @@ rNo, rName, `COR`, lcNo						//`COR`- 局部坐标系
 ```
 
 `SPRG`（转角弹簧）: 
-```c++
+```c
 rNo, rName, `SUB`,  `SPDP`/`EULER`/`CARDEN`/`TORSION`		//`SUB`- 确定转角弹簧模型
 rNo, rName, `K`, kx, ky, kz					//`K`- 转角刚度系数
 rNo, rName, `C`, cx, cy, cz					//`C`- 转角阻尼系数
@@ -64,14 +64,14 @@ rNo, rName, `COR`, lcNo						//`COR`- 局部坐标系
 ```
 
 `MASS`:
-```c++
+```c
 sNo, sName, `MASS`, mass_x, mass_y, mass_z			//`MASS`- 附加的集中质量
 sNo, sName, `IM`, imxx, imyy, imzz, imxy, imyz, imxz		//`MASS`- 附加的集中转动惯量
 rNo, rName, `COR`, lcNo						//`COR`- 局部坐标系
 ```
 
 `FPS`: 
-```c++
+```c
 rNo, rName, `K`, kh, kv						//`K`- 刚度系数 { kh初始水平刚度，kv竖向刚度`默认为0定义为无穷大`}
 rNo, rName, `NU`, ud, us, v					//`NU`-摩擦力系数 { ud动摩擦系数，us静摩擦系数， v指数随速度变化率 }
 rNo, rName, `R`, R1, R2, H					//`R`-曲率半径 { R1上滑块曲率半径， R2下滑块曲率半径，H轴承高度 }
@@ -82,7 +82,7 @@ rNo, rName, `COR`, lcNo						//`COR`- 局部坐标系
 
 **示例**
 
-```c++
+```c
 /REAL_CONSTANT/
 1, real_spring, TYPE, SPRG
 1, real_spring, K, 1000, 1000, 1000
