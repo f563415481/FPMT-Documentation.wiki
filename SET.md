@@ -1,6 +1,6 @@
 # 对象集
 
-可以通过 `/PARTICLE_SET/` 或 `/ELEMENT_SET/` 区块创建质点集或单元集，例如：
+可以通过 `/NODE_SET/` 或 `/ELEMENT_SET/` 区块创建质点集或单元集，例如：
 
 ```c
 /PARTICLE_SET/
@@ -15,36 +15,36 @@ set_name, KEYWORD, ...
 参数 | 说明
 -- | --
 set_name		| 对象集名称, 自定义, 不能重名     
-`KEYWORD`	| 对象集的定义方式，可选枚举方式 `ENUMERATE` 、生成方式 `GENERATE` 或坐标范围 `LOC`
+`KEYWORD`	| 对象集的定义方式，可选枚举方式 [`ENUMERATE`](#枚举方式-enumerate)、生成方式 [`GENERATE`](#生成方式-generate)、坐标范围 `LOC`(#坐标范围-loc)、<br/>三坐标范围 `DIST`、节点集范围 `GENERATE`
 
 ## 对象集定义
 
-对象集中的对象可通过枚举方式 `ENUMERATE` 、生成方式 `GENERATE` 或坐标范围 `LOC`来定义。
-枚举方式 `ENUMERATE` 和生成方式 `GENERATE` 以定义集合内对象的 id 为主，因此对于质点集 `/PARTICLE_SET/` 的定义，需要先完成质点  `/PARTICLE/` 区块的定义；对于单元集 `/ELEMENT_SET/` 的定义，需要先完成单元  `/ELEMENT/` 区块的定义。
+对象集中的对象可通过枚举方式 `ENUMERATE` 、生成方式 `GENERATE` 、坐标范围 `LOC`、三坐标范围 `DIST`或节点集范围 `GENERATE`来定义。
+枚举方式 `ENUMERATE` 和生成方式 `GENERATE` 以定义集合内对象的 id 为主，因此对于质点集 `/NODE_SET/` 的定义，需要先完成质点  `/NODE/` 区块的定义；对于单元集 `/ELEMENT_SET/` 的定义，需要先完成单元  `/ELEMENT/` 区块的定义。
 
 ### 枚举方式 `ENUMERATE`
 
 枚举方式通过 `ENUMERATE` 关键词，依次列出对象集中的对象 id。当集内对象较多时,可以分为多行列出。
 
-```
+```c
 set_name, ENUMERATE, [object_id]
 ```
 
 参数 | 说明
 -- | --
-object_id	| 加入集合中的对象 id，对于质点集则为 particle_id，对于单元集则为 element_id
+object_id	| 加入集合中的对象 id，对于质点集则为 node_id，对于单元集则为 element_id
 
 ```c
 // ENUMERATE 方式定义由 id 为 1, 2, 3, 4, 5 组成的集合
-particle_set_1, ENUMERATE, 1, 3, 5
-particle_set_1, ENUMERATE, 2, 4
+node_set_1, ENUMERATE, 1, 3, 5
+node_set_1, ENUMERATE, 2, 4
 ```
 
 ### 生成方式 `GENERATE`
 
 当需要加入集合的对象 id 组成等差数列时，可以通过 `GENERATE` 关键词快速生成集合。
 
-```
+```c
 set_name, GENERATE, [object_id_start], [object_id_end], [object_id_increment]
 ```
 
@@ -61,9 +61,9 @@ particle_set_1, GENERATE, 1, 5, 1
 
 ### 坐标范围方式 `LOC`
 
-坐标范围方式仅对质点集 `/PARTICLE_SET/` 有效。通过 `LOC` 关键词可以将模型内坐标在一定范围内的质点选入组内。
+坐标范围方式仅对质点集 `/node_SET/` 有效。通过 `LOC` 关键词可以将模型内坐标在一定范围内的质点选入组内。
 
-```
+```c
 set_name, LOC, COMP, [value_min], [value_max]
 ```
 
@@ -75,7 +75,17 @@ value_max   | `COMP` 方向的坐标最大值，value_max >= value_min；若不�
 
 ```c
 // LOC 方式选取所有 X 坐标满足 [-1.0, 1.0] 的质点
-particle_set_1, LOC, X, -1.0, 1.0
+node_set_1, LOC, X, -1.0, 1.0
+```
+
+### 三坐标范围 `DIST`
+根据三个坐标范围选择节点
+```c
+set_name, DIST, [x_min], [x_max], [y_min], [y_max], [z_min], [z_max]
+```
+
+```c
+nset_slaveNds, DIST, 0, 0, sphere_center_z, sphere_radius - tol, sphere_radius + tol
 ```
 
 ### 集合中对象的叠加
