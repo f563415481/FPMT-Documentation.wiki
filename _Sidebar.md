@@ -9,6 +9,7 @@
     - [单元属性 `/ELEM_OPT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/ELEM_OPT)
     - [单元的应力积分点数设置 `/ELEM_INT_POINT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/ELEM_INT_POINT)
     - [单元断裂定义 `/FRACTURE_ELEM/`](https://github.com/Psycho115/FPMT-Documentation/wiki/FRACTURE_ELEM)
+  - [局部坐标系设置 `/LOCAL_COR/`](https://github.com/Psycho115/FPMT-Documentation/wiki/LOCAL_COR)
 ### 单元属性
   - [材料 `/MATERIAL/`](https://github.com/Psycho115/fpm.github.io/wiki/material)
   - [截面 `/SECTION/`](https://github.com/Psycho115/fpm.github.io/wiki/section)
