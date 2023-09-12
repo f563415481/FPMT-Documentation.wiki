@@ -1,17 +1,17 @@
 # 单元 `/ELEM/`
 
-## 单元定义
+## 单元属性定义
 
 **前置条件**
-  - 质点`/PARTICLE/`已定义
-  - 实常数`/REALCONSTANT/`已定义
-  - 截面`/SECTION/`已定义
-  - 材料`/MATERIAL/`已定义
+  - 质点`/NODE/`已定义
+  - 实常数`/REAL_CONSTANT/`已定义（如果需要）
+  - 截面`/SECTION/`已定义（如果需要）
+  - 材料`/MATERIAL/`已定义（如果需要）
 
 **输入格式**
 ```
 /ELEM/
-element_id, TYPE, [particle_id], real_id, [sect_id, mat_id]
+element_id, TYPE, [nNo1, nNo2, ... , nNon], real_id, [sect_id, mat_id]
 ##
 ```
 
@@ -20,11 +20,57 @@ element_id, TYPE, [particle_id], real_id, [sect_id, mat_id]
 | -----------------| ------------------------------------------------------------------------------------------------------ |
 | element_id       | 单元序号, 从 1 开始编号                                                                                |
 | `TYPE`           | 单元类别                                                                                               |
-| particle_id      | 单元质点`/PARTICLE/`序号, 个数为单元节点数|
+| nNo1, nNo2, ... , nNon | 单元质点`/NODE/`序号, 个数为单元节点数|
 | real_id          | 实常数`/REALCONSTANT/`编号，不需要的编号可置 0 或空格                                          |
 | sect_id, mat_id  | 每一组分所对应的截面`/SECTION/`编号和材料`/MATERIAL/`编号，不需要的置 0，个数为组分数 |
 
 ---
+**表 单元类别`TYPE`及参数**
+
+| Element  Type |NdCount| REAL | SECT                                         | MAT                                            |
+| ------------- | ----  | ---- | -------------------------------------------- | ---------------------------------------------- |
+| [`BEAM`/`梁`](#beam)   | 2 | × | TUBE/RECT/ROUND/BOX/CUSTOM                    | LE/BILH/VE                            |
+| [`CABLE`/`索`](#cable) | 2 | PRES | TUBE/RECT/ROUND/BOX/CUSTOM             | LE/BILH/MISO/SGMP/SHCM2/HE                     |
+| [`TRUSS`/`杆`](#truss) | 2 | PRES | TUBE/RECT/ROUND/BOX/CUSTOM             | LE/BILH/MISO/MKIN/CONC2/SGMP/SHCM2/SHCM3/BW/HE |
+| [`COMBIN`/`三维弹簧`] | 2 | SPRG | ×                                          | ×                                      |
+| [`UNCOMBIN`/`单轴弹簧`] | 2 | SPRG/× | ×                                          | BILH/MISO/MKIN/BW/HE/VE/×           |
+| [`MLCOMBIN`/`多元弹簧`] | 2 | × | COLAYER | × |
+| [`ROCOMBIN`/`转角弹簧`] | 4 | SPRG | ×                                          | ×                                            |
+| [`FPS`/`摩擦摆`]  | 2 | FPS  | 竖向受力点序号                          | ×                                           |
+| [`MASS`/`集中质量`] | 1 | MASS | ×                                         | ×                                           |
+| [`MEMBRANE`/`三角形膜`] | 3 | PRES | THICK                                        | LE/BILH/HE                          |
+| [`FIBER_BEAM`/`纤维梁`](#fiber_beam) | 2 | × | TUBE/RECT/ROUND/BOX/FIBER                    | LE/BILH/CONC2/SGMP/SHCM2/SHCM3                 |
+| [`BUSHING`/`套筒`] | 2 | × | ×                                         | ×                                            |
+| [`SHELL`/`经典薄壳`] | 3 | × | THICK                                        | LE/BILH/HE                       |
+| [`DKGT`/`DKT+G9壳`] | 3 | × | THICK                                        | LE/BILH/HE                          |
+| [`DKGQ`/`DKQ+G12壳`] | 4 | × | THICK                                        | LE/BILH/HE                          |
+| [`MITC3`/`张量元素混合插值三角形壳`] | 3 | × | THICK                                        | LE/BILH/HE                          |
+| [`MITC4`/`张量元素混合插值四边形壳`] | 4 | × | THICK                                        | LE/BILH/HE                          |
+| [`LYMITC4`/`张量元素混合插值分层四边形壳`] | 4 | × | COLAYER                                      | ×                        |
+| [`PLANE3`/`三角形平面`](#plane_tri) | 3 | × | ×                                         | LE/BILH/HE                       |
+| [`PLANE4`/`四边形平面`] | 4 | × | ×                                         | LE/BILH/HE                       |
+| [`SOLID`/`四面体实体`] | 4 | × | ×                                         | LE/BILH/DP/HE/VE                   |
+| [`BRICK`/`六面体实体`] | 8 | × | ×                                         | LE/BILH/DP/HE/CDP/VE             |
+| [`LYHEX`/`分层六面体实体`] | 8 | 分层方向（1,2,3） | COLAYER                                      | ×                   |
+| [`CONTACT3`/`三角形接触面`] | 3 | `CTCT3` | RECT| LE                                         |
+| [`CONTACT4`/`四边形接触面`] | 4 | `CTCT3` | RECT| LE                                        |
+
+**示例**
+
+```c
+/ELEM/
+1, TRUSS, 1, 2, 1, 1, 1
+2, CABLE, 2, 3, 1, 1, 1
+3, COMBIN, 1, 2, 1, 0, 0
+4, BEAM, 2, 3, 0, 1, 1
+5, MEMBRANE, 1, 2, 12, 2, 5, 1
+6, SHELL, 1, 2, 12, 0, 6, 1
+7, PLANE3, 1, 2, 12, 0, 0, 1
+8, SOLID, 1, 2, 11, 12, 0, 0, 1
+9, BRICK, 1, 2, 3, 4, 5, 6, 7, 8, 0, 0, 1
+10, CONTACT, 1, 2, 3, 1, 2, 0	//master/Target (sectNo=2)
+##
+```
 
 ## 单元属性设置
 
@@ -82,19 +128,19 @@ elem_set_name, PROP_TYPE, FLAG
 #### `TRUSS`
 两质点杆单元，提供轴向拉压刚度。单积分点，积分点为轴向应力状态，支持塑性本构。
 ```
-element_id, TRUSS, particle_1_id, particle_2_id, *, sect_id, mat_id
+element_id, TRUSS, node_1_id, node_2_id, *, sect_id, mat_id
 ```
 
 #### `CABLE`
 两质点索单元，提供轴向受拉刚度。单积分点，积分点为轴向应力状态，支持塑性本构。
 ```
-element_id, CABLE, particle_1_id, particle_2_id, real_id, sect_id, mat_id
+element_id, CABLE, node_1_id, node_2_id, real_id, sect_id, mat_id
 ```
 
 #### `BEAM`
 两质点线弹性梁单元，提供拉压、受弯、受剪以及扭转刚度。如果设置了塑性材料，则仅使用材料定义中的弹性部分进行计算。
 ```
-element_id, BEAM, particle_1_id, particle_2_id, *, sect_id, mat_id
+element_id, BEAM, node_1_id, node_2_id, *, sect_id, mat_id
 ```
 可在单元属性设置`/ELEM_PROP/`中设置单元形函数：
 - Euler-Bernoulli 形函数（默认）
@@ -109,7 +155,7 @@ elem_set_name, SHAPE_FUNC, TIMO
 #### `FIBER_BEAM`
 两质点弹塑性纤维梁单元，提供拉压、受弯、受剪以及扭转刚度。截面纤维束（即积分点）为轴向受力状态，支持塑性本构，但剪力和扭矩根据平衡关系计算，并非直接由剪应变积分而来。
 ```
-element_id, FIBER_BEAM, particle_1_id, particle_2_id, *, sect_id, mat_id
+element_id, FIBER_BEAM, node_1_id, node_2_id, *, sect_id, mat_id
 ```
 形函数设置与`BEAM`相同。
 
@@ -117,10 +163,10 @@ element_id, FIBER_BEAM, particle_1_id, particle_2_id, *, sect_id, mat_id
 
 二维面单元需要设置材料，无需设置截面和实常数。
 
-#### `PLANE_TRI`
+#### `PLANE3`
 三角形平面单元。单积分点，积分点为二维应力状态，支持塑性本构。
 ```
-element_id, PLANE_TRI, particle_1_id, particle_2_id, particle_3_id, *, *, mat_id
+element_id, PLANE3, node_1_id, node_2_id, node_3_id, *, *, mat_id
 ```
 可在单元属性设置`/ELEM_PROP/`中设置平面单元状态：
 - 平面应变单元（默认）
@@ -132,55 +178,43 @@ elem_set_name, PLANE_TYPE, PLANE_STRAIN
 elem_set_name, PLANE_TYPE, PLANE_STRESS
 ```
 
-#### `PLANE_QUAD`
+#### `PLANE4 `
 四边形平面单元。四积分点等参单元，积分点为二维应力状态，支持塑性本构。
 ```
-element_id, PLANE_QUAD, particle_1_id, particle_2_id, particle_3_id, particle_4_id, *, *, mat_id
+element_id, PLANE4, node_1_id, node_2_id, node_3_id, node_4_id, *, *, mat_id
 ```
-平面单元状态设置与`PLANE_TRI`相同
+平面单元状态设置与`PLANE3`相同
 
 ### 三维面单元
 
 三维面单元需要设置材料和截面，其中单元厚度通过截面进行设置。实常数仅用于设置找形分析时的目标预应力，如果不进行找形，实常数可以忽略。
 
-#### `MEMBRANE_TRI`
+#### `MEMBRANE`
 三角形膜单元。单积分点，积分点为三维应力状态，支持塑性材料。
 ```
-element_id, MEMBRANE_TRI, particle_1_id, particle_2_id, particle_3_id, real_id, sect_id, mat_id
+element_id, MEMBRANE, node_1_id, node_2_id, node_3_id, real_id, sect_id, mat_id
 ```
 
-#### `MEMBRANE_QUAD`
-四边形膜单元。四积分点等参单元，积分点为三维应力状态，支持塑性材料。
-```
-element_id, MEMBRANE_QUAD, particle_1_id, particle_2_id, particle_3_id, particle_4_id, real_id, sect_id, mat_id
-```
-
-#### `SHELL_TRI`
+#### `SHELL`
 三角形壳单元。面内四积分点，厚度方向五积分点，积分点为三维应力状态，支持塑性材料。
 ```
-element_id, SHELL_TRI, particle_1_id, particle_2_id, particle_3_id, *, sect_id, mat_id
-```
-
-#### `SHELL_QUAD`
-四边形板单元。面内四积分点，厚度方向五积分点，积分点为三维应力状态，支持塑性材料。
-```
-element_id, SHELL_QUAD, particle_1_id, particle_2_id, particle_3_id, particle_4_id, *, sect_id, mat_id
+element_id, SHELL, node_1_id, node_2_id, node_3_id, *, sect_id, mat_id
 ```
 
 ### 实体单元
 
 实体单元仅需设置材料，无需设置截面和实常数。
 
-#### `SOLID_TETRA`
+#### `SOLID`
 四面体实体单元。单积分点单元，积分点为三维应力状态，支持塑性材料。
 ```
-element_id, SOLID_TETRA, particle_1_id, particle_2_id, particle_3_id, particle_4_id, *, *, mat_id
+element_id, SOLID, node_1_id, node_2_id, node_3_id, node_4_id, *, *, mat_id
 ```
 
-#### `SOLID_HEX`
+#### `BRICK`
 六面体实体单元。八积分点等参单元，积分点为三维应力状态，支持塑性材料。
 ```
-element_id, SOLID_HEX, particle_1_id, particle_2_id, ..., particle_8_id, *, *, mat_id
+element_id, BRICK, node_1_id, node_2_id, ..., node_8_id, *, *, mat_id
 ```
 可在单元属性设置`/ELEM_PROP/`中设置单元积分形式：
 - 完全积分单元（默认）
@@ -207,17 +241,10 @@ elem_set_name, SHAPE_FUNC, CENTER_BBAR
 
 ### 组合单元
 
-#### 双组纤维梁单元 `FIBER_BEAM_2C`
+#### 双组纤维梁单元 `FIBER_BEAM`
 单元理论与常规纤维梁相同，截面可以由两种截面形状组成，各自设置不同的材料类型。主要用于钢筋混凝土梁的模拟。
 ```
-element_id, FIBER_BEAM_2C, particle_1_id, particle_2_id, *, sect_1_id, mat_1_id, sect_2_id, mat_2_id
-```
-单元形函数设置与`BEAM`相同。
-
-#### `FIBER_BEAM_3C`
-单元理论与常规纤维梁相同，截面可以由三种截面形状组成，各自设置不同的材料类型。主要用于钢管混凝土梁的模拟。
-```
-element_id, FIBER_BEAM_3C, particle_1_id, particle_2_id, *, sect_1_id, mat_1_id, sect_2_id, mat_2_id, sect_3_id, mat_3_id
+element_id, FIBER_BEAM, node_1_id, node_2_id, *, sect_1_id, mat_1_id, sect_2_id, mat_2_id
 ```
 单元形函数设置与`BEAM`相同。
 
@@ -226,19 +253,19 @@ element_id, FIBER_BEAM_3C, particle_1_id, particle_2_id, *, sect_1_id, mat_1_id,
 #### `MASS`
 集中质量单元，可通过实常数设置质点上的集中质量。无需设置截面和材料。
 ```
-element_id, MASS, particle_id, real_id, *, * 
+element_id, MASS, node_id, real_id, *, * 
 ```
 
 #### `SPRING`
 两质点弹簧阻尼单元，可通过实常数设置弹簧阻尼行为。无需设置截面和材料。
 ```
-element_id, SPRING, particle_1_id, particle_2_id, real_id, *, * 
+element_id, SPRING, node_1_id, node_2_id, real_id, *, * 
 ```
 
-#### `INTERFACE`
+#### `CONTACT3`
 通用型的三角形截面接触单元，使用罚函数法计算接触力。具体接触行为通过实常数进行设置，无需设置材料和截面。
 ```
-element_id, INTERFACE, particle_1_id, particle_2_id, particle_3_id, real_id, *, *
+element_id, CONTACT3, node_1_id, node_2_id, node_3_id, real_id, *, *
 ```
 可在单元属性设置`/ELEM_PROP/`中设置单元形函数：
 - 从界面单元（默认）
