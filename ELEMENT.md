@@ -84,7 +84,7 @@ element_id, TYPE, [nNo1, nNo2, ... , nNon], real_id, [sect_id, mat_id]
   - 单元集`/ELEM_SET/` 已定义
 
 **输入格式**
-```
+```c
 /ELEM_PROP/
 elem_set_name, PROP_TYPE, FLAG
 ##
