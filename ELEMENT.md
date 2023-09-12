@@ -9,7 +9,7 @@
   - 材料`/MATERIAL/`已定义（如果需要）
 
 **输入格式**
-```
+```c
 /ELEM/
 element_id, TYPE, [nNo1, nNo2, ... , nNon], real_id, [sect_id, mat_id]
 ##
@@ -103,34 +103,34 @@ elem_set_name, PROP_TYPE, FLAG
 
 #### `TRUSS`
 两质点杆单元，提供轴向拉压刚度。单积分点，积分点为轴向应力状态，支持塑性本构。
-```
+```c
 element_id, TRUSS, node_1_id, node_2_id, *, sect_id, mat_id
 ```
 
 #### `CABLE`
 两质点索单元，提供轴向受拉刚度。单积分点，积分点为轴向应力状态，支持塑性本构。
-```
+```c
 element_id, CABLE, node_1_id, node_2_id, real_id, sect_id, mat_id
 ```
 
 #### `BEAM`
 两质点线弹性梁单元，提供拉压、受弯、受剪以及扭转刚度。如果设置了塑性材料，则仅使用材料定义中的弹性部分进行计算。
-```
+```c
 element_id, BEAM, node_1_id, node_2_id, *, sect_id, mat_id
 ```
 可在单元属性设置`/ELEM_PROP/`中设置单元形函数：
 - Euler-Bernoulli 形函数（默认）
-```
+```c
 elem_set_name, SHAPE_FUNC, EB
 ```
 - Timoshenko 形函数
-```
+```c
 elem_set_name, SHAPE_FUNC, TIMO
 ```
 
 #### `FIBER_BEAM`
 两质点弹塑性纤维梁单元，提供拉压、受弯、受剪以及扭转刚度。截面纤维束（即积分点）为轴向受力状态，支持塑性本构，但剪力和扭矩根据平衡关系计算，并非直接由剪应变积分而来。
-```
+```c
 element_id, FIBER_BEAM, node_1_id, node_2_id, *, sect_id, mat_id
 ```
 形函数设置与`BEAM`相同。
@@ -141,22 +141,22 @@ element_id, FIBER_BEAM, node_1_id, node_2_id, *, sect_id, mat_id
 
 #### `PLANE3`
 三角形平面单元。单积分点，积分点为二维应力状态，支持塑性本构。
-```
+```c
 element_id, PLANE3, node_1_id, node_2_id, node_3_id, *, *, mat_id
 ```
 可在单元属性设置`/ELEM_PROP/`中设置平面单元状态：
 - 平面应变单元（默认）
-```
+```c
 elem_set_name, PLANE_TYPE, PLANE_STRAIN
 ```
 - 平面应力单元
-```
+```c
 elem_set_name, PLANE_TYPE, PLANE_STRESS
 ```
 
 #### `PLANE4 `
 四边形平面单元。四积分点等参单元，积分点为二维应力状态，支持塑性本构。
-```
+```c
 element_id, PLANE4, node_1_id, node_2_id, node_3_id, node_4_id, *, *, mat_id
 ```
 平面单元状态设置与`PLANE3`相同
@@ -167,13 +167,13 @@ element_id, PLANE4, node_1_id, node_2_id, node_3_id, node_4_id, *, *, mat_id
 
 #### `MEMBRANE`
 三角形膜单元。单积分点，积分点为三维应力状态，支持塑性材料。
-```
+```c
 element_id, MEMBRANE, node_1_id, node_2_id, node_3_id, real_id, sect_id, mat_id
 ```
 
 #### `SHELL`
 三角形壳单元。面内四积分点，厚度方向五积分点，积分点为三维应力状态，支持塑性材料。
-```
+```c
 element_id, SHELL, node_1_id, node_2_id, node_3_id, *, sect_id, mat_id
 ```
 
@@ -183,35 +183,35 @@ element_id, SHELL, node_1_id, node_2_id, node_3_id, *, sect_id, mat_id
 
 #### `SOLID`
 四面体实体单元。单积分点单元，积分点为三维应力状态，支持塑性材料。
-```
+```c
 element_id, SOLID, node_1_id, node_2_id, node_3_id, node_4_id, *, *, mat_id
 ```
 
 #### `BRICK`
 六面体实体单元。八积分点等参单元，积分点为三维应力状态，支持塑性材料。
-```
+```c
 element_id, BRICK, node_1_id, node_2_id, ..., node_8_id, *, *, mat_id
 ```
 可在单元属性设置`/ELEM_PROP/`中设置单元积分形式：
 - 完全积分单元（默认）
-```
+```c
 elem_set_name, INTEGRAL_ORDER, FULL
 ```
 - 缩减积分单元
-```
+```c
 elem_set_name, INTEGRAL_ORDER, REDUCED
 ```
 可在单元属性设置`/ELEM_PROP/`中设置单元形函数：
 - 常规形函数（默认）
-```
+```c
 elem_set_name, SHAPE_FUNC, DEFAULT
 ```
 - 单元内平均的 $\overline{B}$ 形函数
-```
+```c
 elem_set_name, SHAPE_FUNC, MEAN_BBAR
 ```
 - 以单元中心点代替单元内平均的 $\overline{B}$ 形函数
-```
+```c
 elem_set_name, SHAPE_FUNC, CENTER_BBAR
 ```
 
@@ -219,28 +219,28 @@ elem_set_name, SHAPE_FUNC, CENTER_BBAR
 
 #### `MASS`
 集中质量单元，可通过实常数设置质点上的集中质量。无需设置截面和材料。
-```
+```c
 element_id, MASS, node_id, real_id, *, * 
 ```
 
 #### `COMBIN`
 两质点三维弹簧阻尼单元，可通过实常数设置弹簧阻尼行为。无需设置截面和材料。
-```
+```c
 element_id, COMBIN, node_1_id, node_2_id, real_id, *, * 
 ```
 
 #### `CONTACT3`
 通用型的三角形截面接触单元，使用罚函数法计算接触力。具体接触行为通过实常数进行设置，无需设置材料和截面。
-```
+```c
 element_id, CONTACT3, node_1_id, node_2_id, node_3_id, real_id, *, *
 ```
 可在单元属性设置`/ELEM_PROP/`中设置单元形函数：
 - 从界面单元（默认）
-```
+```c
 elem_set_name, TARGET_SLAVE, SLAVE
 ```
 - 目标界面单元
-```
+```c
 elem_set_name, TARGET_SLAVE, TARGET
 ```
 
