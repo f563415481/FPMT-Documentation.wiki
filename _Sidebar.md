@@ -25,6 +25,9 @@
   - [时程序列 `/SEQUENCE/`](https://github.com/Psycho115/fpm.github.io/wiki/sequence)
   - [图元 `/CURVE/`](https://github.com/Psycho115/FPMT-Documentation/wiki/CURVE)
 ### 求解设定
+  - 求解设置 
+    - [求解模式设置 `/SOLVE_OPT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/SOLVE_OPT)]
+    - [输出设置 `/OUTPUT_CONTENT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/OUTPUT_CONTENT)
+    - [用户参数定义 `/PARAMETER/`](https://github.com/Psycho115/FPMT-Documentation/wiki/PARAMETER)
   - [求解步 `/STEP/`](https://github.com/Psycho115/FPMT-Documentation/wiki/STEP)
-  - 求解设置
 ## DEMOS
