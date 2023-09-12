@@ -28,13 +28,8 @@ mat_name  | 材料名称, 自定义, 不能重名
 
 ### 密度 `DENS` 
 ```c
-mat_id, mat_name, DENS, [rho]
+mat_id, mat_name, DENS, [rho]     //[rho]-材料质量密度
 ```
-
-参数 | 说明
---- | ---
-`DENS`  | `KEYWORD`
-rho     | 材料质量密度
 
 ```c
 1, mat_LE, DENS, 7850.00
@@ -43,13 +38,8 @@ rho     | 材料质量密度
 ### 弹性模量 `EM`
 
 ```c
-mat_id, mat_name, EM, [E]
+mat_id, mat_name, EM, [E]     //[E]-材料弹性模量
 ```
-
-参数 | 说明
---- | ---
-`EM`    | `KEYWORD`
-E       | 材料弹性模量
 
 ```c
 1, mat_LE, EM, 2.06e+11
@@ -58,13 +48,8 @@ E       | 材料弹性模量
 ### 泊松比 `NU`
 
 ```c
-mat_id, mat_name, NU, [nu]
+mat_id, mat_name, NU, [nu]     //[nu]-材料泊松比
 ```
-
-参数 | 说明
---- | ---
-`NU`    | `KEYWORD`
-nu      | 材料泊松比
 
 ```c
 1, mat_LE, NU, 0.30
@@ -73,14 +58,8 @@ nu      | 材料泊松比
 ### 材料阻尼 `RDMP` (Optional)
 
 ```c
-mat_id, mat_name, RDMP, [alpha], [beta]
+mat_id, mat_name, RDMP, [alpha], [beta]     //[alpha]-材料质量阻尼系数; [beta]-材料刚度阻尼系数
 ```
-
-参数 | 说明
---- | ---
-`RDMP`  | `KEYWORD`
-alpha   | 材料质量阻尼系数
-beta    | 材料刚度阻尼系数
 
 ```c
 1, mat_LE, RDMP, 5, 0.01
@@ -89,14 +68,8 @@ beta    | 材料刚度阻尼系数
 ### 材料断裂参数 `FRAC` (Optional)
 
 ```c
-mat_id, mat_name, FRAC, [S_cr], [E_frac]
+mat_id, mat_name, FRAC, [S_cr], [E_frac]     //[S_cr]-材料临界应力; [E_frac]-材料断裂释放能
 ```
-
-参数 | 说明
---- | ---
-`FRAC`  | `KEYWORD`
-S_cr    | 材料临界应力
-E_frac  | 材料断裂释放能
 
 ```c
 1, mat1, FRAC, 7.0e8, 12.25e3
@@ -105,13 +78,8 @@ E_frac  | 材料断裂释放能
 ### 子类别 `SUB` (Optional)
 
 ```c
-mat_id, mat_name, SUB, [sub]
+mat_id, mat_name, SUB, [sub]     //[sub]-材料子类别
 ```
-
-参数 | 说明
---- | ---
-`SUB`    | `KEYWORD`
-sub      | 材料子类别
 
 ```c
 1, mat_LE, SUB, 5
@@ -120,13 +88,8 @@ sub      | 材料子类别
 ### 颜色 `COLOR` (Optional)
 
 ```c
-mat_id, mat_name, COLOR, [r], [g], [b]
+mat_id, mat_name, COLOR, [r], [g], [b]     //[r], [g], [b]-颜色RGB值
 ```
-
-参数 | 说明
---- | ---
-`COLOR`  | `KEYWORD`
-r,g,b    | 颜色RGB值
 
 ```c
 1, mat_LE, COLOR, 0, 63, 136
@@ -181,65 +144,35 @@ r,g,b    | 颜色RGB值
 #### 无强化 `NONH`
 
 ```c
-mat_id, mat_name, NONH, [S_cr]
+mat_id, mat_name, NONH, [S_cr]     //[S_cr]-屈服强度
 ```
 
-参数 | 说明
---- | ---
-`NONH`  | `KEYWORD`
-S_cr    | 屈服强度
 
 #### 等向强化 `ISOH`
 
 ```c
-mat_id, mat_name, ISOH, [S_cr], [H_iso]
+mat_id, mat_name, ISOH, [S_cr], [H_iso]     //[S_cr]-屈服强度; [H_iso]-等向强化模量
 ```
-
-参数 | 说明
---- | ---
-`ISOH`  | `KEYWORD`
-S_cr    | 屈服强度          
-H_iso   | 等向强化模量
 
 #### 随动强化 `KINH`
 
 ```c
-mat_id, mat_name, KINH, [S_cr], [H_kin]
+mat_id, mat_name, KINH, [S_cr], [H_kin]     //[S_cr]-屈服强度; [H_kin]-随动强化模量 
 ```
-
-参数 | 说明
---- | ---
-`KINH`  | `KEYWORD` 
-S_cr    | 屈服强度           
-H_kin   | 随动强化模量 
 
 #### 混合强化 `COMH`
 
 ```c
-mat_id, mat_name, COMH, [S_cr], [H_iso], [H_kin]
+mat_id, mat_name, COMH, [S_cr], [H_iso], [H_kin]     //[S_cr]-屈服强度; [H_iso]-等向强化模量; [H_kin]-随动强化模量
 ```
-
-参数 | 说明
---- | ---
-`KINH` | `KEYWORD` 
-S_cr   | 屈服强度           
-H_iso  |  等向强化模量 
-H_kin  |  随动强化模量 
 
 ### Drucker-Prager 材料 `DP`
 
 采用非关联流动法则的线性 Drucker-Prager 材料。通过关键词 `LDP` 设置塑性参数。
 
 ```c
-mat_id, mat_name, LDP, [cohesion], [phi], [phi_f]
+mat_id, mat_name, LDP, [cohesion], [phi], [phi_f]     //[cohesion]-材料粘聚力; [phi]-摩擦角，角度制; [phi_f]-剪胀角，角度制
 ```
-
-参数 | 说明
---- | ---
-`LDP`     | `KEYWORD`
-cohesion  | 材料粘聚力
-phi       | 摩擦角，角度制
-phi_f     | 剪胀角，角度制
 
 ```c
 1, mat_DP, TYPE, DP
@@ -269,83 +202,49 @@ fc0    | 混凝土受压强度（取负值）
 ec0    | 混凝土受压强度对应受压应变（取负值）     
 fcu    | 混凝土受压极限强度（取负值）             
 ecu    | 混凝土受压极限强度对应受压应变（取负值） 
-lambda | 
+lambda | epscu处卸载斜率与初始斜率的比值
 
 #### 受拉区参数 `TENS`
 
 ```
-mat_id, mat_name, TENS, [ft], [Ets]
+mat_id, mat_name, TENS, [ft], [Ets]     //[ft]-混凝土受拉强度; [Ets]-混凝土受压软化模量
 ```
 
-参数 | 说明
---- | ---
-`TENS`  | `KEYWORD`   
-ft      | 混凝土受拉强度     
-Ets     | 混凝土受压软化模量 
 
 ### 钢材GMP本构材料 `SGMP`
 
 包含参数`BHI`, `R`, `COMP`, `TENS`。具体参数可参考[网页](https://opensees.berkeley.edu/wiki/index.php/Steel02_Material_--_Giuffr%C3%A9-Menegotto-Pinto_Model_with_Isotropic_Strain_Hardening)。
 #### `BHI`
 ```c
-mat_id, mat_name, BHI, [sigCr], [HardenRatio] 
+mat_id, mat_name, BHI, [sigCr], [HardenRatio]     //[sigCr]-屈服应力; [HardenRatio]-硬化率 (Esh/E0) 
 ```
 
-参数 | 说明
---- | ---
-`BHI`     | `KEYWORD`
-sigCr     | 屈服应力
-HardenRatio  | 硬化率 (Esh/E0)
 
 #### `R`
 ```c
-mat_id, mat_name, R, [R0], [ChangeR1], [ChangeR2]
+mat_id, mat_name, R, [R0], [ChangeR1], [ChangeR2]     //[R0], [ChangeR1], [ChangeR2]-控制从弹性进入塑性时过度曲线曲率的经验参数
 ```
-
-
-参数 | 说明
---- | ---
-`R`     | `KEYWORD`
-R0      | 控制从弹性进入塑性时过度曲线曲率的经验参数
-ChangeR1  | 
-ChangeR2  | 
 
 推荐值：R0取10-20，CR1=0.925；CR2=0.15；
 
 #### `COMP` 受压参数
 ```c
-mat_id, mat_name, COMP, [v1], [v2] 
+mat_id, mat_name, COMP, [v1], [v2]     // [v1], [v2]-coefficient for isotropic hardening
 ```
-
-参数 | 说明
---- | ---
-`COMP`     | `KEYWORD`
-v1      | coefficient for isotropic hardening
-v2      | 
 
 #### `TENS` 受拉参数
 ```c
-mat_id, mat_name, TENS, [v1], [v2] 
+mat_id, mat_name, TENS, [v1], [v2]     // [v1], [v2]-coefficient for isotropic hardening
 ```
 
-参数 | 说明
---- | ---
-`TENS`     | `KEYWORD`
-v1      | coefficient for isotropic hardening
-v2      | 
 
 ### BoucWen滞回本构材料 `BoucWen`
 
 包含参数`RATIO`, `PARAM`。
 #### `RATIO`
 ```c
-mat_id, mat_name, RATIO, [ratio]
+mat_id, mat_name, RATIO, [ratio]     //[ratio]-屈服后刚度与弹性刚度比值
 ```
-
-参数 | 说明
---- | ---
-`RATIO`     | `KEYWORD`
-ratio       | 屈服后刚度与弹性刚度比值
 
 #### `PARAM`
 ```c
@@ -370,41 +269,15 @@ exp         | 曲线拐点锐化指数
 mat_id, mat_name, `CDP_GEN`, [ap], [Maxite]
 ```
 
-参数 | 说明
---- | ---
-`CDP_GEN`     | `KEYWORD`
-ap            | 
-Maxite        |   
-
 #### `CDP_TENS`
 ```c
 mat_id, mat_name, `CDP_TENS`, [ft], [at], [Dt], [gt], [wt], [Ttorren]
 ```
-
-参数 | 说明
---- | ---
-`CDP_TENS`     | `KEYWORD`
-ft            | 
-at            | 
-Dt            | 
-gt            | 
-wt            | 
-Ttorren       | 
   
 #### `CDP_COMP`
 ```c
 mat_id, mat_name, `CDP_COMP`, [fc], [ratio], [Dc], [gc], [wc], [Ctorren]
 ```
-
-参数 | 说明
---- | ---
-`CDP_COMP`     | `KEYWORD`
-fc            | 
-ratio         | 
-Dc            | 
-gc            | 
-wc            | 
-Ctorren       | 
 
 ### 超弹性本构材料 `HE`
 
