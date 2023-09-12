@@ -25,34 +25,40 @@ element_id, TYPE, [nNo1, nNo2, ... , nNon], real_id, [sect_id, mat_id]
 | sect_id, mat_id  | 每一组分所对应的截面`/SECTION/`编号和材料`/MATERIAL/`编号，不需要的置 0，个数为组分数 |
 
 ---
-**表 单元类别`TYPE`及参数**
+**表. 单元类别`TYPE`及参数**
 
 | Element  Type |NdCount| REAL | SECT                                         | MAT                                            |
 | ------------- | ----  | ---- | -------------------------------------------- | ---------------------------------------------- |
+|线单元     |
 | [`BEAM`/`梁`](#beam)   | 2 | × | TUBE/RECT/ROUND/BOX/CUSTOM                    | LE/BILH/VE                            |
 | [`CABLE`/`索`](#cable) | 2 | PRES | TUBE/RECT/ROUND/BOX/CUSTOM             | LE/BILH/MISO/SGMP/SHCM2/HE                     |
 | [`TRUSS`/`杆`](#truss) | 2 | PRES | TUBE/RECT/ROUND/BOX/CUSTOM             | LE/BILH/MISO/MKIN/CONC2/SGMP/SHCM2/SHCM3/BW/HE |
-| [`COMBIN`/`三维弹簧`] | 2 | SPRG | ×                                          | ×                                      |
+| [`FIBER_BEAM`/`纤维梁`](#fiber_beam) | 2 | × | TUBE/RECT/ROUND/BOX/FIBER                    | LE/BILH/CONC2/SGMP/SHCM2/SHCM3                 |
+|二维面单元  |
+| [`PLANE3`/`三角形平面`](#plane3) | 3 | × | ×                                         | LE/BILH/HE                       |
+| [`PLANE4`/`四边形平面`](#plane4) | 4 | × | ×                                         | LE/BILH/HE                       |
+|三维面单元  |
+| [`MEMBRANE`/`三角形膜`](#membrane) | 3 | PRES | THICK                                        | LE/BILH/HE                          |
+|三维壳单元  |
+| [`SHELL`/`经典薄壳`](#shell) | 3 | × | THICK                                        | LE/BILH/HE                       |
+| [`DKGT`/`DKT+G9壳`] | 3 | × | THICK                                        | LE/BILH/HE                          |
+| [`DKGQ`/`DKQ+G12壳`] | 4 | × | THICK                                        | LE/BILH/HE                          |
+|实体单元  |
+| [`SOLID`/`四面体实体`](#solid) | 4 | × | ×                                         | LE/BILH/DP/HE/VE                   |
+| [`BRICK`/`六面体实体`](#brick) | 8 | × | ×                                         | LE/BILH/DP/HE/CDP/VE             |
+| [`LYHEX`/`分层六面体实体`] | 8 | 分层方向（1,2,3） | COLAYER                                      | ×                   |
+|特殊单元  |
+| [`COMBIN`/`三维弹簧`](#combin) | 2 | SPRG | ×                                          | ×                                      |
 | [`UNCOMBIN`/`单轴弹簧`] | 2 | SPRG/× | ×                                          | BILH/MISO/MKIN/BW/HE/VE/×           |
 | [`MLCOMBIN`/`多元弹簧`] | 2 | × | COLAYER | × |
 | [`ROCOMBIN`/`转角弹簧`] | 4 | SPRG | ×                                          | ×                                            |
 | [`FPS`/`摩擦摆`]  | 2 | FPS  | 竖向受力点序号                          | ×                                           |
-| [`MASS`/`集中质量`] | 1 | MASS | ×                                         | ×                                           |
-| [`MEMBRANE`/`三角形膜`] | 3 | PRES | THICK                                        | LE/BILH/HE                          |
-| [`FIBER_BEAM`/`纤维梁`](#fiber_beam) | 2 | × | TUBE/RECT/ROUND/BOX/FIBER                    | LE/BILH/CONC2/SGMP/SHCM2/SHCM3                 |
+| [`MASS`/`集中质量`](#mass) | 1 | MASS | ×                                         | ×                                           |
 | [`BUSHING`/`套筒`] | 2 | × | ×                                         | ×                                            |
-| [`SHELL`/`经典薄壳`] | 3 | × | THICK                                        | LE/BILH/HE                       |
-| [`DKGT`/`DKT+G9壳`] | 3 | × | THICK                                        | LE/BILH/HE                          |
-| [`DKGQ`/`DKQ+G12壳`] | 4 | × | THICK                                        | LE/BILH/HE                          |
 | [`MITC3`/`张量元素混合插值三角形壳`] | 3 | × | THICK                                        | LE/BILH/HE                          |
 | [`MITC4`/`张量元素混合插值四边形壳`] | 4 | × | THICK                                        | LE/BILH/HE                          |
 | [`LYMITC4`/`张量元素混合插值分层四边形壳`] | 4 | × | COLAYER                                      | ×                        |
-| [`PLANE3`/`三角形平面`](#plane_tri) | 3 | × | ×                                         | LE/BILH/HE                       |
-| [`PLANE4`/`四边形平面`] | 4 | × | ×                                         | LE/BILH/HE                       |
-| [`SOLID`/`四面体实体`] | 4 | × | ×                                         | LE/BILH/DP/HE/VE                   |
-| [`BRICK`/`六面体实体`] | 8 | × | ×                                         | LE/BILH/DP/HE/CDP/VE             |
-| [`LYHEX`/`分层六面体实体`] | 8 | 分层方向（1,2,3） | COLAYER                                      | ×                   |
-| [`CONTACT3`/`三角形接触面`] | 3 | `CTCT3` | RECT| LE                                         |
+| [`CONTACT3`/`三角形接触面`](#contact3) | 3 | `CTCT3` | RECT| LE                                         |
 | [`CONTACT4`/`四边形接触面`] | 4 | `CTCT3` | RECT| LE                                        |
 
 **示例**
@@ -92,36 +98,6 @@ elem_set_name, PROP_TYPE, FLAG
 | `FLAG`      | 对应的属性标识符                |
 
 ---
-
-## 单元种类
-
-下表列出了平台支持的单元类型
-| `TYPE` | 说明 |
-| - | - |
-| 线单元 |  |
-| [`TRUSS`](#truss) | 二质点杆单元 |
-| [`CABLE`](#cable) | 二质点索单元 |
-| [`BEAM`](#beam) | 二质点梁单元 |
-| [`FIBER_BEAM`](#fiber_beam) | 二质点纤维梁单元 |
-| 二维面单元 |  |
-| [`PLANE_TRI`](#plane_tri) | 三角形平面单元 |
-| [`PLANE_QUAD`](#plane_quad) | 四边形平面单元 |
-| 三维面单元 | - |
-| [`MEMBRANE_TRI`](#membrane_tri) | 三角形膜单元 |
-| [`MEMBRANE_QUAD`](#membrane_quad) | 四边形膜单元 |
-| 三维壳单元 | - |
-| [`SHELL_TRI`](#shell_tri) | 三角形壳单元 |
-| [`SHELL_QUAD`](#shell_quad) | 四边形壳单元 |
-| 实体单元 |  |
-| [`SOLID_TETRA`](#solid_tetra) | 四面体实体单元 |
-| [`SOLID_HEX`](#solid_hex) | 六面体实体单元 |
-| 组合单元 | - |
-| [`FIBER_BEAM_2C`](#fiber_beam_2c) | 两截面组分的纤维梁单元 |
-| [`FIBER_BEAM_3C`](#fiber_beam_3c) | 三截面组分的纤维梁单元 |
-| 特殊单元 | - |
-| [`MASS`](#mass) | 集中质量单元 |
-| [`SPRING`](#spring) | 两质点弹簧阻尼单元 |
-| [`INTERFACE`](#interface) | 三角形界面单元 |
 
 ### 线单元
 
@@ -239,15 +215,6 @@ elem_set_name, SHAPE_FUNC, MEAN_BBAR
 elem_set_name, SHAPE_FUNC, CENTER_BBAR
 ```
 
-### 组合单元
-
-#### 双组纤维梁单元 `FIBER_BEAM`
-单元理论与常规纤维梁相同，截面可以由两种截面形状组成，各自设置不同的材料类型。主要用于钢筋混凝土梁的模拟。
-```
-element_id, FIBER_BEAM, node_1_id, node_2_id, *, sect_1_id, mat_1_id, sect_2_id, mat_2_id
-```
-单元形函数设置与`BEAM`相同。
-
 ### 特殊单元
 
 #### `MASS`
@@ -256,10 +223,10 @@ element_id, FIBER_BEAM, node_1_id, node_2_id, *, sect_1_id, mat_1_id, sect_2_id,
 element_id, MASS, node_id, real_id, *, * 
 ```
 
-#### `SPRING`
-两质点弹簧阻尼单元，可通过实常数设置弹簧阻尼行为。无需设置截面和材料。
+#### `COMBIN`
+两质点三维弹簧阻尼单元，可通过实常数设置弹簧阻尼行为。无需设置截面和材料。
 ```
-element_id, SPRING, node_1_id, node_2_id, real_id, *, * 
+element_id, COMBIN, node_1_id, node_2_id, real_id, *, * 
 ```
 
 #### `CONTACT3`
