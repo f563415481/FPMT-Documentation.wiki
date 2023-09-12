@@ -72,12 +72,12 @@ rNo, rName, `COR`, [lcNo]						//`COR`- 局部坐标系
 
 `FPS`: 
 ```c
-rNo, rName, `K`, [kh], [kv]				//`K`- 刚度系数 { kh初始水平刚度，kv竖向刚度`默认为0定义为无穷大`}
-rNo, rName, `NU`, [ud], [us], [v]			//`NU`-摩擦力系数 { ud动摩擦系数，us静摩擦系数， v指数随速度变化率 }
-rNo, rName, `R`, [R1], [R2], [H]			//`R`-曲率半径 { R1上滑块曲率半径， R2下滑块曲率半径，H轴承高度 }
-rNo, rName, `L`, [L1], [L2], [LT], [LB]			//`L`-活动宽度 { L1上滑块活动宽度， R2下滑块活动宽度，LT轴承上缘宽度，LB轴承下缘宽度 }
-rNo, rName, `MASS`, [m_Mass]				//`MASS`- 单元质量
-rNo, rName, `COR`, [lcNo]				//`COR`- 局部坐标系
+rNo, rName, `K`, [kh], [kv]			//`K`- 刚度系数 { kh初始水平刚度，kv竖向刚度`默认为0定义为无穷大`}
+rNo, rName, `NU`, [ud], [us], [v]		//`NU`-摩擦力系数 { ud动摩擦系数，us静摩擦系数， v指数随速度变化率 }
+rNo, rName, `R`, [R1], [R2], [H]		//`R`-曲率半径 { R1上滑块曲率半径， R2下滑块曲率半径，H轴承高度 }
+rNo, rName, `L`, [L1], [L2], [LT], [LB]		//`L`-活动宽度 { L1上滑块活动宽度， R2下滑块活动宽度，LT轴承上缘宽度，LB轴承下缘宽度 }
+rNo, rName, `MASS`, [m_Mass]			//`MASS`- 单元质量
+rNo, rName, `COR`, [lcNo]			//`COR`- 局部坐标系
 ```
 
 **示例**
