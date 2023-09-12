@@ -9,28 +9,28 @@ TypeName, OPT0, OPT1...
 1. TypeName : 单元类别
 2. OPT0: 单元属性设置 Flag, 默认为 0
 
-#### 6.3.1 BEAM
+### BEAM
 
 - **OPT0: 形函数设置**
 
   OPT0 = 0: E-B 梁
   OPT0 = 1: TIMOSHENKO 梁
 
-#### 6.3.2 FIBER_BEAM
+### FIBER_BEAM
 
 - **OPT0: 形函数设置**
 
   OPT0 = 0: E-B 梁
   OPT0 = 1: TIMOSHENKO 梁
 
-#### 6.3.3 PLANE3
+### PLANE3
 
 + **OPT0: 应力模式设置**
 
   OPT0 = 0: 平面应变(默认)
   OPT0 = 1: 平面应力
 
-#### 6.3.4 PLANE4
+### PLANE4
 
 + **OPT0: 应力模式设置**
 
@@ -42,7 +42,7 @@ TypeName, OPT0, OPT1...
   OPT2: ξ for anti-hourglass
   OPT3: κ for anti-hourglass
 
-#### 6.3.5 BRICK
+### BRICK
 
 + **OPT0: 积分点设置**
 
@@ -59,14 +59,14 @@ TypeName, OPT0, OPT1...
   OPT2: bulk_viscosity1`默认0.06`
   OPT3: bulk_viscosity2`默认1.2`
 
-#### 6.3.6 LYHEX
+### LYHEX
 
 - **OPT2和OPT3: 体积粘度设置**
 
   OPT2: bulk_viscosity1`默认0.06`
   OPT3: bulk_viscosity2`默认1.2`
 
-#### 6.3.7 MITC3/MITC4
+### MITC3/MITC4
 
 - **OPT0: 厚度方向积分点输出设置**
 
@@ -86,7 +86,7 @@ TypeName, OPT0, OPT1...
   OPT4 >= 0: 简化模式
   OPT4 < 0: 非简化模式
 
-#### 6.3.8 LYMITC4
+### LYMITC4
 
 - **OPT0: 厚度方向积分点输出设置**
 
@@ -111,7 +111,6 @@ TypeName, OPT0, OPT1...
 ```c
 /ELEM_OPT/
 PLANE3, 1
-
 PLANE4, 1, 0, 0.01, 0.02
     
 // full integration
