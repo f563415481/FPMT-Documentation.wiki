@@ -18,7 +18,7 @@
   - [质点集 `/PARTICLE_SET/`](https://github.com/Psycho115/fpm.github.io/wiki/set)
   - [单元集 `/ELEM_SET/`](https://github.com/Psycho115/fpm.github.io/wiki/set)
   - [时程序列 `/SEQUENCE/`](https://github.com/Psycho115/fpm.github.io/wiki/sequence)
-  - [图元 `/CURVE/`]
+  - [图元 `/CURVE/`](https://github.com/Psycho115/FPMT-Documentation/wiki/CURVE)
 ### 求解设定
   - [求解步 `/STEP/`](https://github.com/Psycho115/FPMT-Documentation/wiki/STEP)
   - 求解设置
