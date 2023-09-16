@@ -50,10 +50,10 @@
 
 ##### BILH:
 
-> mNo, mName, `NONH`,  sigCr$~~~~~~~~~~~$                                                 //`NONH`- 无强化 { sigCr-初始屈服应力`Pa` }<br />
-> mNo, mName, `ISOH`, sigCr, Hiso$~~~~~~$                                        //`ISOH`- 等向强化 { sigCr-初始屈服应力`Pa`，Hiso-等向强化模量`Pa`}<br />
-> mNo, mName, `NONH`,  sigCr, Hkin$~~~~~$                                       //`KINH`- 随动强化 { sigCr-初始屈服应力`Pa`，Hkin-等向强化模量`Pa`}<br />
-> mNo, mName, `COMH`, sigCr, Hiso, Hkin$$ 							 //`CONH`- 混合强化 { sigCr-初始屈服应力`Pa`，Hiso-等向强化模量`Pa`，Hkin-等向强化模量`Pa`}<br />
+> mNo, mName, `NONH`,  sigCr $~~~~~~~~~~~$                                                 //`NONH`- 无强化 { sigCr-初始屈服应力`Pa` }<br />
+> mNo, mName, `ISOH`, sigCr, Hiso $~~~~~~$                                        //`ISOH`- 等向强化 { sigCr-初始屈服应力`Pa`，Hiso-等向强化模量`Pa`}<br />
+> mNo, mName, `NONH`,  sigCr, Hkin $~~~~~$                                       //`KINH`- 随动强化 { sigCr-初始屈服应力`Pa`，Hkin-等向强化模量`Pa`}<br />
+> mNo, mName, `COMH`, sigCr, Hiso, Hkin $$ 							 //`CONH`- 混合强化 { sigCr-初始屈服应力`Pa`，Hiso-等向强化模量`Pa`，Hkin-等向强化模量`Pa`}<br />
 
 ##### CONC2：
 
