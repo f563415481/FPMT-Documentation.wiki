@@ -5,6 +5,9 @@
 > **FPMT导入窗口**
 <img width="318" alt="Snipaste_2023-09-16_16-48-04" src="https://github.com/Psycho115/FPMT-Documentation/assets/80676839/7121c54b-1558-4f9d-9e27-53b9145703e3">
 
+> **FPMT导出窗口**
+<img width="320" alt="Snipaste_2023-09-16_16-48-18" src="https://github.com/Psycho115/FPMT-Documentation/assets/80676839/a9b44c38-7d56-4e4d-bdcf-57660ec06875">
+
 
 `FPMT`文件根据命令关键词出现的顺序从上至下读取，不同建模命令按照关键词 `/KEYWORD/` 与完结符号`##` 进行分块。不同建模命令存在各自的前置条件，编写时请注意命令说明中的**前置条件**说明。
 
