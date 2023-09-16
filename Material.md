@@ -93,9 +93,9 @@ mNo, mName, `TENS`, v1, v2  <br />
 
 ##### BOUCWEN：
 
-> mNo, mName, `RATIO`, ratio<br />											
+> mNo, mName, `RATIO`, ratio<br />
 //`RATIO`-屈服后刚度与弹性刚度比值<br />
-mNo, mName, `PARAM`, Fy, beta, gama, exp<br />				  
+mNo, mName, `PARAM`, Fy, beta, gama, exp<br />
 //`PARAM`-相关参数 {Fy-屈服强度，beta, gama-曲线形状参数`可限制和为1`，exp-曲线拐点锐化指数 }<br />
 
 ##### CDP：
@@ -106,27 +106,28 @@ mNo, mName,  `CDP_COMP`, fc, ratio, Dc, gc, wc,  Ctorren<br />
 
 ##### HE：
 
-> mNo, mName, `SUB`, subType<br />                            
-//`SUB`-子类别 { Neo-Hookean, Mooney-Rivlin, Arruda-Boyce, Ogden, 多项式, 简化多项式, Van der Waals, Yeoh, Marlow`序号从1开始`}<br />
+> mNo, mName, `SUB`, subType<br />
+//`SUB`-子类别<br /> 
+//{ Neo-Hookean, Mooney-Rivlin, Arruda-Boyce, Ogden, 多项式, 简化多项式, Van der Waals, Yeoh, Marlow`序号从1开始`}<br />
 mNo, mName, `NUM`,  n<br />           							
 //`NUM`-超弹性材料的组件数量 `n<=4`<br />
-mNo, mName, `C01`, C01[4]<br />                               
+mNo, mName, `C01`, C01[4]<br />
 //`C01`[4] = {C01, C02, C03, C12};<br />
-mNo, mName, `C10`, C10[4]<br />                               
+mNo, mName, `C10`, C10[4]<br />
 //`C10`[4] = { C10, C20, C30, C21};<br />
-mNo, mName, `D1`, D1[4]<br />                                  
+mNo, mName, `D1`, D1[4]<br />
 //`D1`[4] = { D1, D2, D3, C11};<br />
-mNo, mName, `VAN`, μ, λm, α, β<br />                        
+mNo, mName, `VAN`, μ, λm, α, β<br />
 //`VAN`-Van der Waals模型相关参数<br />
-mNo, mName, `PARAM`, S, A, m, c, e <br />                 
-//(可选)`PARAM`-滞回相关参数 
+mNo, mName, `PARAM`, S, A, m, c, e <br />
+//(可选)`PARAM`-滞回相关参数<br />
 //{ S-组分B/组分A应力比, A-蠕变系数, m-正指数(>0), C-蠕变应变指数[-1,0], e-零值时的修正系数(1e-X) }<br />
 
 ##### MISO：
 
-> mNo, mName, `SKCU`, seq_name<br />					
+> mNo, mName, `SKCU`, seq_name<br />
 //`SKCU`-应力应变曲线对应的序列名`与PLCU选其一`<br />
-mNo, mName, `PLCU`, seq_name<br />					
+mNo, mName, `PLCU`, seq_name<br />
 //`PLCU`-应力塑性应变曲线对应的序列名`与SKCU选其一`<br />
 
 ##### MKIN：
@@ -138,7 +139,7 @@ mNo, mName, `PLCU`, seq_name<br />
 
 ##### SHCM02：
 
-> mNo, mName, `SIG`, sigy, sigu<br /> 
+> mNo, mName, `SIG`, sigy, sigu<br />
 //`SIG`-力学参数 { sigy-屈服应力，sigu-极限应力 }<br />
 mNo, mName, `MONO`, k1, k2, k3<br />
 //`MONO`-单调加载曲线控制参数<br />
@@ -153,16 +154,16 @@ mNo, mName, `MONO`, k1, k2, k3<br />
 //`MONO`-单调加载曲线控制参数<br />
 mNo, mName, `SKELET`, a, b0, b1, b2<br />
 //`SKELET`-骨架曲线控制参数<br />
-mNo, mName, `BUCK`, epscr<br />    					  
+mNo, mName, `BUCK`, epscr<br />
 //`BUCK`-局部屈曲临界应变<br />
-mNo, mName, `FATIGUE`, fatibeta<br />    		   
+mNo, mName, `FATIGUE`, fatibeta<br />
 //`FATIGUE`-疲劳参数<br />
 
 ##### VE：
 
-> mNo, mName, `K1`, k, beta<br />          
+> mNo, mName, `K1`, k, beta<br />
 //`K1`-粘性体积模量参数 { k-短期体积模量增量, beta-体积变形粘性系数 }<br />
-mNo, mName, `G1`, g, alpha<br />        
+mNo, mName, `G1`, g, alpha<br />
 //`G1`-粘性剪切模量参数 { g-短期剪切模量增量, alpha-剪切变形粘性系数 }<br />
 
 ## 示例
