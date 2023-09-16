@@ -6,7 +6,7 @@
 
 ## 示例
 
-以下为一个完整的`.FPMT`文件。
+以下为`.FPMT`文件的简单示例。
 
 ```
 /MATERIAL/
@@ -19,6 +19,14 @@
 /SECTION/
 1, rect, TYPE, RECT, 
 1, rect, SHAPE, 0.25, 0.25
+##
+
+/REAL_CONSTANT/
+1, combinx, TYPE, SPRG
+1, combinx, K, 938500, 469200, 0
+1, combinx, C, 60500, 105000, 0
+1, combinx, ALPHA, 0.8, 0.8, 0.8
+1, combinx, MASS, 100
 ##
 
 /NODE/
@@ -65,30 +73,46 @@
 17, BEAM, 17, 18, 0, 1, 1
 18, BEAM, 18, 19, 0, 1, 1
 19, BEAM, 19, 20, 0, 1, 1
-20, BEAM, 20, 21, 0, 1, 1
+20, COMBIN, 20, 21, 1, 0, 0
 ##
 
 /NODE_SET/
 CONS_SET, ENUMERATE, 1, 21
-LOAD_SET, ENUMERATE, 16
+LOAD_SET1, ENUMERATE, 16
+LOAD_SET2, ENUMERATE, 18
+##
+
+/ELEM_SET/
+ELEM_SET, GENERATE, 1, 100, 2
+##
+
+/SEQUENCE/
+seq1, DATA, 0.000000, 0.000000
+seq1, DATA, 0.1, -1
+##
+
+/LOCAL_COR/
+1, loc1, TYPE, FIXED
+1, loc1, XL, 0.8, 0.6, 0
+1, loc1, YL, -0.6, 0.8, 0
 ##
 
 /CONSTRAINT/
-CONS_1, STATIC, FIXED, CONS_SET, 1, 2, 3, 4, 5, 6
+CONS_1, STATIC, FIXED, , CONS_SET, 1, 2, 3, 4, 5, 6
 ##
 
 /LOAD/
-FORCE_1, STATIC, FORCE, LOAD_SET, 3, 500000
+FORCE_1, STATIC, FORCE, , LOAD_SET1, 3, 500000
+FORCE_2, DYNA, FORCE, 1, LOAD_SET2, 2, 100000, seq1
 ##
 
 /STEP/
 step_init, TYPE, INITIAL
 step_init, CONSTRAINT, CONS_1, YES
-step_static_1, TYPE, STATIC
-step_static_1, TIME, 1e-4, 40
-step_static_1, LOADING_PARAM, 1
-step_static_1, DAMPING, ON, 0.1, 0
-step_static_1, LOAD, FORCE_1, YES
+step_dyna_1, TYPE, DYNA
+step_dyna_1, TIME, 1e-4, 40
+step_dyna_1, DAMPING, ON, 0.1, 0
+step_dyna_1, LOAD, FORCE_1, YES, FORCE_2, YES
 ##
 ```
 
