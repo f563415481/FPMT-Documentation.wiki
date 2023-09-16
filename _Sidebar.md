@@ -1,5 +1,5 @@
 ## 入门  
-  - [Quick Start](https://github.com/Psycho115/fpm.github.io/wiki)
+  - [总说明](https://github.com/Psycho115/fpm.github.io/wiki)
   - [编写规范与建议](https://github.com/Psycho115/fpm.github.io/wiki/Coding-Standard)
 ## 命令说明
 ### 几何建模
