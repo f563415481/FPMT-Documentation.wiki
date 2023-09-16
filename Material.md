@@ -6,10 +6,10 @@
 
 **输入格式**
 
-> /MATERIAL/
-> mNo, mName, `TYPE` , typeName
-> mNo, mName, `{ParamName}`, param
-> ##
+>> /MATERIAL/
+>> mNo, mName, `TYPE` , typeName
+>> mNo, mName, `{ParamName}`, param
+>> ##
 
 **参数说明**
 
