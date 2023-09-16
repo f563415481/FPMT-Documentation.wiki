@@ -1,6 +1,7 @@
 ## <img width="34" alt="Snipaste_2023-09-16_16-45-41" src="https://github.com/Psycho115/FPMT-Documentation/assets/80676839/3ebe3637-f859-4b85-9f17-cf36fbe3e368">  总说明
 
 本文档为`FPM`平台模型文本文件`FPMT`格式的编写说明。`FPM`平台通过导入`.FPMT`格式文件实现建模，后续在平台中完成分析求解。
+
 <img width="318" alt="Snipaste_2023-09-16_16-48-04" src="https://github.com/Psycho115/FPMT-Documentation/assets/80676839/7121c54b-1558-4f9d-9e27-53b9145703e3">
 **FPMT导入窗口**
 
