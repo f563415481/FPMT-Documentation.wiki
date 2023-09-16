@@ -2,6 +2,10 @@
   - [总说明](https://github.com/Psycho115/fpm.github.io/wiki)
   - [编写规范](https://github.com/Psycho115/fpm.github.io/wiki/Coding-Standard)
 ## 命令说明
+### 属性
+  - [材料 `/MATERIAL/`](https://github.com/Psycho115/fpm.github.io/wiki/material)
+  - [截面 `/SECTION/`](https://github.com/Psycho115/fpm.github.io/wiki/section)
+  - [实常数 `/REALCONSTANT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/CONSTANT)
 ### 几何建模
   - [质点 `/NODE/`](https://github.com/Psycho115/fpm.github.io/wiki/node)
   - [单元 `/ELEM/`](https://github.com/Psycho115/fpm.github.io/wiki/element)
@@ -10,10 +14,7 @@
     - [单元的应力积分点数设置 `/ELEM_INT_POINT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/ELEM_INT_POINT)
     - [单元断裂定义 `/FRACTURE_ELEM/`](https://github.com/Psycho115/FPMT-Documentation/wiki/FRACTURE_ELEM)
   - [局部坐标系设置 `/LOCAL_COR/`](https://github.com/Psycho115/FPMT-Documentation/wiki/LOCAL_COR)
-### 单元属性
-  - [材料 `/MATERIAL/`](https://github.com/Psycho115/fpm.github.io/wiki/material)
-  - [截面 `/SECTION/`](https://github.com/Psycho115/fpm.github.io/wiki/section)
-  - [实常数 `/REALCONSTANT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/CONSTANT)
+
 ### 分析建模
   - [荷载 `/LOAD/`](https://github.com/Psycho115/FPMT-Documentation/wiki/LOAD)
   - [边界 `/CONSTRAINT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/CONSTRAINT)
