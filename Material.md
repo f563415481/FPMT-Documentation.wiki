@@ -43,17 +43,23 @@
 > mNo, mName,  `DENS`, 7850 $~~~~~~~~~$  <br />
 
 //`DENS`- 密度<br />
-mNo, mName,  `EM` , 2.1e11 $~~~~~~~~$  <br />
+> mNo, mName,  `EM` , 2.1e11 $~~~~~~~~$  <br />
+
 //`EM` - 弹性模量<br />
-mNo, mName,  `NU` , 0.2 $~~~~~~~~~~~~$  <br />
+> mNo, mName,  `NU` , 0.2 $~~~~~~~~~~~~$  <br />
+
 //`NU` - 泊松比<br />
-mNo, mName,  `RDMP` , a,b $~~~~~~~~~$  <br />
+> mNo, mName,  `RDMP` , a,b $~~~~~~~~~$  <br />
+
 //`RDMP` - 单元阻尼 { a-质量阻尼，b-刚度阻尼 }<br />
-mNo, mName,  `SUB` , 5 $~~~~~~~~~~~~$ <br />         	 
+> mNo, mName,  `SUB` , 5 $~~~~~~~~~~~~$ <br />
+
 //`SUB` - 子类别<br />
-mNo, mName,  `FRACTURE` , v1, v2 <br />
+> mNo, mName,  `FRACTURE` , v1, v2 <br />
+
 //`FRACTURE` - 材料断裂 { v1-断裂应力`Pa`，v2-断裂释放能 J/m<sup>2</sup> ，暂时只有应力断裂准则} <br />
-mNo, mName,  `COLOR` , r, g, b <br />
+> mNo, mName,  `COLOR` , r, g, b <br />
+
 //`COLOR` - 材料颜色定义 { r,g,b-颜色RGB值 }<br />
 
 ##### BILH:
