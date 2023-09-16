@@ -47,7 +47,7 @@
 > mNo, mName,  `FRACTURE` , v1, v2 $~~$         //`FRACTURE` - 材料断裂 { v1-断裂应力`Pa`，v2-断裂释放能 J/m<sup>2</sup> ，暂时只有应力断裂准则} <br />
 > mNo, mName,  `COLOR` , r, g, b $~~~~$                //`COLOR` - 材料颜色定义 { r,g,b-颜色RGB值 }<br />
 
-##### BILH：
+##### BILH
 
 > mNo, mName, `NONH`,  sigCr$~~~~~~~~~~~$                                                 //`NONH`- 无强化 { sigCr-初始屈服应力`Pa` }<br />
 > mNo, mName, `ISOH`, sigCr, Hiso$~~~~~~$                                        //`ISOH`- 等向强化 { sigCr-初始屈服应力`Pa`，Hiso-等向强化模量`Pa`}<br />
