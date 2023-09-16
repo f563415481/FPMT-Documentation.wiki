@@ -1,19 +1,14 @@
 # 对象集
 
-
-> /NODE_SET/
->
-> nsetName, `ENUMERATE`, nd1, nd2, nd3, ...  
->
-> nsetName, `GENERATE`, nd1, nd2, inc 
->
-> nsetName, `LOC`, comp, vmin, vmax
->
-> nsetName, `DIST`, x_min, x_max, y_min, y_max, z_min, z_max
->
-> nsetName, `SUB_LOC`, nsetName0, comp, vmin, vmax
->
-> \#\#
+```c
+/NODE_SET/
+nsetName, `ENUMERATE`, nd1, nd2, nd3, ...  
+nsetName, `GENERATE`, nd1, nd2, inc 
+nsetName, `LOC`, comp, vmin, vmax
+nsetName, `DIST`, x_min, x_max, y_min, y_max, z_min, z_max
+nsetName, `SUB_LOC`, nsetName0, comp, vmin, vmax
+\#\#
+```
 
 **参数说明**
 
