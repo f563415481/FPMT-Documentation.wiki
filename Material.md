@@ -59,31 +59,31 @@ mNo, mName,  `COLOR` , r, g, b <br />
 
 > mNo, mName, `NONH`,  sigCr<br />
 //`NONH`- 无强化 { sigCr-初始屈服应力`Pa` }<br />
-mNo, mName, `ISOH`, sigCr, Hiso $~~~~~~~$<br />                                        
+mNo, mName, `ISOH`, sigCr, Hiso $~~~~~~~$<br />
 //`ISOH`- 等向强化 { sigCr-初始屈服应力`Pa`，Hiso-等向强化模量`Pa`}<br />
-mNo, mName, `NONH`,  sigCr, Hkin $~~~~~~$<br />                                       
+mNo, mName, `NONH`,  sigCr, Hkin $~~~~~~$<br />
 //`KINH`- 随动强化 { sigCr-初始屈服应力`Pa`，Hkin-等向强化模量`Pa`}<br />
 mNo, mName, `COMH`, sigCr, Hiso, Hkin <br />
 //`CONH`- 混合强化 { sigCr-初始屈服应力`Pa`，Hiso-等向强化模量`Pa`，Hkin-等向强化模量`Pa`}<br />
 
 ##### CONC2：
 
-> mNo, mName, `COMP`,  fc0, epsc0, fcu, epscu, lamda<br />     
+> mNo, mName, `COMP`,  fc0, epsc0, fcu, epscu, lamda<br />
 //`COMP`-受压参数 { fc0-28天受压强度`负值`,  epsc0-fc0处对应应变`负值`, fcu-残余强度`负值`  }<br />
 //`COMP`-受压参数 { epscu-fcu处对应应变,  lamda-epscu处卸载斜率与初始斜率的比值 }  <br />
-mNo, mName, `TENS`, ft, Ets<br />                          					 
+mNo, mName, `TENS`, ft, Ets<br />
 //`TENS`-受拉参数  { ft-抗拉强度; Ets-受拉软化刚度 }<br />
 
 ##### DP：
 
-> mNo, mName, `DP`, cohesion, phi, phif <br />   						
+> mNo, mName, `DP`, cohesion, phi, phif <br />
 //`DP`-相关参数 { cohesion-粘聚应力, phi-摩擦角`角度`, phif-剪胀角`角度`} <br />
 
 ##### SGMP：
 
-> mNo, mName, `BHI`,  sigCr, HardenRatio<br />    					
+> mNo, mName, `BHI`,  sigCr, HardenRatio<br />
 //`BHI`-相关参数 { sigCr-屈服应力, HardenRatio-hardening ratio (Esh/E0) }<br />
-mNo, mName, `R`, R0, ChangeR1, ChangeR2<br />           	   
+mNo, mName, `R`, R0, ChangeR1, ChangeR2<br />
 //`R`-控制从弹性进入塑性时过度曲线曲率的经验参数 <br />
 //{R0取10-20，CR1=0.925；CR2=0.15；R0 - exp transition elastic-plastic}<br />
 mNo, mName, `COMP`, v1, v2  <br />
