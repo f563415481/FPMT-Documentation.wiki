@@ -28,7 +28,7 @@
 | [`CONC2`/ `Concrete02 本构`](#CONC2)             | `COMP`/ `TENS`                             | 1D                                     |
 | [`DP`/ `Drucker-Prager 本构`](#DP)         | `DP`                                       | 2D/ 3D                                  |
 | [`SGMP`/ `钢材GMP本构`](#SGMP)                  | `BHI`/ `R`/ `COMP`/ `TENS`                 | 1D                                      |
-| [`BoucWen`/ `Bouc‑Wen滞回本构`](#BOUCWEN)          | `RATIO`/ `PARAM`                           | 1D                                      |
+| [`BW`/ `Bouc‑Wen滞回本构`](#BOUCWEN)          | `RATIO`/ `PARAM`                           | 1D                                      |
 | [`CDP`/ `混凝土损伤塑性本构`](#CDP)            | `CDP_GEN`/ `CDP_TENS`/ `CDP_COMP`          | 2D/ 3D                                  |
 | [`HE`/ `超弹性本构`](#HE)                     | `NUM`/ `C01`/ `C10`/ `D1`/ `VAN`           | 1D/ 2D/ 3D                              |
 | [`MISO`/ `多线性等向强化本构`](#MISO)            | `SKCU`/ `PLCU`                             | 1D                                      |
@@ -90,7 +90,7 @@ mNo, mName, `COMP`, v1, v2  <br />
 mNo, mName, `TENS`, v1, v2  <br />
 // `TENS`-受拉参数 { coefficient for isotropic hardening}<br />
 
-##### BOUCWEN：
+##### BW：
 
 > mNo, mName, `RATIO`, ratio<br />
 //`RATIO`-屈服后刚度与弹性刚度比值<br />
