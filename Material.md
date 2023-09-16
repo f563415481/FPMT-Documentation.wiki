@@ -41,7 +41,7 @@
 
 `通用`：
 
-> mNo, mName,  `DENS`, 7850    //`DENS`- 密度<br />
+> mNo, mName,  `DENS`, 7850  $~~~~$  //`DENS`- 密度<br />
 > mNo, mName,  `EM` , 2.1e11                   //`EM` - 弹性模量<br />
 > mNo, mName,  `NU` , 0.2                   	   //`NU` - 泊松比<br />
 > mNo, mName,  `RDMP` , a,b                      //`RDMP` - 单元阻尼 { a-质量阻尼，b-刚度阻尼 }<br />
