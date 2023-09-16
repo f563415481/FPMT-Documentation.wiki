@@ -6,13 +6,15 @@
   - [材料 `/MATERIAL/`](https://github.com/Psycho115/fpm.github.io/wiki/material)
   - [截面 `/SECTION/`](https://github.com/Psycho115/fpm.github.io/wiki/section)
   - [实常数 `/REALCONSTANT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/CONSTANT)
-### 几何建模
-  - [质点 `/NODE/`](https://github.com/Psycho115/fpm.github.io/wiki/node)
-  - [单元 `/ELEM/`](https://github.com/Psycho115/fpm.github.io/wiki/element)
-    - [单元属性 `/ELEM_PROP/`](https://github.com/Psycho115/FPMT-Documentation/wiki/element#%E5%8D%95%E5%85%83%E5%B1%9E%E6%80%A7%E8%AE%BE%E7%BD%AE)
-    - [单元属性 `/ELEM_OPT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/ELEM_OPT)
-    - [单元的应力积分点数设置 `/ELEM_INT_POINT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/ELEM_INT_POINT)
-    - [单元断裂定义 `/FRACTURE_ELEM/`](https://github.com/Psycho115/FPMT-Documentation/wiki/FRACTURE_ELEM)
+### 质点
+  - [质点定义 `/NODE/`](https://github.com/Psycho115/fpm.github.io/wiki/node)
+  - [质点集 `/NODE_SET/`](https://github.com/Psycho115/fpm.github.io/wiki/set)
+### 单元
+  - [单元定义 `/ELEM/`](https://github.com/Psycho115/fpm.github.io/wiki/element)
+  - [单元属性 `/ELEM_PROP/`](https://github.com/Psycho115/FPMT-Documentation/wiki/element#%E5%8D%95%E5%85%83%E5%B1%9E%E6%80%A7%E8%AE%BE%E7%BD%AE)
+  - [单元属性 `/ELEM_OPT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/ELEM_OPT)
+  - [单元的应力积分点数设置 `/ELEM_INT_POINT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/ELEM_INT_POINT)
+  - [单元断裂定义 `/FRACTURE_ELEM/`](https://github.com/Psycho115/FPMT-Documentation/wiki/FRACTURE_ELEM)
   - [局部坐标系设置 `/LOCAL_COR/`](https://github.com/Psycho115/FPMT-Documentation/wiki/LOCAL_COR)
 
 ### 分析建模
@@ -21,7 +23,7 @@
   - [多点耦合 `/MPC/`](https://github.com/Psycho115/FPMT-Documentation/wiki/MPC)
   - [接触定义 `/CONTACT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/CONTACT)
 ### 建模辅助
-  - [质点集 `/PARTICLE_SET/`](https://github.com/Psycho115/fpm.github.io/wiki/set)
+  
   - [单元集 `/ELEM_SET/`](https://github.com/Psycho115/fpm.github.io/wiki/set)
   - [时程序列 `/SEQUENCE/`](https://github.com/Psycho115/fpm.github.io/wiki/sequence)
   - [图元 `/CURVE/`](https://github.com/Psycho115/FPMT-Documentation/wiki/CURVE)
