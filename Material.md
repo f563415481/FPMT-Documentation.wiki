@@ -37,6 +37,7 @@
 | [`SHCM03`/ `钢材滞回本构(局部屈曲)`](#SHCM03)  | `BUCK`/ `SIG`/ `MONO`/ `SKELET`/ `FATIGUE` | 1D                                      |
 | [`VE`/ `粘弹性本构`](#VE)                     | `K1`/ `G1`                                 | 1D/ 2D/ 3D                              |
 
+#### 注释
 ##### 通用：
 
 > mNo, mName,  `DENS`, 7850 $~~~~~~~~~$  //`DENS`- 密度<br />
@@ -47,7 +48,7 @@
 > mNo, mName,  `FRACTURE` , v1, v2 $~~$         //`FRACTURE` - 材料断裂 { v1-断裂应力`Pa`，v2-断裂释放能 J/m<sup>2</sup> ，暂时只有应力断裂准则} <br />
 > mNo, mName,  `COLOR` , r, g, b $~~~~$                //`COLOR` - 材料颜色定义 { r,g,b-颜色RGB值 }<br />
 
-##### BILH
+##### BILH:
 
 > mNo, mName, `NONH`,  sigCr$~~~~~~~~~~~$                                                 //`NONH`- 无强化 { sigCr-初始屈服应力`Pa` }<br />
 > mNo, mName, `ISOH`, sigCr, Hiso$~~~~~~$                                        //`ISOH`- 等向强化 { sigCr-初始屈服应力`Pa`，Hiso-等向强化模量`Pa`}<br />
