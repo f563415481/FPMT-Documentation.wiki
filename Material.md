@@ -41,20 +41,20 @@
 
 `通用`：
 
-> mNo, mName,  `DENS`, 7850  $~~~~~~~~$  //`DENS`- 密度<br />
-> mNo, mName,  `EM` , 2.1e11 $~~~~~~~$                    //`EM` - 弹性模量<br />
-> mNo, mName,  `NU` , 0.2                   	   //`NU` - 泊松比<br />
-> mNo, mName,  `RDMP` , a,b                      //`RDMP` - 单元阻尼 { a-质量阻尼，b-刚度阻尼 }<br />
-> mNo, mName,  `SUB` , 5                      	 //`SUB` - 子类别<br />
-> mNo, mName,  `FRACTURE` , v1, v2         //`FRACTURE` - 材料断裂 { v1-断裂应力`Pa`，v2-断裂释放能 J/m<sup>2</sup> ，暂时只有应力断裂准则} <br />
-> mNo, mName,  `COLOR` , r, g, b                //`COLOR` - 材料颜色定义 { r,g,b-颜色RGB值 }<br />
+> mNo, mName,  `DENS`, 7850$~~~~~~~~~$  //`DENS`- 密度<br />
+> mNo, mName,  `EM` , 2.1e11$~~~~~~~~$                    //`EM` - 弹性模量<br />
+> mNo, mName,  `NU` , 0.2$~~~~~~~~~~~$                   	   //`NU` - 泊松比<br />
+> mNo, mName,  `RDMP` , a,b$~~~~~~~~~$                       //`RDMP` - 单元阻尼 { a-质量阻尼，b-刚度阻尼 }<br />
+> mNo, mName,  `SUB` , 5$~~~~~~~~~~~~$                      	 //`SUB` - 子类别<br />
+> mNo, mName,  `FRACTURE` , v1, v2$~~$         //`FRACTURE` - 材料断裂 { v1-断裂应力`Pa`，v2-断裂释放能 J/m<sup>2</sup> ，暂时只有应力断裂准则} <br />
+> mNo, mName,  `COLOR` , r, g, b$~~~~$                //`COLOR` - 材料颜色定义 { r,g,b-颜色RGB值 }<br />
 
 `BILH`：
 
-> mNo, mName, `NONH`,  sigCr                                                 //`NONH`- 无强化 { sigCr-初始屈服应力`Pa` }<br />
-> mNo, mName, `ISOH`, sigCr, Hiso                                        //`ISOH`- 等向强化 { sigCr-初始屈服应力`Pa`，Hiso-等向强化模量`Pa`}<br />
-> mNo, mName, `NONH`,  sigCr, Hkin                                       //`KINH`- 随动强化 { sigCr-初始屈服应力`Pa`，Hkin-等向强化模量`Pa`}<br />
-> mNo, mName, `COMH`, sigCr, Hiso, Hkin 							 //`CONH`- 混合强化 { sigCr-初始屈服应力`Pa`，Hiso-等向强化模量`Pa`，Hkin-等向强化模量`Pa`}<br />
+> mNo, mName, `NONH`,  sigCr$~~~~~~~~~~~$                                                 //`NONH`- 无强化 { sigCr-初始屈服应力`Pa` }<br />
+> mNo, mName, `ISOH`, sigCr, Hiso$~~~~~~$                                        //`ISOH`- 等向强化 { sigCr-初始屈服应力`Pa`，Hiso-等向强化模量`Pa`}<br />
+> mNo, mName, `NONH`,  sigCr, Hkin$~~~~~$                                       //`KINH`- 随动强化 { sigCr-初始屈服应力`Pa`，Hkin-等向强化模量`Pa`}<br />
+> mNo, mName, `COMH`, sigCr, Hiso, Hkin$$ 							 //`CONH`- 混合强化 { sigCr-初始屈服应力`Pa`，Hiso-等向强化模量`Pa`，Hkin-等向强化模量`Pa`}<br />
 
 `CONC2`：
 
