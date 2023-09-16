@@ -1,9 +1,6 @@
-## 总说明
+## <img width="34" alt="Snipaste_2023-09-16_16-45-41" src="https://github.com/Psycho115/FPMT-Documentation/assets/80676839/3ebe3637-f859-4b85-9f17-cf36fbe3e368">总说明
 
 本文档为`FPM`平台模型文本文件`FPMT`格式的编写说明。`FPM`平台通过导入`.FPMT`格式文件实现建模，后续在平台中完成分析求解。
-<img width="34" alt="Snipaste_2023-09-16_16-45-41" src="https://github.com/Psycho115/FPMT-Documentation/assets/80676839/3ebe3637-f859-4b85-9f17-cf36fbe3e368">
-
-
 
 `FPMT`文件根据命令关键词出现的顺序从上至下读取，不同建模命令按照关键词 `/KEYWORD/` 与完结符号`##` 进行分块。不同建模命令存在各自的前置条件，编写时请注意命令说明中的**前置条件**说明。
 
