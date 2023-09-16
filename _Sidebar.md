@@ -13,7 +13,7 @@
   - [单元定义 `/ELEM/`](https://github.com/Psycho115/fpm.github.io/wiki/element)
   - [单元集 `/ELEM_SET/`](https://github.com/Psycho115/fpm.github.io/wiki/set)
   - [单元属性 `/ELEM_OPT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/ELEM_OPT)
-  - [单元的应力积分点数设置 `/ELEM_INT_POINT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/ELEM_INT_POINT)
+  - [单元积分设置 `/ELEM_INT_POINT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/ELEM_INT_POINT)
   - [单元断裂定义 `/FRACTURE_ELEM/`](https://github.com/Psycho115/FPMT-Documentation/wiki/FRACTURE_ELEM)
 
 ### 辅助
@@ -32,5 +32,3 @@
   - [求解模式设置 `/SOLVE_OPT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/SOLVE_OPT)]
   - [输出设置 `/OUTPUT_CONTENT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/OUTPUT_CONTENT)
   - [求解步设置 `/STEP/`](https://github.com/Psycho115/FPMT-Documentation/wiki/STEP)
-
-## DEMOS
