@@ -8,7 +8,7 @@
   - [实常数 `/REALCONSTANT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/CONSTANT)
 ### 质点
   - [质点定义 `/NODE/`](https://github.com/Psycho115/fpm.github.io/wiki/node)
-  - [质点集 `/NODE_SET/`](https://github.com/Psycho115/fpm.github.io/wiki/set)
+  - [质点集 `/NODE_SET/`](https://github.com/Psycho115/fpm.github.io/wiki/node_set)
 ### 单元
   - [单元定义 `/ELEM/`](https://github.com/Psycho115/fpm.github.io/wiki/element)
   - [单元属性 `/ELEM_PROP/`](https://github.com/Psycho115/FPMT-Documentation/wiki/element#%E5%8D%95%E5%85%83%E5%B1%9E%E6%80%A7%E8%AE%BE%E7%BD%AE)
