@@ -3,7 +3,7 @@
   - [编写规范](https://github.com/Psycho115/fpm.github.io/wiki/Coding-Standard)
 ## 命令说明
 ### 几何建模
-  - [质点 `/NODE/`](https://github.com/Psycho115/fpm.github.io/wiki/particle)
+  - [质点 `/NODE/`](https://github.com/Psycho115/fpm.github.io/wiki/node)
   - [单元 `/ELEM/`](https://github.com/Psycho115/fpm.github.io/wiki/element)
     - [单元属性 `/ELEM_PROP/`](https://github.com/Psycho115/FPMT-Documentation/wiki/element#%E5%8D%95%E5%85%83%E5%B1%9E%E6%80%A7%E8%AE%BE%E7%BD%AE)
     - [单元属性 `/ELEM_OPT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/ELEM_OPT)
