@@ -1,8 +1,8 @@
-## 点集约束
+# 约束  `/CONSTRAINT/`
 
-> /CONSTRAINT/
-> consName, `PROP`, `TYPE`, lcNo, nsetName,DOF, v1, v2, ... 
-> \#\#
+> /CONSTRAINT/<br>
+> consName, `PROP`, `TYPE`, lcNo, nsetName,DOF, v1, v2, ... <br>
+> \#\#<br>
 
 **参数说明**
 
@@ -31,7 +31,7 @@
 - /NODE_SET/ 已定义
 - /LOCAL_COR/ 已定义
 
-**示例**
+## 示例
 
 ```c
 /CONSTRAINT/
