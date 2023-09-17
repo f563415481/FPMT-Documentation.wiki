@@ -1,4 +1,4 @@
-# 实常数定义
+# 实常数  '/REAL_CONSTANT/'
 ```c
 /REAL_CONSTANT/ 
 rNo, rName, `TYPE`, [typeName]
