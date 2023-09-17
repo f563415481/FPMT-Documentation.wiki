@@ -69,13 +69,18 @@ sNo, sName, `ANGLE`, eularAngle<br>
 ### LAYER：仅应用于`COLAYER`的子层设置
 
 > sNo, sName, `SHAPE`, width<br>
-> 设置eularAngle后为钢筋网截面，eularAngle为钢筋与等参坐标轴1的夹角，此时`SHAPE`的写法改为：<br>
-> sNo, sName, `SHAPE`, ratio, height		//ratio-截面配筋率，height-距离组合层截面的高度`height>0`<br>
+> sNo, sName, `SHAPE`, ratio, height<br>
+
+//设置eularAngle后为钢筋网截面，eularAngle为钢筋与等参坐标轴1的夹角，此时`SHAPE`的写法改为：<br>
+//ratio-截面配筋率，height-距离组合层截面的高度`height>0`<br>
 
 ### COLAYER: `SHAPE`→`COMP`和`DOF`
 
-> sNo, sName, `COMP`,  matNo, sectNo    //`COMP`-截面子层 {matNo-子层材料序号， sectNo-子层截面序号`只允许LAYER`}<br>
-> sNo, sName, `DOF`, m_dof		               //`DOF`-类别设置`默认m_dof=3`<br>
+> sNo, sName, `COMP`,  matNo, sectNo
+> sNo, sName, `DOF`, m_dof
+
+//`COMP`-截面子层 {matNo-子层材料序号， sectNo-子层截面序号`只允许LAYER`}<br>
+//`DOF`-类别设置`默认m_dof=3`<br>
 
 ## 示例
 
