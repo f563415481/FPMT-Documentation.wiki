@@ -1,4 +1,4 @@
-# 局部坐标系设置
+# 局部坐标系  `/LOCAL_COR/`
 ```c
 /LOCAL_COR/
 lcNo, lcName, `TYPE`, typeName
