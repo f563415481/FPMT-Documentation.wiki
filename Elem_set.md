@@ -1,4 +1,4 @@
-# 单元集  `\ELEM_SET\`
+# 单元集  `/ELEM_SET/`
 
 > /ELEM_SET/<br> 
 > esetName, `ENUMERATE`, e1, e2, e3, ... <br>
