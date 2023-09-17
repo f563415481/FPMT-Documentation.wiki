@@ -38,11 +38,11 @@
 | [`VE`/ `粘弹性本构`](#VE)                     | `K1`/ `G1`                                 | 1D/ 2D/ 3D                              |
 
 ### 通用：
-> mNo, mName,  `DENS`, 7850 $~~~~~~~~~$  <br />
-mNo, mName,  `EM` , 2.1e11 $~~~~~~~~$  <br />
-mNo, mName,  `NU` , 0.2 $~~~~~~~~~~~~$  <br />
-mNo, mName,  `RDMP` , a,b $~~~~~~~~~$  <br />
-mNo, mName,  `SUB` , 5 $~~~~~~~~~~~~$ <br />
+> mNo, mName,  `DENS`, 7850<br />
+mNo, mName,  `EM` , 2.1e11<br />
+mNo, mName,  `NU` , 0.2<br />
+mNo, mName,  `RDMP` , a,b<br />
+mNo, mName,  `SUB` , 5<br />
 mNo, mName,  `FRACTURE` , v1, v2 <br />
 mNo, mName,  `COLOR` , r, g, b <br />
 
