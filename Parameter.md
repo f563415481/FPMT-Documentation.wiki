@@ -1,4 +1,4 @@
-# 用户参数 /PARAMETER/
+# 用户参数  `/PARAMETER/`
 > /PARAMETER/<br>
 > SET, param_name, value<br>
 > SET, param_name, expression<br>
