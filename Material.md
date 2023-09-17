@@ -1,5 +1,6 @@
 # 材料 `/MATERIAL/`
 
+## 材料定义
 材料定义由多行命令完成，首行定义材料编号、名称和类型，后续行定义材料通用参数和弹塑性行为参数。
 
 **输入格式**
@@ -17,6 +18,7 @@
 4. `{ParamName}`：通用关键词：`DENS`/ `EM`/ `NU`/ `RDMP`/ `FRACTURE`/ `SUB`/ `COLOR`等。其他具体见注释
 5. param：参数值。具体见注释
 
+## 材料类别定义
 **表 2.1 `TYPE`对应的材料种类名**
 
 | 材料种类名                             | 包含参数（除通用）                         | 维度                                    |
@@ -35,7 +37,7 @@
 | [`SHCM03`/ `钢材滞回本构(局部屈曲)`](#SHCM03)  | `BUCK`/ `SIG`/ `MONO`/ `SKELET`/ `FATIGUE` | 1D                                      |
 | [`VE`/ `粘弹性本构`](#VE)                     | `K1`/ `G1`                                 | 1D/ 2D/ 3D                              |
 
-## 通用：
+### 通用：
 > mNo, mName,  `DENS`, 7850 $~~~~~~~~~$  <br />
 //`DENS`- 密度<br />
 mNo, mName,  `EM` , 2.1e11 $~~~~~~~~$  <br />
@@ -51,7 +53,7 @@ mNo, mName,  `FRACTURE` , v1, v2 <br />
 mNo, mName,  `COLOR` , r, g, b <br />
 //`COLOR` - 材料颜色定义 { r,g,b-颜色RGB值 }<br />
 
-## BILH:
+### BILH:
 
 > mNo, mName, `NONH`,  sigCr<br />
 //`NONH`- 无强化 { sigCr-初始屈服应力`Pa` }<br />
@@ -62,7 +64,7 @@ mNo, mName, `NONH`,  sigCr, Hkin $~~~~~~$<br />
 mNo, mName, `COMH`, sigCr, Hiso, Hkin <br />
 //`CONH`- 混合强化 { sigCr-初始屈服应力`Pa`，Hiso-等向强化模量`Pa`，Hkin-等向强化模量`Pa`}<br />
 
-## CONC2：
+### CONC2：
 
 > mNo, mName, `COMP`,  fc0, epsc0, fcu, epscu, lamda<br />
 //`COMP`-受压参数 { fc0-28天受压强度`负值`,  epsc0-fc0处对应应变`负值`, fcu-残余强度`负值`  }<br />
@@ -70,12 +72,12 @@ mNo, mName, `COMH`, sigCr, Hiso, Hkin <br />
 mNo, mName, `TENS`, ft, Ets<br />
 //`TENS`-受拉参数  { ft-抗拉强度; Ets-受拉软化刚度 }<br />
 
-## DP：
+### DP：
 
 > mNo, mName, `DP`, cohesion, phi, phif <br />
 //`DP`-相关参数 { cohesion-粘聚应力, phi-摩擦角`角度`, phif-剪胀角`角度`} <br />
 
-## SGMP：
+### SGMP：
 
 > mNo, mName, `BHI`,  sigCr, HardenRatio<br />
 //`BHI`-相关参数 { sigCr-屈服应力, HardenRatio-hardening ratio (Esh/E0) }<br />
@@ -87,20 +89,20 @@ mNo, mName, `COMP`, v1, v2  <br />
 mNo, mName, `TENS`, v1, v2  <br />
 // `TENS`-受拉参数 { coefficient for isotropic hardening}<br />
 
-## BW：
+### BW：
 
 > mNo, mName, `RATIO`, ratio<br />
 //`RATIO`-屈服后刚度与弹性刚度比值<br />
 mNo, mName, `PARAM`, Fy, beta, gama, exp<br />
 //`PARAM`-相关参数 {Fy-屈服强度，beta, gama-曲线形状参数`可限制和为1`，exp-曲线拐点锐化指数 }<br />
 
-## CDP：
+### CDP：
 
 > mNo, mName,  `CDP_GEN`, ap, Maxite<br />
 mNo, mName,  `CDP_TENS`, ft, at, Dt, gt, wt, Ttorren<br />
 mNo, mName,  `CDP_COMP`, fc, ratio, Dc, gc, wc,  Ctorren<br />
 
-## HE：
+### HE：
 
 > mNo, mName, `SUB`, subType<br />
 //`SUB`-子类别<br /> 
@@ -119,21 +121,21 @@ mNo, mName, `PARAM`, S, A, m, c, e <br />
 //(可选)`PARAM`-滞回相关参数<br />
 //{ S-组分B/组分A应力比, A-蠕变系数, m-正指数(>0), C-蠕变应变指数[-1,0], e-零值时的修正系数(1e-X) }<br />
 
-## MISO：
+### MISO：
 
 > mNo, mName, `SKCU`, seq_name<br />
 //`SKCU`-应力应变曲线对应的序列名`与PLCU选其一`<br />
 mNo, mName, `PLCU`, seq_name<br />
 //`PLCU`-应力塑性应变曲线对应的序列名`与SKCU选其一`<br />
 
-## MKIN：
+### MKIN：
 
 > mNo, mName, `SKCU`, seq_name<br />
 //`SKCU`-应力应变曲线对应的序列名`与PLCU选其一`<br />
 mNo, mName, `PLCU`, seq_name<br />
 //`PLCU`-应力塑性应变曲线对应的序列名`与SKCU选其一`<br />
 
-## SHCM02：
+### SHCM02：
 
 > mNo, mName, `SIG`, sigy, sigu<br />
 //`SIG`-力学参数 { sigy-屈服应力，sigu-极限应力 }<br />
@@ -142,7 +144,7 @@ mNo, mName, `MONO`, k1, k2, k3<br />
 mNo, mName, `SKELET`, a, b0, b1, b2<br />
 //`SKELET`-骨架曲线控制参数<br />
 
-## SHCM03：
+### SHCM03：
 
 > mNo, mName, `SIG`, sigy, sigu<br />
 //`SIG`-力学参数 { sigy-屈服应力，sigu-极限应力 }<br />
@@ -155,7 +157,7 @@ mNo, mName, `BUCK`, epscr<br />
 mNo, mName, `FATIGUE`, fatibeta<br />
 //`FATIGUE`-疲劳参数<br />
 
-## VE：
+### VE：
 
 > mNo, mName, `K1`, k, beta<br />
 //`K1`-粘性体积模量参数 { k-短期体积模量增量, beta-体积变形粘性系数 }<br />
