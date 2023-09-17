@@ -1,20 +1,19 @@
-# 用户参数定义
-```c
-/PARAMETER/
-SET, param_name, [value]
-SET, param_name, expression
-##
-```
+# 用户参数 /PARAMETER/
+> /PARAMETER/<br>
+> SET, param_name, value<br>
+> SET, param_name, expression<br>
+> \#\#<br>
+
 **参数说明**
 
-1. param_name 为用户自定义的变量名
-2. 两种输入变量值的方式:
-   (1) 直接输入[value](整数或浮点数)
-   (2) 输入数学表达式, 支持加减乘除等常见运算, 其中表达式中可包含已赋值的变量
-3. 只存储各变量的名称和值, 不存储表达式!
-4. 在后续语句中使用这些parameter时, 只能直接使用, 不能再包含表达式!
+1. param_name 为用户自定义的变量名<br>
+2. 两种输入变量值的方式:<br>
+   (1) 直接输入[value](整数或浮点数)<br>
+   (2) 输入数学表达式, 支持加减乘除等常见运算, 其中表达式中可包含已赋值的变量<br>
+3. 只存储各变量的名称和值, 不存储表达式!<br>
+4. 在后续语句中使用这些parameter时, 只能直接使用, 不能再包含表达式!<br>
 
-**示例**
+## 示例
 
 ```c
 // Import: (从.fpmt文件导入模型)
