@@ -26,7 +26,7 @@
 2. `TYPE`: 接触求解器类别，包含`NTS2D`，`NTS3D_QUAD`，`NTS3D_MULTIBODY`<br>
 3. `PAIR_COUNT`: 接触求解器包含的接触对数 (不同接触对间不进行接触判断)<br>
 4. `BODY_COUNT`: `NTS3D_MULTIBODY`时应用，接触求解器包含的接触单体数 (相同接触单体间不进行接触判断)<br>
-5. [iPair]: 接触对序号，可改为ALL(表示应用于所有接触对)<br>
+5. iPair: 接触对序号，可改为ALL(表示应用于所有接触对)<br>
 6. `CELL`: 接触对包围盒尺寸的放大系数`基础尺寸一般为单元尺寸的0.5-2倍`<br>
 7. `BUFFER`: 搜索空间的扩展值`后续六个数据，每两个是一个方向上下限的扩展值`<br>
 8. `FREQ`: 包围盒每几步更新一次<br>
@@ -91,9 +91,9 @@ contact1, HEIGHT, ALL, 0.4
 
 1. ctName: 指定接触求解器的名称<br>
 2. TARGET/SLAVE: 表面接触对的Target Surface和Slave Surface<br>
-3. [error_factor]: 根据曲面参数定位接触单元时的容许误差因子, 根据此factor乘以曲面的尺寸即为容许误差`以单元集创建曲面时不需要`<br>
-4. [iPair]: 所属的接触对序号，`NTS3D_MULTIBODY`时为iBody<br>
-5. [iMat]: 材料编号, 为该组接触单元赋予材料!<br>
+3. error_factor: 根据曲面参数定位接触单元时的容许误差因子, 根据此factor乘以曲面的尺寸即为容许误差`以单元集创建曲面时不需要`<br>
+4. iPair: 所属的接触对序号，`NTS3D_MULTIBODY`时为iBody<br>
+5. iMat: 材料编号, 为该组接触单元赋予材料!<br>
 
 ## 示例
 
@@ -120,11 +120,12 @@ contact2, SURFACE_PAIR, GEOM_CURVE, 1, 2, TARGET, curve_slave, 1.0e-6
 > ctName, `MU_S`, iBody, 0.0 <br>
 > ctName, `DECAY_C`, iBody, 0.0 <br>
 > \#\# <br>
+
 **参数说明**
 
 1. ctName: 接触求解器名称 <br>
-2. [iPair]: 接触对序号 (不同接触对间不进行接触判断)，可改为ALL(表示应用于所有接触对)<br>
-3. [iBody]: 接触单体序号 (不同接触单体采用不同力学参数)，可改为ALL(表示应用于所有接触单体)<br>
+2. iPair: 接触对序号 (不同接触对间不进行接触判断)，可改为ALL(表示应用于所有接触对)<br>
+3. iBody: 接触单体序号 (不同接触单体采用不同力学参数)，可改为ALL(表示应用于所有接触单体)<br>
 4. `CELL`: 接触对包围盒尺寸的放大系数`基础尺寸一般为单元尺寸的0.5-2倍`<br>
 5. `BUFFER`: 搜索空间的扩展值`后续六个数据，每两个是一个方向上下限的扩展值`<br>
 6. `FREQ`: 包围盒每几步更新一次<br>
@@ -169,8 +170,8 @@ contact_self, DECAY_C, ALL, 0.0
 **参数说明**
 
 1. ctSelfName: 指定自接触求解器的名称<br>
-2. [iMat]: 材料序号，为该组接触单元赋予材料!<br>
-3. [iSect]: 截面序号，为该组接触单元赋予截面`截面以RECT类型{ width-接触面厚度, height-接触搜索深度}`<br>
+2. iMat: 材料序号，为该组接触单元赋予材料!<br>
+3. iSect: 截面序号，为该组接触单元赋予截面`截面以RECT类型{ width-接触面厚度, height-接触搜索深度}`<br>
 
 ## 示例
 
