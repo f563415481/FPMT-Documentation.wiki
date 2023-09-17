@@ -1,14 +1,12 @@
-# 对象集
+# 质点集  `/NODE_SET/`
 
-```c
-/NODE_SET/
-nsetName, `ENUMERATE`, nd1, nd2, nd3, ...  
-nsetName, `GENERATE`, nd1, nd2, inc 
-nsetName, `LOC`, comp, vmin, vmax
-nsetName, `DIST`, x_min, x_max, y_min, y_max, z_min, z_max
-nsetName, `SUB_LOC`, nsetName0, comp, vmin, vmax
-\#\#
-```
+> /NODE_SET/<br>
+> nsetName, `ENUMERATE`, nd1, nd2, nd3, ...  <br>
+> nsetName, `GENERATE`, nd1, nd2, inc <br>
+> nsetName, `LOC`, comp, vmin, vmax<br>
+> nsetName, `DIST`, x_min, x_max, y_min, y_max, z_min, z_max<br>
+> nsetName, `SUB_LOC`, nsetName0, comp, vmin, vmax<br>
+> ##<br>
 
 **参数说明**
 
@@ -25,7 +23,7 @@ nsetName, `SUB_LOC`, nsetName0, comp, vmin, vmax
 
 - /NODE/已定义
 
-**示例**
+## 示例
 
 ```c
 /NODE_SET/
