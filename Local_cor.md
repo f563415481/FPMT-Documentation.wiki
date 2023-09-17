@@ -1,12 +1,12 @@
 # 局部坐标系  `/LOCAL_COR/`
-```c
-/LOCAL_COR/
-lcNo, lcName, `TYPE`, typeName
-lcNo, lcName, `MP`, m_nd
-lcNo, lcName, `XP`\ `YP`\ `ZP`, nd0, nd1
-lcNo, lcName, `XL`\ `YL`\ `ZL`, ex, ey, ez
-##
-```
+主要用于施加基于非全局坐标系的荷载与约束。
+
+>/LOCAL_COR/<br>
+>lcNo, lcName, `TYPE`, typeName<br>
+>lcNo, lcName, `MP`, m_nd<br>
+>lcNo, lcName, `XP`\ `YP`\ `ZP`, nd0, nd1<br>
+>lcNo, lcName, `XL`\ `YL`\ `ZL`, ex, ey, ez<br>
+>\#\#<br>
 
 **参数说明**
 
@@ -18,17 +18,17 @@ lcNo, lcName, `XL`\ `YL`\ `ZL`, ex, ey, ez
 6. `XL`\ `YL`\ `ZL`：先后输入矢量的三个坐标分量
 7. 局部坐标系创建时只需输入2个分量e1,e2，e3通过叉乘计算，并叉乘e3和e1获得修正的e2
 
-**表. `TYPE`对应的局部坐标系种类名**
+**表 7.1 `TYPE`对应的局部坐标系种类名**
 
 | 局部坐标系种类名                       | 备注                                                       |
 | -------------------------------------- | ---------------------------------------------------------- |
 | `FIXED`/ `固定坐标系`                  | 不会更新                                                   |
 | `RECT`/ `直角坐标系`                   | 当采用`XP`\ `YP`\ `ZP`定义时，会根据下一时刻的矢量方向更新 |
-| `BEAM`/ `转角坐标系`                   | 根据下一时刻的主节点的转角增量更新                         |
+| `BEAM`/ `转角坐标系`                   | 根据下一时刻的主质点的转角增量更新                         |
 
-**示例**
+## 示例
 
-```c
+```c++
 /LOCAL_COR/
 1, loc1, TYPE, FIXED
 1, loc1, XL, 1,0,0
