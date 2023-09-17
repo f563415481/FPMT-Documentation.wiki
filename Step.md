@@ -1,4 +1,4 @@
-# 求解步定义  `/STEP/`
+# 求解步设置  `/STEP/`
 > /STEP/<br>
 > step_name, `TYPE`, typeName<br>
 > step_name, `TIME`, dt, t_total<br>
