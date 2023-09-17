@@ -23,7 +23,8 @@
   - [用户参数 `/PARAMETER/`](https://github.com/Psycho115/FPMT-Documentation/wiki/PARAMETER)
   - [局部坐标系 `/LOCAL_COR/`](https://github.com/Psycho115/FPMT-Documentation/wiki/LOCAL_COR)
   - [时程序列 `/SEQUENCE/`](https://github.com/Psycho115/fpm.github.io/wiki/sequence)
-  - [图元 `/CURVE/`](https://github.com/Psycho115/FPMT-Documentation/wiki/CURVE)
+  - [曲线 `/CURVE/`](https://github.com/Psycho115/FPMT-Documentation/wiki/CURVE)
+  - [曲面 `/SURFACE/`](https://github.com/Psycho115/FPMT-Documentation/wiki/SURFACE)
 
 ### 荷载/约束/相互作用
   - [荷载 `/LOAD/`](https://github.com/Psycho115/FPMT-Documentation/wiki/LOAD)
