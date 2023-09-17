@@ -1,12 +1,12 @@
-## 单元属性设置
-```c
-/ELEM_OPT/
-TypeName, OPT0, OPT1... 
-##
-```
+# 单元属性 `\ELEM+OPT\`
+单元属性是指单元计算时的可调整的类别与参数。
+> /ELEM_OPT/
+> `TypeName`, OPT0, OPT1... 
+> \#\#
+
 **参数说明**
 
-1. TypeName : 单元类别
+1. `TypeName` : 单元类别
 2. OPT0: 单元属性设置 Flag, 默认为 0
 
 ### BEAM
@@ -106,11 +106,12 @@ TypeName, OPT0, OPT1...
   OPT4 >= 0: 开启简化模式
   OPT4 < 0: 不开启简化模式
 
-**示例**
+## 示例
 
 ```c
 /ELEM_OPT/
 PLANE3, 1
+
 PLANE4, 1, 0, 0.01, 0.02
     
 // full integration
