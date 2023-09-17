@@ -1,8 +1,8 @@
-## 11 荷载定义
+# 荷载  `\LOAD\`
 
-> /LOAD/
-> loadName, `PROP`, `TYPE`, lcNo, nsetName,DOF, v1, v2, ... 
-> \#\#
+> /LOAD/<br>
+> loadName, `PROP`, `TYPE`, lcNo, nsetName,DOF, v1, v2, ... <br>
+> \#\#<br>
 
 **参数说明**
 
@@ -30,7 +30,7 @@
 - /NODE_SET/ 已定义
 - /LOCAL_COR/ 已定义
 
-**示例**
+## 示例
 
 ```c
 /LOAD/
