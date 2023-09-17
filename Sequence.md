@@ -35,7 +35,7 @@
 > seqName, `TIME`, 2.5<br>
 //`TIME` - 将序列按照其总时间等比例缩放时刻<br>
 
-### 示例
+## 示例
 
 ```c
 /SEQUENCE/
