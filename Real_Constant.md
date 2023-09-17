@@ -16,9 +16,9 @@
 4. subtypeName: 实常数子类别。具体见**表 4.1**
 
 ## 实常数类型参数
-**实常数类别及子类别**
+**表4.1  实常数类别及子类别**
 
-| Element Type | TYPE    | SUBTYPE                                                      |
+| Element Type | Real Constant Type    | SubType                                                      |
 | ------------ | ------- | ------------------------------------------------------------ |
 | CABLE        | `PRES`  | 预应力                                                       |
 | MEMBRANCE    | `PRES`  | 预应力                                                       |
@@ -28,7 +28,7 @@
 | BUSHING      | `SPRG`  | `SPDP`/`弹簧刚度与阻尼系数`                                  |
 | MASS         | `MASS`  | 集中质量和惯性矩                                             |
 | FPS          | `FPS`   | 摩擦摆相关系数                                               |
-| ContactTri   | `CTCT3` | 三角形接触，无参数                                           |
+| CONTACTTRI   | `CTCT3` | 三角形接触，无参数                                           |
 
 ### PRES（索）: 
 
