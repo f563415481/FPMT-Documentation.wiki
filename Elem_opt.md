@@ -1,4 +1,4 @@
-# 单元属性 `\ELEM_OPT\`
+# 单元属性 `/ELEM_OPT/`
 单元属性是指单元计算时除物理信息外的可调参数。
 > /ELEM_OPT/
 > `TypeName`, OPT0, OPT1... 
