@@ -19,20 +19,23 @@
 ### DATA：
 
 > seqName, `DATA`, t0,v0<br>
+
 //`DATA`- 序列数据 { t0-时刻，v0-对应值 }`可不按顺序输入`<br>
 
 ### RAMP：
 
 > seqName, `RAMP`, t0<br>
+> seqName, `RAMP`, t0, seg<br>
+
 //`RAMP`- 斜坡加载数据 { t0-加载结束时刻`小于总时长，总时长为1`}<br>
-> seqName, `RAMP`, t0,seg<br>
-/`RAMP`- 分段斜坡加载数据 { t0-加载结束时刻`小于总时长，总时长为1`，seg-分段数`每段一半时间斜坡一半时间平台` }<br>
+//`RAMP`- 分段斜坡加载数据 { t0-加载结束时刻`小于总时长，总时长为1`，seg-分段数`每段一半时间斜坡一半时间平台` }<br>
 
 ### 通用：
 
 > seqName, `MAXVAL`, 10.0<br>
-//``MAXVAL``- 将序列按照其最大值等比例缩放幅值<br>
 > seqName, `TIME`, 2.5<br>
+
+//`MAXVAL`- 将序列按照其最大值等比例缩放幅值<br>
 //`TIME` - 将序列按照其总时间等比例缩放时刻<br>
 
 ## 示例
