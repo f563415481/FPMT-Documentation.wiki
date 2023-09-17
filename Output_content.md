@@ -1,14 +1,13 @@
-# 输出设置
-```c
-/OUTPUT_CONTENT/
-Content name, ON/OFF
-##
-```
+# 输出设置  `/OUTPUT_CONTENT/`
+> /OUTPUT_CONTENT/<br>
+> Content name, ON/OFF<br>
+> \#\#<br>
+
 **参数说明**
 
 1. Content name: 输出表的名称
 
-**表. 输出表类别及参数**
+**表 14.1 输出表类别及参数**
 
 | Conent name               | Description                 |
 | ------------------------- | --------------------------- |
@@ -30,7 +29,7 @@ Content name, ON/OFF
 | CONS_DAMPING_GLOBAL       | 约束阻尼反力@全局坐标系     |
 | CONTACT                   | 接触对&接触力               |
 
-**示例**
+## 示例
 
 ```c
 /OUTPUT_CONTENT/
