@@ -1,17 +1,16 @@
-求解步定义
-```C
-/STEP/<br/>
-step_name, TYPE, [typeName]
-step_name, TIME, [dt], [t_total]
-step_name, DAMPING, [ON]/[OFF], [α], [β]
-step_name, OUTPUT, [count], [step1], [step2]
-step_name, CONSTRAINT, [cons0], [YES]/[NO], [cons1], [YES]/[NO], [cons2], [YES]/[NO]...
-step_name, LOAD, [load0], [YES/NO], [load1], [YES]/[NO], [load2], [YES]/[NO]...
-step_name, CONTACT, [ctName]
-step_name, INHERIT, [YES]/[NO]
- ##
-```
-**表 .求解步类别及参数**
+# 求解步定义  `/STEP/`
+> /STEP/<br>
+> step_name, `TYPE`, typeName<br>
+> step_name, `TIME`, dt, t_total<br>
+> step_name, `DAMPING`, ON/OFF, α, β<br>
+> step_name, `OUTPUT`, count, step1, step2<br>
+> step_name, `CONSTRAINT`, cons0, YES/NO, cons1, YES/NO, cons2, YES/NO...<br>
+> step_name, `LOAD`, load0, YES/NO, load1, YES/NO, load2, YES/NO...<br>
+> step_name, `CONTACT`, ctName<br>
+> step_name, `INHERIT`, YES/NO<br>
+> \#\#<br>
+
+**表 16.1 求解步类别及参数**
 
 | Type          | Description | TIME | DAMPING | OUTPUT |         CONSTRAINT          |    LOAD     | CONTACT | INHERIT |
 | ------------- | ----------- | :--: | :-----: | :----: | :-------------------------: | :---------: | :-----: | :-----: |
@@ -30,7 +29,7 @@ step_name, INHERIT, [YES]/[NO]
 6. `CONTACT`: 求解步接触设置 { ctName-添加的接触组名称}
 7. `INHERIT`: 求解步继承设置 {当前求解器位移是否继承至后续求解步`默认YES`}
 
-示例
+## 示例
 
 ```C
 /STEP/
