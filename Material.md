@@ -115,7 +115,7 @@ mNo, mName, `C01`, C01[4]<br />
 mNo, mName, `C10`, C10[4]<br />
 mNo, mName, `D1`, D1[4]<br />
 mNo, mName, `VAN`, μ, λm, α, β<br />
-mNo, mName, `PARAM`, S, A, m, c, e <br />
+mNo, mName, `PARAM`, S, A, m, c <br />
 
 //`SUB`-子类别<br /> 
 //{ Neo-Hookean, Mooney-Rivlin, Arruda-Boyce, Ogden, 多项式, 简化多项式, Van der Waals, Yeoh, Marlow`序号从1开始`}<br />
@@ -125,7 +125,7 @@ mNo, mName, `PARAM`, S, A, m, c, e <br />
 //`D1`[4] = { D1, D2, D3, C11};<br />
 //`VAN`-Van der Waals模型相关参数<br />
 //`PARAM`-(可选)滞回相关参数<br />
-//{ S-组分B/组分A应力比, A-蠕变系数, m-正指数(>0), C-蠕变应变指数[-1,0], e-零值时的修正系数(1e-X) }<br />
+//{ S-组分B/组分A应力比, A-蠕变系数, m-正指数(>0), C-蠕变应变指数[-1,0] }<br />
 
 ### MISO：
 
