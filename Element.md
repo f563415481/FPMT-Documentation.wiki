@@ -44,12 +44,12 @@
 | `DKGQ`/`DKQ+G12壳` | 4 | × | THICK                                        | LE/BILH/HE                          |
 | `MITC3`/`张量元素混合插值三角形壳` | 3 | × | THICK                                        | LE/BILH/HE                          |
 | `MITC4`/`张量元素混合插值四边形壳` | 4 | × | THICK                                        | LE/BILH/HE                          |
-| `LYMITC4`/`张量元素混合插值分层四边形壳` | 4 | × | COLAYER                                      | ×/LEADC                       |
+| `LYMITC4`/`张量元素混合插值分层四边形壳` | 4 | × | COLAYER                                      | ×                       |
 | `PLANE3`/`三角形平面` | 3 | × | ×                                         | LE/BILH/HE                       |
 | `PLANE4`/`四边形平面` | 4 | × | ×                                         | LE/BILH/HE                       |
 | `SOLID`/`四面体实体` | 4 | × | ×                                         | LE/BILH/DP/HE/VE                   |
 | `BRICK`/`六面体实体` | 8 | × | ×                                         | LE/BILH/DP/HE/CDP/VE             |
-| `LYHEX`/`分层六面体实体` | 8 | 分层方向（1,2,3） | COLAYER                                      | ×                   |
+| `LYHEX`/`分层六面体实体` | 8 | 分层方向（1,2,3） | COLAYER                                      | ×/LEADC                 |
 | `CONTACT3`/`三角形接触面` | 3 | `CTCT3` | RECT| LE                                         |
 | `CONTACT4`/`四边形接触面` | 4 | `CTCT3` | RECT| LE                                        |
 
