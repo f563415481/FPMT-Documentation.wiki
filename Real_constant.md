@@ -36,17 +36,17 @@
 > rNo, rName, `FORCE`, m_fn<br>
 > rNo, rName, `LENGTH`, m_L0<br>
 
-//`STRESS`- 预应力<br>
-//`FORCE`- 预轴力<br>
-//`LENGTH`- 原长 <br>
+1. `STRESS`- 预应力<br>
+2. `FORCE`- 预轴力<br>
+3. `LENGTH`- 原长 <br>
 
 ### PRES（膜）: 
 
 > rNo, rName, `STRESS`, m_sigx, m_sigy<br>
 > rNo, rName, `AXIS`, e1x,e1y,e1z,e2x,e2y,e2z<br>
 
-//`STRESS`- 预应力{m_sigx, m_sigy主应力}<br>
-//`AXIS`- 主应力方向<br>
+1. `STRESS`- 预应力{m_sigx, m_sigy主应力}<br>
+2. `AXIS`- 主应力方向<br>
 
 ### SPRG（线弹簧）: 
 
@@ -56,11 +56,11 @@
 > rNo, rName, `MASS`, m_Mass<br>
 > rNo, rName, `COR`, lcNo<br>
 
-//`K`- 刚度系数<br>
-//`C`- 阻尼系数<br>
-//`ALPHA`- 粘性系数<br>
-//`MASS`- 单元质量<br>
-//`COR`- 局部坐标系<br>
+1. `K`- 刚度系数<br>
+2. `C`- 阻尼系数<br>
+3. `ALPHA`- 粘性系数<br>
+4. `MASS`- 单元质量<br>
+5. `COR`- 局部坐标系<br>
 
 ### SPRG（转角弹簧）: 
 
@@ -71,12 +71,12 @@
 > rNo, rName, `MASS`, m_Mass<br>
 > rNo, rName, `COR`, lcNo<br>
 
-//`SUB`- 确定转角弹簧模型<br>
-//`K`- 转角刚度系数<br>
-//`C`- 转角阻尼系数<br>
-//`ALPHA`- 转角粘性系数<br>
-//`MASS`- 单元质量<br>
-//`COR`- 局部坐标系
+1. `SUB`- 确定转角弹簧模型<br>
+2. `K`- 转角刚度系数<br>
+3. `C`- 转角阻尼系数<br>
+4. `ALPHA`- 转角粘性系数<br>
+5. `MASS`- 单元质量<br>
+6. `COR`- 局部坐标系
 
 ### MASS:
 
@@ -84,9 +84,9 @@
 > rNo, rName, `IM`, imxx, imyy, imzz, imxy, imyz, imxz<br>
 > rNo, rName, `COR`, lcNo<br>
 
-//`MASS`- 附加的集中质量<br>
-//`IM`- 附加的集中转动惯量<br>
-//`COR`- 局部坐标系<br>
+1. `MASS`- 附加的集中质量<br>
+2. `IM`- 附加的集中转动惯量<br>
+3. `COR`- 局部坐标系<br>
 
 ### FPS: 
 
@@ -97,12 +97,12 @@
 > rNo, rName, `MASS`, m_Mass<br>
 > rNo, rName, `COR`, lcNo<br>
 
-//`K`- 刚度系数 { kh初始水平刚度，kv竖向刚度`默认为0定义为无穷大`}<br>
-//`NU`-摩擦力系数 { ud动摩擦系数，us静摩擦系数， v指数随速度变化率 }<br>
-//`R`-曲率半径 { R1上滑块曲率半径， R2下滑块曲率半径，H轴承高度 }<br>
-//`L`-活动宽度 { L1上滑块活动宽度， R2下滑块活动宽度，LT轴承上缘宽度，LB轴承下缘宽度 }<br>
-//`MASS`- 单元质量<br>
-//`COR`- 局部坐标系<br>
+1. `K`- 刚度系数 { kh初始水平刚度，kv竖向刚度`默认为0定义为无穷大`}<br>
+2. `NU`-摩擦力系数 { ud动摩擦系数，us静摩擦系数， v指数随速度变化率 }<br>
+3. `R`-曲率半径 { R1上滑块曲率半径， R2下滑块曲率半径，H轴承高度 }<br>
+4. `L`-活动宽度 { L1上滑块活动宽度， R2下滑块活动宽度，LT轴承上缘宽度，LB轴承下缘宽度 }<br>
+5. `MASS`- 单元质量<br>
+6. `COR`- 局部坐标系<br>
 
 ## 示例
 
