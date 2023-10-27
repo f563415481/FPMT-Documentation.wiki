@@ -76,9 +76,9 @@ sNo, sName, `ANGLE`, eularAngle<br>
 
 ### COLAYER: `SHAPE`→`COMP`、`DOF`和`BEAR`
 
-> sNo, sName, `COMP`,  matNo, sectNo
-> sNo, sName, `DOF`, m_dof
-> sNo, sName, `BEAR`, d1, d2, ts, cv, cs
+> sNo, sName, `COMP`,  matNo, sectNo<br>
+> sNo, sName, `DOF`, m_dof<br>
+> sNo, sName, `BEAR`, d1, d2, ts, cv, cs<br>
 
 1. `COMP`-截面子层 {matNo-子层材料序号， sectNo-子层截面序号`只允许LAYER`}<br>
 2. `DOF`-类别设置`默认m_dof=3`<br>
