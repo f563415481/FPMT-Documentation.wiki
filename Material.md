@@ -116,8 +116,7 @@ mNo, mName, `D1`, D1[4]<br />
 mNo, mName, `VAN`, μ, λm, α, β<br />
 mNo, mName, `PARAM`, S, A, m, c <br />
 
-1. `SUB`-子类别<br /> 
-2. { Neo-Hookean, Mooney-Rivlin, Arruda-Boyce, Ogden, 多项式, 简化多项式, Van der Waals, Yeoh, Marlow`序号从1开始`}<br />
+1. `SUB`-子类别 { Neo-Hookean, Mooney-Rivlin, Arruda-Boyce, Ogden, 多项式, 简化多项式, Van der Waals, Yeoh, Marlow`序号从1开始`}<br />
 3. `NUM`-超弹性材料的组件数量 `n<=4`<br />
 4. `C01`[4] = {C01, C02, C03, C12};<br />
 5. `C10`[4] = { C10, C20, C30, C21};<br />
