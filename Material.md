@@ -36,6 +36,7 @@
 | [`SHCM02`/ `钢材滞回本构`](#SHCM02)               | `SIG`/ `MONO`/ `SKELET`                    | 1D                                      |
 | [`SHCM03`/ `钢材滞回本构(局部屈曲)`](#SHCM03)  | `BUCK`/ `SIG`/ `MONO`/ `SKELET`/ `FATIGUE` | 1D                                      |
 | [`VE`/ `粘弹性本构`](#VE)                     | `K1`/ `G1`                                 | 1D/ 2D/ 3D                              |
+| [`LEADC`/ `铅芯滞回本构`](#LEADC)             | `TP`/ `B`/ `C`                             | 1D                                      |
 
 ### 通用：
 > mNo, mName,  `DENS`, 7850<br />
@@ -65,6 +66,7 @@ mNo, mName, `COMH`, sigCr, Hiso, Hkin <br />
 2. `ISOH`- 等向强化 { sigCr-初始屈服应力`Pa`，Hiso-等向强化模量`Pa`}<br />
 3. `KINH`- 随动强化 { sigCr-初始屈服应力`Pa`，Hkin-等向强化模量`Pa`}<br />
 4. `CONH`- 混合强化 { sigCr-初始屈服应力`Pa`，Hiso-等向强化模量`Pa`，Hkin-等向强化模量`Pa`}<br />
+
 ### CONC2：
 
 > mNo, mName, `COMP`,  fc0, epsc0, fcu, epscu, lamda<br />
@@ -114,7 +116,7 @@ mNo, mName, `C01`, C01[4]<br />
 mNo, mName, `C10`, C10[4]<br />
 mNo, mName, `D1`, D1[4]<br />
 mNo, mName, `VAN`, μ, λm, α, β<br />
-mNo, mName, `PARAM`, S, A, m, c <br />
+mNo, mName, `PARAM`, S, A, m, C, e <br />
 
 1. `SUB`-子类别 { Neo-Hookean, Mooney-Rivlin, Arruda-Boyce, Ogden, 多项式, 简化多项式, Van der Waals, Yeoh, Marlow`序号从1开始`}<br />
 3. `NUM`-超弹性材料的组件数量 `n<=4`<br />
@@ -122,7 +124,7 @@ mNo, mName, `PARAM`, S, A, m, c <br />
 5. `C10`[4] = { C10, C20, C30, C21};<br />
 6. `D1`[4] = { D1, D2, D3, C11};<br />
 7. `VAN`-Van der Waals模型相关参数<br />
-8. `PARAM`-(可选)滞回相关参数 { S-组分B/组分A应力比, A-蠕变系数, m-正指数(>0), C-蠕变应变指数[-1,0] }<br />
+8. `PARAM`-(可选)滞回相关参数 { S-组分B/组分A应力比, A-蠕变系数, m-正指数(>0), C-蠕变应变指数[-1,0], e-初始偏移值(>0) }<br />
 
 ### MISO：
 
@@ -171,6 +173,18 @@ mNo, mName, `G1`, g, alpha<br />
 
 1. `K1`-粘性体积模量参数 { k-短期体积模量增量, beta-体积变形粘性系数 }<br />
 2. `G1`-粘性剪切模量参数 { g-短期剪切模量增量, alpha-剪切变形粘性系数 }<br />
+
+### LEADC：
+
+> mNo, mName, `SIG`, yl<br /> 
+mNo, mName, `TP`, cl, E2, as, ks<br />
+mNo, mName, `B`, b1, b2, b3, b4<br />
+mNo, mName, `C`, c1, c2, c3, c4, c5, c6<br />
+
+1. `SIG`-铅芯屈服力 `默认11.6MPa`<br />
+2. `TP`-铅芯热力学相关参数 { cl-铅的比热容`默认130`, E2-铅温度系数`默认0.0069`, as-夹层钢热扩散率`默认1.4e-5`, ks-夹层钢导热系数`默认50` }<br />
+3. `B`-铅芯滞回相关参数 {b1、b2、b3-一次、二次、三次系数，b4-控制方向转变时的过渡锐度}<br />
+4. `C`-铅芯损伤与初始强化相关参数 {c1-橡胶scargging损伤系数, c2-铅芯损伤系数, c3、c4-橡胶Mullins影响系数, c5-铅芯初始强化缩放系数, c6-铅芯初始强化衰减系数}<br />
 
 ## 示例
 
