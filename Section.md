@@ -71,16 +71,18 @@ sNo, sName, `ANGLE`, eularAngle<br>
 > sNo, sName, `SHAPE`, width<br>
 > sNo, sName, `SHAPE`, ratio, height<br>
 
-//设置eularAngle后为钢筋网截面，eularAngle为钢筋与等参坐标轴1的夹角，此时`SHAPE`的写法改为：<br>
-//ratio-截面配筋率，height-距离组合层截面的高度`height>0`<br>
+1. 设置eularAngle后为钢筋网截面，eularAngle为钢筋与等参坐标轴1的夹角，此时`SHAPE`的写法改为：<br>
+2. ratio-截面配筋率，height-距离组合层截面的高度`height>0`<br>
 
-### COLAYER: `SHAPE`→`COMP`和`DOF`
+### COLAYER: `SHAPE`→`COMP`、`DOF`和`BEAR`
 
 > sNo, sName, `COMP`,  matNo, sectNo
 > sNo, sName, `DOF`, m_dof
+> sNo, sName, `BEAR`, d1, d2, ts, cv, cs
 
-//`COMP`-截面子层 {matNo-子层材料序号， sectNo-子层截面序号`只允许LAYER`}<br>
-//`DOF`-类别设置`默认m_dof=3`<br>
+1. `COMP`-截面子层 {matNo-子层材料序号， sectNo-子层截面序号`只允许LAYER`}<br>
+2. `DOF`-类别设置`默认m_dof=3`<br>
+3. `BEAR`-铅芯橡胶支座尺寸参数`可选` {d1-支座外径, d2-支座内径,  ts-钢层总厚度, cv-轴压刚度调整系数, cs-剪切刚度调整系数}<br>
 
 ## 示例
 
