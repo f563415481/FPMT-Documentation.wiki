@@ -44,7 +44,7 @@
 | `DKGQ`/`DKQ+G12壳` | 4 | × | THICK                                        | LE/BILH/HE                          |
 | `MITC3`/`张量元素混合插值三角形壳` | 3 | × | THICK                                        | LE/BILH/HE                          |
 | `MITC4`/`张量元素混合插值四边形壳` | 4 | × | THICK                                        | LE/BILH/HE                          |
-| `LYMITC4`/`张量元素混合插值分层四边形壳` | 4 | × | COLAYER                                      | ×                        |
+| `LYMITC4`/`张量元素混合插值分层四边形壳` | 4 | × | COLAYER                                      | ×/LEADC                       |
 | `PLANE3`/`三角形平面` | 3 | × | ×                                         | LE/BILH/HE                       |
 | `PLANE4`/`四边形平面` | 4 | × | ×                                         | LE/BILH/HE                       |
 | `SOLID`/`四面体实体` | 4 | × | ×                                         | LE/BILH/DP/HE/VE                   |
