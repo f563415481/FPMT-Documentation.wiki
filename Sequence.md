@@ -11,7 +11,7 @@
 **参数说明**
 
 1. seqName : 序列名称 
-2. `{ParamName}`: 关键词，包含`DATA`,`MAXVAL`,`TIME`,`RAMP`,`SMOOTH`, `SIN`, `SEIS`
+2. `{ParamName}`: 关键词，包含`DATA`, `MAXVAL`, `TIME`, `RAMP`, `SMOOTH`, `TSHIFT`, `SIN`, `SEIS`
 3. param：参数值。具体见注释
 
 ## 关键词说明
@@ -34,7 +34,7 @@
 
 > seqName, `SIN`, T, phase, samp, cirCount<br>
 
-`SIN`- 生成正弦数据 { T-单个周期, phase-相位差, samp-单个周期采样点数`默认100`, cirCount-循环次数}<br>
+`SIN`- 生成正弦数据 { T-单个周期, phase-相位差/π, samp-单个周期采样点数`默认100`, cirCount-循环次数}<br>
 
 ### SEIS：
 
@@ -48,10 +48,12 @@
 > seqName, `MAXVAL`, 10.0<br>
 > seqName, `TIME`, 2.5<br>
 > seqName, `SMOOTH`, val<br>
+> seqName, `TSHIFT`, dt<br>
 
 1. `MAXVAL`- 将序列按照其最大值等比例缩放幅值<br>
 2. `TIME` - 将序列按照其总时间等比例缩放时刻<br>
 3. `SMOOTH` - 位移数据转速度数据时，数据点间的平滑系数`[0,0.5]` `默认0.05`<br>
+4. `TSHIFT` - 序列时间偏移值<br>
 
 ## 示例
 
