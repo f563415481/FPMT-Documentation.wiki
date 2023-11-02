@@ -21,13 +21,13 @@
 | Element Type | Real Constant Type    | SubType                                                      |
 | ------------ | ------- | ------------------------------------------------------------ |
 | CABLE        | [`PRES`](#PRES-索)  | 预应力                                                       |
-| MEMBRANCE    | [`PRES`](#PRES)  | 预应力                                                       |
-| COMBIN       | [`SPRG`](#SPRG)  | `SPDP`/`弹簧刚度与阻尼系数`                                  |
-| UNCOMBIN     | [`SPRG`](#SPRG)  | `SPDP`/`弹簧刚度与阻尼系数`                                  |
-| ROCOMBIN     | [`SPRG`]](#SPRG（转角弹簧）) | `SPDP`/`弹簧刚度与阻尼系数`, `EULER`/`欧拉弹簧`, `CARDEN`/`万向节弹簧`, `TORSION`/`屈扭弹簧` |
-| BUSHING      | [`SPRG`](#SPRG)   | `SPDP`/`弹簧刚度与阻尼系数`                                  |
-| MASS         | [`MASS`](#MASS)   | 集中质量和惯性矩                                             |
-| FPS          | [`FPS`](#FPS)    | 摩擦摆相关系数                                               |
+| MEMBRANCE    | [`PRES`](#PRES-膜)  | 预应力                                                       |
+| COMBIN       | [`SPRG`](#SPRG-线弹簧)  | `SPDP`/`弹簧刚度与阻尼系数`                                  |
+| UNCOMBIN     | [`SPRG`](#SPRG-线弹簧)  | `SPDP`/`弹簧刚度与阻尼系数`                                  |
+| ROCOMBIN     | [`SPRG`]](#SPRG-转角弹簧) | `SPDP`/`弹簧刚度与阻尼系数`, `EULER`/`欧拉弹簧`, `CARDEN`/`万向节弹簧`, `TORSION`/`屈扭弹簧` |
+| BUSHING      | [`SPRG`](#SPRG-线弹簧)   | `SPDP`/`弹簧刚度与阻尼系数`                                  |
+| MASS         | [`MASS`](#MASS-集中质量)   | 集中质量和惯性矩                                             |
+| FPS          | [`FPS`](#FPS-摩擦摆)    | 摩擦摆相关系数                                               |
 
 ### PRES-索: 
 
@@ -39,7 +39,7 @@
 2. `FORCE`- 预轴力<br>
 3. `LENGTH`- 原长 <br>
 
-### PRES（膜）: 
+### PRES-膜: 
 
 > rNo, rName, `STRESS`, m_sigx, m_sigy<br>
 > rNo, rName, `AXIS`, e1x,e1y,e1z,e2x,e2y,e2z<br>
@@ -47,7 +47,7 @@
 1. `STRESS`- 预应力{m_sigx, m_sigy主应力}<br>
 2. `AXIS`- 主应力方向<br>
 
-### SPRG（线弹簧）: 
+### SPRG-线弹簧: 
 
 > rNo, rName, `K`, kx, ky, kz<br>
 > rNo, rName, `C`, cx, cy, cz<br>
@@ -61,7 +61,7 @@
 4. `MASS`- 单元质量<br>
 5. `COR`- 局部坐标系<br>
 
-### SPRG（转角弹簧）: 
+### SPRG-转角弹簧: 
 
 > rNo, rName, `SUB`,  `SPDP`/`EULER`/`CARDEN`/`TORSION`<br>
 > rNo, rName, `K`, kx, ky, kz<br>
@@ -77,7 +77,7 @@
 5. `MASS`- 单元质量<br>
 6. `COR`- 局部坐标系
 
-### MASS:
+### MASS-集中质量:
 
 > rNo, rName, `MASS`, mass_x, mass_y, mass_z<br>
 > rNo, rName, `IM`, imxx, imyy, imzz, imxy, imyz, imxz<br>
@@ -87,7 +87,7 @@
 2. `IM`- 附加的集中转动惯量<br>
 3. `COR`- 局部坐标系<br>
 
-### FPS: 
+### FPS-摩擦摆: 
 
 > rNo, rName, `K`, kh, kv<br>
 > rNo, rName, `NU`, ud, us, v<br>
