@@ -24,7 +24,7 @@
 | MEMBRANCE    | [`PRES`](#PRES-膜)  | 预应力                                                       |
 | COMBIN       | [`SPRG`](#SPRG-线弹簧)  | `SPDP`/`弹簧刚度与阻尼系数`                                  |
 | UNCOMBIN     | [`SPRG`](#SPRG-线弹簧)  | `SPDP`/`弹簧刚度与阻尼系数`                                  |
-| ROCOMBIN     | [`SPRG`]](#SPRG-转角弹簧) | `SPDP`/`弹簧刚度与阻尼系数`, `EULER`/`欧拉弹簧`, `CARDEN`/`万向节弹簧`, `TORSION`/`屈扭弹簧` |
+| ROCOMBIN     | [`SPRG`](#SPRG-转角弹簧) | `SPDP`/`弹簧刚度与阻尼系数`, `EULER`/`欧拉弹簧`, `CARDEN`/`万向节弹簧`, `TORSION`/`屈扭弹簧` |
 | BUSHING      | [`SPRG`](#SPRG-线弹簧)   | `SPDP`/`弹簧刚度与阻尼系数`                                  |
 | MASS         | [`MASS`](#MASS-集中质量)   | 集中质量和惯性矩                                             |
 | FPS          | [`FPS`](#FPS-摩擦摆)    | 摩擦摆相关系数                                               |
