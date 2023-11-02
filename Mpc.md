@@ -27,11 +27,11 @@
 **表10.2 多点耦合类别及通用参数**
 |           Type            |  MN  |  SN  | 平动DOF | 转动DOF | COR  |
 | :-----------------------: | :--: | :--: | :-----: | :-----: | :--: |
-|     [`PIN`\ `平动耦合`]     | Yes  | Yes  |   Yes   |   No    | Yes  |
-|    [`ALIGN`\ `转角耦合`]    | Yes  | Yes  |   No    |   No    | Yes  |
-|   [`TIE`\ `平动转角耦合`]   | Yes  | Yes  |   Yes   |   No    | Yes  |
+|     `PIN`\ `平动耦合`     | Yes  | Yes  |   Yes   |   No    | Yes  |
+|    `ALIGN`\ `转角耦合`    | Yes  | Yes  |   No    |   No    | Yes  |
+|   `TIE`\ `平动转角耦合`   | Yes  | Yes  |   Yes   |   No    | Yes  |
 | [`DISTR`\ `分布协调式耦合`](#DISTR) | Yes  | Yes  |   No    |   No    | Yes  |
-|   [`KNMC`\ `动力学耦合`]    | Yes  | Yes  |   No    |   Yes   | Yes  |
+|   `KNMC`\ `动力学耦合`    | Yes  | Yes  |   No    |   Yes   | Yes  |
 |   [`SLSO`\ `壳-实体耦合`](#SLSO)   | Yes  | Yes  |   No    |   No    | Yes  |
 |    [`RIGID`\ `刚体约束`](#RIGID)    | Yes  | Yes  |   No    |   No    |  No  |
 |   [`ATOR`\ `长度执行器`](#ATOR)    | Yes  | Yes  |   No    |   No    |  No  |
