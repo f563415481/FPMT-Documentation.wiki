@@ -27,19 +27,20 @@
 **表10.2 多点耦合类别及通用参数**
 |           Type            |  MN  |  SN  | 平动DOF | 转动DOF | COR  |
 | :-----------------------: | :--: | :--: | :-----: | :-----: | :--: |
-|     `PIN`\ `平动耦合`     | Yes  | Yes  |   Yes   |   No    | Yes  |
-|    `ALIGN`\ `转角耦合`    | Yes  | Yes  |   No    |   No    | Yes  |
-|   `TIE`\ `平动转角耦合`   | Yes  | Yes  |   Yes   |   No    | Yes  |
-| `DISTR`\ `分布协调式耦合` | Yes  | Yes  |   No    |   No    | Yes  |
-|   `KNMC`\ `动力学耦合`    | Yes  | Yes  |   No    |   Yes   | Yes  |
-|   `SLSO`\ `壳-实体耦合`   | Yes  | Yes  |   No    |   No    | Yes  |
-|    `RIGID`\ `刚体约束`    | Yes  | Yes  |   No    |   No    |  No  |
-|   `ATOR`\ `长度执行器`    | Yes  | Yes  |   No    |   No    |  No  |
-|   `SPAL`\ `转角执行器`    | Yes  | Yes  |   Yes   |   Yes   | Yes  |
-|    `SLID`\ `滑移约束`     | Yes  |  No  |   No    |   No    |  No  |
-|     `EMD`\ `嵌入约束`     |  No  |  No  |   No    |   No    |  No  |
+|     [`PIN`\ `平动耦合`]     | Yes  | Yes  |   Yes   |   No    | Yes  |
+|    [`ALIGN`\ `转角耦合`]    | Yes  | Yes  |   No    |   No    | Yes  |
+|   [`TIE`\ `平动转角耦合`]   | Yes  | Yes  |   Yes   |   No    | Yes  |
+| [`DISTR`\ `分布协调式耦合`](#DISTR) | Yes  | Yes  |   No    |   No    | Yes  |
+|   [`KNMC`\ `动力学耦合`]    | Yes  | Yes  |   No    |   Yes   | Yes  |
+|   [`SLSO`\ `壳-实体耦合`](#SLSO)   | Yes  | Yes  |   No    |   No    | Yes  |
+|    [`RIGID`\ `刚体约束`](#RIGID)    | Yes  | Yes  |   No    |   No    |  No  |
+|   [`ATOR`\ `长度执行器`](#ATOR)    | Yes  | Yes  |   No    |   No    |  No  |
+|   [`SPAL`\ `转角执行器`](#SPAL)    | Yes  | Yes  |   Yes   |   Yes   | Yes  |
+|    [`SLID`\ `滑移约束`](#SLID)     | Yes  |  No  |   No    |   No    |  No  |
+|     [`EMD`\ `嵌入约束`](#EMD)     |  No  |  No  |   No    |   No    |  No  |
 
-### DISTR：(可选)
+### DISTR：
+(可选)
 > mpcNo, `ELEM`, esetName<br>
 > mpcNo, `FAR`, v0,v1,v2,v3,v4,v5,v6<br>
 > mpcNo, `SUB`,  1or2<br>
