@@ -11,7 +11,7 @@
 **参数说明**
 
 1. seqName : 序列名称 
-2. `{ParamName}`: 关键词，包含`DATA`, `MAXVAL`, `TIME`, `RAMP`, `SMOOTH`, `TSHIFT`, `SIN`, `SEIS`
+2. `{ParamName}`: 关键词，包含[`DATA`](#DATA), [`MAXVAL`](#通用), [`TIME`](#通用), [`RAMP`](#RAMP), [`SMOOTH`](#通用), [`TSHIFT`](#通用), [`SIN`](#SIN), [`SEIS`](#SEIS)
 3. param：参数值。具体见注释
 
 ## 关键词说明
