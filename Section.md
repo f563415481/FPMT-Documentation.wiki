@@ -26,15 +26,15 @@ sNo, sName, `ANGLE`, eularAngle<br>
 | 截面种类名                   | 维度  |
 | ---------------------------- | ----- |
 | [`TUBE`/`圆管截面`](#TUBE)            | 1D    |
-| `ROUND`/`圆形截面`           | 1D    |
-| `RECT`/`矩形截面`            | 1D    |
-| `FIBER`/`纤维截面`           | 1D    |
-| `BOX`/`箱型截面`             | 1D    |
-| `CUSTOM`/`自定义截面`        | 1D    |
-| `THICK`/`厚度截面`           | 2D    |
+| [`ROUND`/`圆形截面`](#ROUND)           | 1D    |
+| [`RECT`/`矩形截面`](#RECT)            | 1D    |
+| [`FIBER`/`纤维截面`](#FIBER)           | 1D    |
+| [`BOX`/`箱型截面`](#BOX)             | 1D    |
+| [`CUSTOM`/`自定义截面`](#CUSTOM)        | 1D    |
+| [`THICK`/`厚度截面`](#THICK)           | 2D    |
 | `SOLID`/`实体截面`（未启用） | 3D    |
-| `LAYER`/`层截面`             | 2D    |
-| `COLAYER`/`组合层截面`       | 2D/3D |
+| [`LAYER`/`层截面`](#LAYER)              | 2D/3D |
+| [`COLAYER`/`组合层截面`](#COLAYER)      | 2D/3D |
 
 不同截面类型的几何参数通过 `SHAPE` 等关键词进行设置。
 
