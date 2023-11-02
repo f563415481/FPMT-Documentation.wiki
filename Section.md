@@ -50,8 +50,8 @@ sNo, sName, `ANGLE`, eularAngle<br>
 
 > sNo, sName, `SHAPE`, width, height
 
-### FIBER: `SHAPE`→`ADDFIBER`
-
+### FIBER:
+`SHAPE`→`ADDFIBER`
 > sNo, sName, `ADDFIBER`, fiber.yPos, fiber.zPos, area
 
 ### BOX:
@@ -66,15 +66,16 @@ sNo, sName, `ANGLE`, eularAngle<br>
 
 > sNo, sName, `SHAPE`, thickness
 
-### LAYER：仅应用于`COLAYER`的子层设置
+### LAYER:
 
 > sNo, sName, `SHAPE`, width<br>
 > sNo, sName, `SHAPE`, ratio, height<br>
 
-1. 设置eularAngle后为钢筋网截面，eularAngle为钢筋与等参坐标轴1的夹角，此时`SHAPE`的写法改为：<br>
-2. ratio-截面配筋率，height-距离组合层截面的高度`height>0`<br>
+1. 仅应用于`COLAYER`的子层设置<br>
+2. 设置eularAngle后为钢筋网截面，eularAngle为钢筋与等参坐标轴1的夹角，此时`SHAPE`的写法改为：ratio-截面配筋率，height-距离组合层截面的高度`height>0`<br>
 
-### COLAYER: `SHAPE`→`COMP`、`DOF`和`BEAR`
+### COLAYER:
+ `SHAPE`→`COMP`、`DOF`和`BEAR`
 
 > sNo, sName, `COMP`,  matNo, sectNo<br>
 > sNo, sName, `DOF`, m_dof<br>
