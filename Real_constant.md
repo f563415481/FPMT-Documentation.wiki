@@ -20,15 +20,14 @@
 
 | Element Type | Real Constant Type    | SubType                                                      |
 | ------------ | ------- | ------------------------------------------------------------ |
-| CABLE        | `PRES`  | 预应力                                                       |
-| MEMBRANCE    | `PRES`  | 预应力                                                       |
-| COMBIN       | `SPRG`  | `SPDP`/`弹簧刚度与阻尼系数`                                  |
-| UNCOMBIN     | `SPRG`  | `SPDP`/`弹簧刚度与阻尼系数`                                  |
-| ROCOMBIN     | `SPRG`  | `SPDP`/`弹簧刚度与阻尼系数`, `EULER`/`欧拉弹簧`, `CARDEN`/`万向节弹簧`, `TORSION`/`屈扭弹簧` |
-| BUSHING      | `SPRG`  | `SPDP`/`弹簧刚度与阻尼系数`                                  |
-| MASS         | `MASS`  | 集中质量和惯性矩                                             |
-| FPS          | `FPS`   | 摩擦摆相关系数                                               |
-| CONTACTTRI   | `CTCT3` | 三角形接触，无参数                                           |
+| CABLE        | [`PRES`](#PRES)  | 预应力                                                       |
+| MEMBRANCE    | [`PRES`](#PRES)  | 预应力                                                       |
+| COMBIN       | [`SPRG`](#SPRG)  | `SPDP`/`弹簧刚度与阻尼系数`                                  |
+| UNCOMBIN     | [`SPRG`](#SPRG)  | `SPDP`/`弹簧刚度与阻尼系数`                                  |
+| ROCOMBIN     | [`SPRG`]](#SPRG（转角弹簧）) | `SPDP`/`弹簧刚度与阻尼系数`, `EULER`/`欧拉弹簧`, `CARDEN`/`万向节弹簧`, `TORSION`/`屈扭弹簧` |
+| BUSHING      | [`SPRG`](#SPRG)   | `SPDP`/`弹簧刚度与阻尼系数`                                  |
+| MASS         | [`MASS`](#MASS)   | 集中质量和惯性矩                                             |
+| FPS          | [`FPS`](#FPS)    | 摩擦摆相关系数                                               |
 
 ### PRES（索）: 
 
