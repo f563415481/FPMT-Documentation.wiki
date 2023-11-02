@@ -20,7 +20,7 @@
 
 | Element Type | Real Constant Type    | SubType                                                      |
 | ------------ | ------- | ------------------------------------------------------------ |
-| CABLE        | [`PRES`](#PRES(索))  | 预应力                                                       |
+| CABLE        | [`PRES`](#PRES-索)  | 预应力                                                       |
 | MEMBRANCE    | [`PRES`](#PRES)  | 预应力                                                       |
 | COMBIN       | [`SPRG`](#SPRG)  | `SPDP`/`弹簧刚度与阻尼系数`                                  |
 | UNCOMBIN     | [`SPRG`](#SPRG)  | `SPDP`/`弹簧刚度与阻尼系数`                                  |
@@ -29,7 +29,7 @@
 | MASS         | [`MASS`](#MASS)   | 集中质量和惯性矩                                             |
 | FPS          | [`FPS`](#FPS)    | 摩擦摆相关系数                                               |
 
-### PRES(索): 
+### PRES-索: 
 
 > rNo, rName, `STRESS`, m_sig<br>
 > rNo, rName, `FORCE`, m_fn<br>
