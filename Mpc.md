@@ -1,4 +1,4 @@
-# 多点耦合 `\MPC\`
+# 多点耦合 `/MPC/`
 
 >/MPC/<br>
 >mpcNo, `TYPE`,  mpcName,  typeName<br>
