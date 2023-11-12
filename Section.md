@@ -35,6 +35,7 @@ sNo, sName, `ANGLE`, eularAngle<br>
 | `SOLID`/`实体截面`（未启用） | 3D    |
 | [`LAYER`/`层截面`](#LAYER)              | 2D/3D |
 | [`COLAYER`/`组合层截面`](#COLAYER)      | 2D/3D |
+| [`CONTACT`/`接触面截面`](#CONTACT)      | 2D/3D |
 
 不同截面类型的几何参数通过 `SHAPE` 等关键词进行设置。
 
@@ -84,6 +85,12 @@ sNo, sName, `ANGLE`, eularAngle<br>
 1. `COMP`-截面子层 {matNo-子层材料序号， sectNo-子层截面序号`只允许LAYER`}<br>
 2. `DOF`-类别设置`默认m_dof=3`<br>
 3. `BEAR`-铅芯橡胶支座尺寸参数`可选` {d1-支座外径, d2-支座内径,  ts-钢层总厚度, cv-轴压刚度调整系数, cs-剪切刚度调整系数}<br>
+
+### CONTACT: 
+
+> sNo, sName, `SHAPE`, thickness, pos, searthDepth
+
+thickness-截面厚度, pos-中面沿厚度方向的偏移量, searthDepth-接触搜索深度`>0`<br>
 
 ## 示例
 
