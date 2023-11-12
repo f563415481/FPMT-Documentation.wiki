@@ -90,7 +90,7 @@ sNo, sName, `ANGLE`, eularAngle<br>
 
 > sNo, sName, `SHAPE`, thickness, pos, searthDepth
 
-thickness-截面厚度, pos-中面沿厚度方向的偏移量, searthDepth-接触搜索深度`>0`<br>
+thickness-截面厚度, pos-中面沿厚度方向的偏移量, searthDepth-接触搜索深度`>0` `默认为厚度的1/5`<br>
 
 ## 示例
 
