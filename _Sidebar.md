@@ -36,3 +36,6 @@
   - [求解模式设置 `/SOLVE_OPT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/SOLVE_OPT)
   - [输出设置 `/OUTPUT_CONTENT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/OUTPUT_CONTENT)
   - [求解步设置 `/STEP/`](https://github.com/Psycho115/FPMT-Documentation/wiki/STEP)
+
+### SPH
+- [参数 `/SPHPARAMETER/`]
