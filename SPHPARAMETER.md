@@ -2,7 +2,7 @@
 
 >  /SPHPARAMETER/<br />
 > sphNo,sph_name, TYPE, SPHTEST
-> sphNo,sph_name, h, 0.14 						//h-光滑核函数<br />
+> sphNo,sph_name, h, 0.14 						        //h-光滑核函数<br />
 > sphNo,sph_name, k, 0.5							//k-压力常数<br />
 > sphNo,sph_name, p0, 1.4 						//p0-参考压力<br />
 > sphNo,sph_name, e, 0.05							//e-粘性常数<br />
