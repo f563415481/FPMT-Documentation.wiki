@@ -38,4 +38,4 @@
   - [求解步设置 `/STEP/`](https://github.com/Psycho115/FPMT-Documentation/wiki/STEP)
 
 ### SPH
-- [参数 `/SPHPARAMETER/`]
+- [参数 `/SPHPARAMETER/`](https://github.com/Psycho115/FPMT-Documentation/wiki/SPHPARAMETER)
