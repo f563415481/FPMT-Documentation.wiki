@@ -104,9 +104,13 @@ mNo, mName, `PARAM`, Fy, beta, gama, exp<br />
 
 ### CDP：
 
-> mNo, mName,  `CDP_GEN`, ap, Maxite<br />
-mNo, mName,  `CDP_TENS`, ft, at, Dt, gt, wt, Ttorren<br />
-mNo, mName,  `CDP_COMP`, fc, ratio, Dc, gc, wc,  Ctorren<br />
+> mNo, mName,  `CDP_GEN`, ap<br />
+mNo, mName,  `CDP_TENS`, ft, at, Dt, gt, wt<br />
+mNo, mName,  `CDP_COMP`, fc, ratio, Dc, gc, wc<br />
+
+1. `CDP_GEN`-通用参数 {ap-膨胀系数`默认0.2`}<br />
+2. `CDP_TENS`-受拉参数 {ft-初始受拉屈服应力`默认3.2e6`, at-常数, Dt-受拉屈服应力1/2时的刚度退化`默认0.8`, gt-断裂耗散能密度, wt-反向加载时抗拉刚度恢复}<br />
+2. `CDP_COMP`-受压参数 {fc-初始受压屈服应力`默认-40e6`, ratio-初始下双轴等效应力与受压屈服应力比值`1.1~1.16, Dc-最大受压屈服应力时的刚度退化`默认0.5`, gt-断裂耗散能密度, wc-反向加载时抗压刚度恢复}<br />
 
 ### HE：
 
