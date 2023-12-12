@@ -105,10 +105,12 @@ mNo, mName, `PARAM`, Fy, beta, gama, exp<br />
 ### CDP：
 
 > mNo, mName,  `GEN`, ap, ratio, wt, wc, u, maxIter<br />
+mNo, mName,  `ADT`, ec, Kc<br />
 mNo, mName,  `TENS`, e, s, d<br />
 mNo, mName,  `COMP`, e, s, d<br />
 
-1. `GEN`-通用参数 {ap-膨胀系数`默认0.2`, ratio-fb0/fc0, 初始双轴等效应力与单轴压缩应力比`默认1.16`, wt\wc-受拉\受压刚度回复系数, u-粘度系数，提高迭代收敛性`默认5e-5`, maxIter-最大迭代次数`默认10`}<br />
+1. `GEN`-通用参数 {ap-膨胀角`默认30`, ratio-fb0/fc0, 初始双轴等效应力与单轴压缩应力比`默认1.16`, wt\wc-受拉\受压刚度回复系数, u-粘度系数，提高迭代收敛性`默认5e-4`, maxIter-最大迭代次数`默认10`}<br />
+2. `ADT`-默认参数 {ec-偏心率`默认0.1`, Kc-拉压屈服应力比`默认2/3`}
 2. `TENS`-受拉参数序列`复数条` {e-非弹性应变, s-名义应力, d-损伤因子}<br />
 2. `COMP`-受压参数序列`复数条` {e-非弹性应变, s-名义应力, d-损伤因子}<br />
 
