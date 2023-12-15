@@ -17,14 +17,14 @@
 
 **表10.1 约束与边界类别及参数**
 
-|      Prop       |          Type           |  D1  |    D2    |  D3  |    D4     |   D5    |   D    |
-| :-------------: | :---------------------: | :--: | :------: | :--: | :-------: | :-----: | :----: |
-| `STATIC`/`定值` |     `FIXED`/`固定`      | lcNo | nsetName | DOF  |    DOF    |   DOF   | DOF... |
-|                 |   `ACEL0`/`初加速度`    | lcNo | nsetName | DOF  |    val    |   DOF   | val... |
-|                 |     `VEL0`/`初速度`     | lcNo | nsetName | DOF  |    val    |   DOF   | val... |
-|  `DYNA`/`时程`  | `ACEL`/`加速度时程边界` | lcNo | nsetName | DOF  | amplitude | seqName | DOF... |
-|                 |  `VEL`/`速度时程边界`   | lcNo | nsetName | DOF  | amplitude | seqName | DOF... |
-|                 |    `DISP`/`位移边界`    | lcNo | nsetName | DOF  | amplitude | seqName | DOF... |
+|      Prop       |          Type           |  D1  |    D2    |  D3  |    D4     |
+| :-------------: | :---------------------: | :--: | :------: | :--: | :-------: |
+| `STATIC`/`定值` |     `FIXED`/`固定`      | lcNo | nsetName | DOF  |    ...    |
+|                 |   `ACEL0`/`初加速度`    | lcNo | nsetName | DOF, val |   ...   |
+|                 |     `VEL0`/`初速度`     | lcNo | nsetName | DOF, val |   ...   |
+|  `DYNA`/`时程`  | `ACEL`/`加速度时程边界` | lcNo | nsetName | DOF, amplitude, seqName | ... |
+|                 |  `VEL`/`速度时程边界`   | lcNo | nsetName | DOF, amplitude, seqName | ... |
+|                 |    `DISP`/`位移边界`    | lcNo | nsetName | DOF, amplitude, seqName | ... |
 
 **前置条件**
 
