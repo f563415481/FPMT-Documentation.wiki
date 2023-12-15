@@ -16,14 +16,14 @@
 
 **表11.1 荷载类别及参数**
 
-|      Prop       |         Type         |  D1  |    D2    |  D3  |    D4     |   D5    |   D    |
-| :-------------: | :------------------: | :--: | :------: | :--: | :-------: | :-----: | :----: |
-| `STATIC`/`定值` |   `GRAVITY`/`重力`   | lcNo |   跳过   | DOF  |    val    |   DOF   | val... |
-|                 | `ACELF`/`加速度荷载` | lcNo | nsetName | DOF  |    val    |   DOF   | val... |
-|                 |   `FORCE`/`力荷载`   | lcNo | nsetName | DOF  |    val    |   DOF   | val... |
-|  `DYNA`/`时程`  |   `GRAVITY`/`重力`   | lcNo |   跳过   | DOF  | amplitude | seqName | DOF... |
-|                 | `ACELF`/`加速度荷载` | lcNo | nsetName | DOF  | amplitude | seqName | DOF... |
-|                 |   `FORCE`/`力荷载`   | lcNo | nsetName | DOF  | amplitude | seqName | DOF... |
+|      Prop       |         Type         |  D1  |    D2    |  D3  |    D4     |
+| :-------------: | :------------------: | :--: | :------: | :--: | :-------: |
+| `STATIC`/`定值` |   `GRAVITY`/`重力`   | lcNo |   -   | DOF, val | ... |
+|                 | `ACELF`/`加速度荷载` | lcNo | nsetName | DOF, val | ... |
+|                 |   `FORCE`/`力荷载`   | lcNo | nsetName | DOF, val | ... |
+|  `DYNA`/`时程`  |   `GRAVITY`/`重力`   | lcNo |   -   | DOF, amplitude, seqName | ... |
+|                 | `ACELF`/`加速度荷载` | lcNo | nsetName | DOF, amplitude, seqName | ... |
+|                 |   `FORCE`/`力荷载`   | lcNo | nsetName | DOF, amplitude, seqName | ... |
 
 **前置条件**
 
