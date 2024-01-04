@@ -72,7 +72,7 @@
 
 > mpcNo, `FAR`,  bRot, bUpdateLoc <br>
 
-1. `FAR`- 调整系数{bRot-是否为转动点`1 o r0,默认0`， bUpdateLoc-是否更新到质心`1 o r0,默认0`}<br>
+1. `FAR`- 调整系数 { bRot-是否为转动点`1 o r0,默认0`， bUpdateLoc-是否更新到质心`1 o r0,默认0` }<br>
 
 ### ATOR：
 
