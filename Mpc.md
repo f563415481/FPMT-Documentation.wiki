@@ -73,6 +73,7 @@
 > mpcNo, `FAR`,  bRot, bUpdateLoc <br>
 
 1. `FAR`- 调整系数 { bRot-是否为转动点`1 or 0,默认0`， bUpdateLoc-是否更新到质心`1 or 0,默认0` }<br>
+2. `MN`- 不输入，则在质心处生成质点<br>
 
 ### ATOR：
 
