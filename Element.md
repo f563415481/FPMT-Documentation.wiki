@@ -34,7 +34,8 @@
 | `UNCOMBIN`/`单轴弹簧` | 2 | SPRG/× | ×                                          | BILH/MISO/MKIN/BW/HE/VE/×           |
 | `MLCOMBIN`/`多元弹簧` | 2 | × | COLAYER | × |
 | `ROCOMBIN`/`转角弹簧` | 4 | SPRG | ×                                          | ×                                            |
-| `FPS`/`摩擦摆`  | 2 | FPS  | 竖向受力点序号                          | ×                                           |
+| `FPB`/`摩擦摆支座`  | 2 | FPB  | 竖向受力点序号                          | ×                                           |
+| `FSURF`/`摩擦面`  | 2 | FPB  | 竖向受力点序号                          | ×                                           |
 | `MASS`/`集中质量` | 1 | MASS | ×                                         | ×                                           |
 | `MEMBRANE`/`三角形膜` | 3 | PRES | THICK                                        | LE/BILH/HE                          |
 | `FIBER_BEAM`/`纤维梁` | 2 | × | TUBE/RECT/ROUND/BOX/FIBER                    | LE/BILH/CONC2/SGMP/SHCM2/SHCM3                 |
