@@ -186,7 +186,6 @@ mNo, mName, `G1`, g, alpha<br />
 > mNo, mName, `C`, c, alpha, bMaxwell<br />
 
 1. `C`-阻尼参数 { c-阻尼系数, alpha-阻尼指数, bMaxwell-是否采用Maxwell模型`0或1，0则采用Kelvin` }<br />
-2. `G1`-粘性剪切模量参数 { g-短期剪切模量增量, alpha-剪切变形粘性系数 }<br />
 
 ### LEADC：
 
