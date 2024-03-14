@@ -36,6 +36,7 @@
 | [`SHCM02`/ `钢材滞回本构`](#SHCM02)               | `SIG`/ `MONO`/ `SKELET`                    | 1D                                      |
 | [`SHCM03`/ `钢材滞回本构(局部屈曲)`](#SHCM03)  | `BUCK`/ `SIG`/ `MONO`/ `SKELET`/ `FATIGUE` | 1D                                      |
 | [`VE`/ `粘弹性本构`](#VE)                     | `K1`/ `G1`                                 | 1D/ 2D/ 3D                              |
+| [`VISC`/ `黏滞性本构`](#VISC)                 | `C`                                        | 1D                              |
 | [`LEADC`/ `铅芯滞回本构`](#LEADC)             | `TP`/ `B`/ `C`                             | 1D                                      |
 
 ### 通用：
@@ -178,6 +179,13 @@ mNo, mName, `FATIGUE`, fatibeta<br />
 mNo, mName, `G1`, g, alpha<br />
 
 1. `K1`-粘性体积模量参数 { k-短期体积模量增量, beta-体积变形粘性系数 }<br />
+2. `G1`-粘性剪切模量参数 { g-短期剪切模量增量, alpha-剪切变形粘性系数 }<br />
+
+### VISC：
+
+> mNo, mName, `C`, c, alpha, bMaxwell<br />
+
+1. `C`-阻尼参数 { c-阻尼系数, alpha-阻尼指数, bMaxwell-是否采用Maxwell模型`0或1，0则采用Kelvin` }<br />
 2. `G1`-粘性剪切模量参数 { g-短期剪切模量增量, alpha-剪切变形粘性系数 }<br />
 
 ### LEADC：
