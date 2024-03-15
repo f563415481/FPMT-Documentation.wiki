@@ -15,14 +15,14 @@
 
 **表10.1 约束与边界类别及参数**
 
-|      Prop       |          Type           |  lcNo  |    nsetName    |  D3  |    D4     |         |
+|      Prop       |          Type           |  lcNo  |    nsetName    |  D3  |    D4     |    ...  |
 | :-------------: | :---------------------: | :--: | :------: | :--: | :-------: | --------- |
-| `STATIC`/`定值` |     `FIXED`/`固定`      | -或√ | √ | dof |    dof    |        |
-|                 |   `ACEL0`/`初加速度`    | -或√ | √ | dof, scale |   dof, scale   |      |
-|                 |     `VEL0`/`初速度`     | -或√ | √ | dof, scale |   dof, scale   |      |
-|  `DYNA`/`时程`  | `ACEL`/`加速度时程边界` | -或√ |    √     | dof, scale, seqName | dof, scale, seqName |  |
-|                 |  `VEL`/`速度时程边界`   | -或√ | √ | dof, scale, seqName | dof, scale, seqName |  |
-|                 |    `DISP`/`位移边界`    | -或√ | √ | dof, scale, seqName | dof, scale, seqName |  |
+| `STATIC`/`定值` |     `FIXED`/`固定`      | -或√ | √ | dof |    dof    |    ...    |
+|                 |   `ACEL0`/`初加速度`    | -或√ | √ | dof, scale |   dof, scale   |   ...   |
+|                 |     `VEL0`/`初速度`     | -或√ | √ | dof, scale |   dof, scale   |   ...   |
+|  `DYNA`/`时程`  | `ACEL`/`加速度时程边界` | -或√ |    √     | dof, scale, seqName | dof, scale, seqName | ... |
+|                 |  `VEL`/`速度时程边界`   | -或√ | √ | dof, scale, seqName | dof, scale, seqName | ... |
+|                 |    `DISP`/`位移边界`    | -或√ | √ | dof, scale, seqName | dof, scale, seqName | ... |
 
 **前置条件**
 
