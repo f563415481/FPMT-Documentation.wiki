@@ -1,7 +1,7 @@
 # 荷载  `\LOAD\`
 
 > /LOAD/<br>
-> loadName, `PROP`, `TYPE`, lcNo, nsetName,DOF, v1, v2, ... <br>
+> loadName, `PROP`, `TYPE`, lcNo, nsetName, D1, D2, ... <br>
 > \#\#<br>
 
 **参数说明**
@@ -11,19 +11,18 @@
 3. `TYPE`: 荷载类别，包含`GRAVITY`，`ACELF`，`FORCE`
 4. lcNo: 局部坐标系序号`可跳过输入，默认为全局坐标系`
 5. nsetName: 节点集名称
-6. DOF: 自由度方向，包括平动(1,2,3)，转动(4, 5, 6)
-7. v1, v2, ... : 相关参数
+7. D1, D2, ... : 相关参数{dof-自由度方向`平动(1,2,3)，转动(4, 5, 6)`，scale-放大系数，seqName-时程序列名}
 
 **表11.1 荷载类别及参数**
 
-|      Prop       |         Type         |  D1  |    D2    |  D3  |    D4     |
-| :-------------: | :------------------: | :--: | :------: | :--: | :-------: |
-| `STATIC`/`定值` |   `GRAVITY`/`重力`   | lcNo |   -   | DOF, val | ... |
-|                 | `ACELF`/`加速度荷载` | lcNo | nsetName | DOF, val | ... |
-|                 |   `FORCE`/`力荷载`   | lcNo | nsetName | DOF, val | ... |
-|  `DYNA`/`时程`  |   `GRAVITY`/`重力`   | lcNo |   -   | DOF, amplitude, seqName | ... |
-|                 | `ACELF`/`加速度荷载` | lcNo | nsetName | DOF, amplitude, seqName | ... |
-|                 |   `FORCE`/`力荷载`   | lcNo | nsetName | DOF, amplitude, seqName | ... |
+|      Prop       |         Type         |  lcNo  |    nsetName    |  D1  |    D2    |    ...  |
+| :-------------: | :------------------: | :--: | :------: | :--: | :-------: | --------- |
+| `STATIC`/`定值` |   `GRAVITY`/`重力`   | -或√ |   -   | dof, scale | dof, scale | ... |
+|                 | `ACELF`/`加速度荷载` | -或√ | √ | dof, scale | dof, scale | ... |
+|                 |   `FORCE`/`力荷载`   | -或√ | √ | dof, scale | dof, scale | ... |
+|  `DYNA`/`时程`  |   `GRAVITY`/`重力`   | -或√ |   -   | dof, scale, seqName | dof, scale, seqName | ... |
+|                 | `ACELF`/`加速度荷载` | -或√ | √ | dof, scale, seqName | dof, scale, seqName | ... |
+|                 |   `FORCE`/`力荷载`   | -或√ | √ | dof, scale, seqName | dof, scale, seqName | ... |
 
 **前置条件**
 

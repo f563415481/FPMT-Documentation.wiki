@@ -1,7 +1,7 @@
 # 约束  `/CONSTRAINT/`
 
 > /CONSTRAINT/<br>
-> consName, `PROP`, `TYPE`, lcNo, nsetName,DOF, v1, v2, ... <br>
+> consName, `PROP`, `TYPE`, lcNo, nsetName, D1, D2, ... <br>
 > \#\#<br>
 
 **参数说明**
@@ -11,20 +11,18 @@
 3. `TYPE`: 约束类别，包含`FIXED`，`ACEL0`，`VEL0`，`ACEL`，`VEL`，`DISP`
 4. lcNo: 局部坐标系序号`可跳过输入，默认为全局坐标系`
 5. nsetName: 节点集名称
-6. DOF: 自由度方向，包括平动(1,2,3)，转动(4, 5, 6)
-7. v1, v2, ... : 相关参数
-8. 在时程约束中，同一时程序列不能同时用于位移、速度。
+6. D1, D2, ... : 相关参数{dof-自由度方向`平动(1,2,3)，转动(4, 5, 6)`，scale-放大系数，seqName-时程序列名}
 
 **表10.1 约束与边界类别及参数**
 
-|      Prop       |          Type           |  D1  |    D2    |  D3  |    D4     |
-| :-------------: | :---------------------: | :--: | :------: | :--: | :-------: |
-| `STATIC`/`定值` |     `FIXED`/`固定`      | lcNo | nsetName | DOF  |    ...    |
-|                 |   `ACEL0`/`初加速度`    | lcNo | nsetName | DOF, val |   ...   |
-|                 |     `VEL0`/`初速度`     | lcNo | nsetName | DOF, val |   ...   |
-|  `DYNA`/`时程`  | `ACEL`/`加速度时程边界` | lcNo | nsetName | DOF, amplitude, seqName | ... |
-|                 |  `VEL`/`速度时程边界`   | lcNo | nsetName | DOF, amplitude, seqName | ... |
-|                 |    `DISP`/`位移边界`    | lcNo | nsetName | DOF, amplitude, seqName | ... |
+|      Prop       |          Type           |  lcNo  |    nsetName    |  D3  |    D4     |         |
+| :-------------: | :---------------------: | :--: | :------: | :--: | :-------: | --------- |
+| `STATIC`/`定值` |     `FIXED`/`固定`      | -或√ | √ | dof |    dof    |        |
+|                 |   `ACEL0`/`初加速度`    | -或√ | √ | dof, scale |   dof, scale   |      |
+|                 |     `VEL0`/`初速度`     | -或√ | √ | dof, scale |   dof, scale   |      |
+|  `DYNA`/`时程`  | `ACEL`/`加速度时程边界` | -或√ |    √     | dof, scale, seqName | dof, scale, seqName |  |
+|                 |  `VEL`/`速度时程边界`   | -或√ | √ | dof, scale, seqName | dof, scale, seqName |  |
+|                 |    `DISP`/`位移边界`    | -或√ | √ | dof, scale, seqName | dof, scale, seqName |  |
 
 **前置条件**
 
