@@ -60,7 +60,7 @@ mNo, mName,  `COLOR` , r, g, b <br />
 
 > mNo, mName, `NONH`,  sigCr<br />
 mNo, mName, `ISOH`, sigCr, Hiso<br />
-mNo, mName, `NONH`,  sigCr, Hkin<br />
+mNo, mName, `KINH`,  sigCr, Hkin<br />
 mNo, mName, `COMH`, sigCr, Hiso, Hkin <br />
 
 1. `NONH`- 无强化 { sigCr-初始屈服应力`Pa` }<br />
