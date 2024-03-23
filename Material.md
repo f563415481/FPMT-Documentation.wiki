@@ -29,7 +29,7 @@
 | [`DP`/ `Drucker-Prager 本构`](#DP)         | `DP`                                       | 2D/ 3D                                  |
 | [`SGMP`/ `钢材GMP本构`](#SGMP)                  | `BHI`/ `R`/ `COMP`/ `TENS`                 | 1D                                      |
 | [`BW`/ `Bouc‑Wen滞回本构`](#BW)          | `RATIO`/ `PARAM`                           | 1D                                      |
-| [`CDP`/ `混凝土损伤塑性本构`](#CDP)            | `CDP_GEN`/ `CDP_TENS`/ `CDP_COMP`          | 2D/ 3D                                  |
+| [`CDP`/ `混凝土损伤塑性本构`](#CDP)            | `CDP_GEN`/ `CDP_TENS`/ `CDP_COMP`          | 1D/ 2D/ 3D                                  |
 | [`HE`/ `超弹性本构`](#HE)                     | `NUM`/ `C01`/ `C10`/ `D1`/ `VAN`           | 1D/ 2D/ 3D                              |
 | [`MISO`/ `多线性等向强化本构`](#MISO)            | `SKCU`/ `PLCU`                             | 1D                                      |
 | [`MKIN`/ `多线性随动强化本构`](#MKIN)           | `SKCU`/ `PLCU`                             | 1D                                      |
