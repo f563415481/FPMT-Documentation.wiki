@@ -62,11 +62,13 @@ mNo, mName,  `COLOR` , r, g, b <br />
 mNo, mName, `ISOH`, sigCr, Hiso<br />
 mNo, mName, `KINH`,  sigCr, Hkin<br />
 mNo, mName, `COMH`, sigCr, Hiso, Hkin <br />
+mNo, mName, `VP`, C, p <br />
 
 1. `NONH`- 无强化 { sigCr-初始屈服应力`Pa` }<br />
 2. `ISOH`- 等向强化 { sigCr-初始屈服应力`Pa`，Hiso-等向强化模量`Pa`}<br />
 3. `KINH`- 随动强化 { sigCr-初始屈服应力`Pa`，Hkin-等向强化模量`Pa`}<br />
 4. `CONH`- 混合强化 { sigCr-初始屈服应力`Pa`，Hiso-等向强化模量`Pa`，Hkin-等向强化模量`Pa`}<br />
+5. `VP`- Cowper Symonds 模型应变率参数 { C-`s-1`，p-`\`}<br />
 
 ### CONC2：
 
