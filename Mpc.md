@@ -37,7 +37,7 @@
 |   [`ATOR`\ `长度执行器`](#ATOR)    | Yes  | Yes  |   No    |   No    |  No  |
 |   [`SPAL`\ `转角执行器`](#SPAL)    | Yes  | Yes  |   Yes   |   Yes   | Yes  |
 |    [`SLID`\ `滑移约束`](#SLID)     | Yes  |  No  |   No    |   No    |  No  |
-|     [`EMD`\ `嵌入约束`](#EMD)     |  No  |  No  |   No    |   No    |  No  |
+|     [`EMB`\ `嵌入约束`](#EMB)     |  No  |  No  |   No    |   No    |  No  |
 
 ### DISTR：
 (可选)
@@ -93,7 +93,7 @@
 
 1. `CN` - 滑移过程轨迹上相邻两个点组成的集合
 
-### EMD：
+### EMB：
 
 > mpcNo, `CN`,  esetName1<br>
 > mpcNo, `ELEM`, esetName2<br>
