@@ -29,7 +29,7 @@
 ### 荷载/约束/相互作用
   - [荷载 `/LOAD/`](https://github.com/Psycho115/FPMT-Documentation/wiki/LOAD)
   - [约束 `/CONSTRAINT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/CONSTRAINT)
-  - [多点耦合 `/MPC/`](https://github.com/Psycho115/FPMT-Documentation/wiki/MPC)
+  - [耦合连接 `/MPC/`](https://github.com/Psycho115/FPMT-Documentation/wiki/MPC)
   - [接触 `/CONTACT/`](https://github.com/Psycho115/FPMT-Documentation/wiki/CONTACT)
 
 ### 求解
