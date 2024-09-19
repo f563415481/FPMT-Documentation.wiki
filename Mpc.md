@@ -1,4 +1,4 @@
-# 多点耦合 `/MPC/`
+# 耦合连接 `/MPC/`
 
 >/MPC/<br>
 >mpcNo, `TYPE`,  mpcName,  typeName<br>
@@ -11,8 +11,8 @@
 
 **参数说明**
 
-1. mpcNo : 多质点约束编号, 从1开始
-2. typeName: 多质点约束类型，包含`PIN`; `TIE`; `ALIGN`; `DISTR`; `KNMC`; `SLSO`; `RIGID`; `ATOR`; `SPAL`; `SLID`
+1. mpcNo : 耦合连接编号, 从1开始
+2. typeName: 耦合连接类型，包含`PIN`; `TIE`; `ALIGN`; `DISTR`; `KNMC`; `SLSO`; `RIGID`; `ATOR`; `SPAL`; `SLID`
 3. `MN`: 主质点序号
 4. `SN`: 从质点集名称
 5. `DOF`: 自由度分量，同点集约束
@@ -24,7 +24,7 @@
 
 - /NODE/ 已定义
 
-**表10.2 多点耦合类别及通用参数**
+**表10.2 耦合连接类别及通用参数**
 |           Type            |  MN  |  SN  | 平动DOF | 转动DOF | COR  |
 | :-----------------------: | :--: | :--: | :-----: | :-----: | :--: |
 |     `PIN`\ `平动耦合`     | Yes  | Yes  |   Yes   |   No    | Yes  |
