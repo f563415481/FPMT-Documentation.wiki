@@ -57,7 +57,7 @@ sNo, sName, `ANGLE`, eularAngle<br>
 
 ### BOX:
 
-> sNo, sName, `SHAPE`, width, width_thickness, height, height_thickness
+> sNo, sName, `SHAPE`, width, height, width_thickness, height_thickness
 
 ### CUSTOM:  
 
@@ -115,6 +115,6 @@ thickness-截面厚度, pos-中面沿厚度方向的偏移量, searthDepth-接�
 4, rebar, ADDFIBER, -0.105, 0.105, 0.000381
 // 箱型截面
 5, box, TYPE, BOX
-5, box, SHAPE, 0.2, 0.025, 0.25, 0.025
+5, box, SHAPE, 0.2, 0.25, 0.025, 0.025
 ##
 ```
